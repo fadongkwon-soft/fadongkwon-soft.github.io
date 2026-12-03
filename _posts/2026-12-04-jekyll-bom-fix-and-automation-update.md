@@ -23,17 +23,17 @@ alt_url: /posts/jekyll-bom-fix-and-automation-update/
 | `45819335254` | `7d1375f` | cancelled | 영문 태그 페이지 7종 추가 |
 | `45819381808` | `40ce233` | **success** | 태그 페이지 7종의 **UTF-8 BOM 제거** → 빌드·배포 정상 복구 |
 
-Windows 환경(PowerShell 등)에서 파일을 생성할 때 **UTF-8 BOM**이 앞머리에 붙으면, Jekyll이 front matter의 `---`를 인식하지 못해 문서를 통째로 깨뜨리거나 `htmlproofer` 링크 검증에서 떨어집니다. 우리 저장소의 `i18n_structcheck.py`가 front matter와 BOM을 검사하는 이유를 몸소 다시 확인한 셈입니다.
+Windows 환경(PowerShell 등)에서 파일을 생성할 때 **UTF-8 BOM**이 앞머리에 붙으면, Jekyll이 front matter의 `---`를 인식하지 못해 문서를 통째로 깨뜨리거나 `htmlproofer` 링크 검증에서 떨어집니다. 블로그 배포 전 실행하는 다국어 구조 검증 스크립트가 front matter와 BOM을 꼼꼼히 검사하는 이유를 몸소 다시 확인한 셈입니다.
 
 ## 2. 야간 예약 자동화 3종 운영 현황과 TikTok 확장
 
 기존에 돌리던 야간 예약 에이전트 3종은 12월 들어서도 매일 무인 실행으로 굴러가고 있습니다.
 
-- **`daily-threads-posts`:** 수익 상위 앱 중 Threads(`@fadongkwon.soft`)에 아직 올리지 않은 앱을 매일 5개씩 골라 영상·이미지와 함께 자동 게시 (`threads_picker.py`, `threads_post.py`).
-- **`daily-toss-reviews`:** 앱인토스 콘솔 전 앱의 별점·후기를 매일 수집해 `revenue-ledger` 후기 장부와 대시보드를 자동 갱신.
-- **`gsc-daily-index-requests`:** `fadongkwon.com`의 미색인 URL 대기열을 Search Console 일일 한도까지 매일 이어서 색인 요청.
+- **Threads 자동 포스팅:** 수익 상위 앱 중 Threads(`@fadongkwon.soft`)에 아직 올리지 않은 앱을 매일 5개씩 골라 영상·이미지와 함께 자동 게시.
+- **토스 후기 수집:** 앱인토스 콘솔 전 앱의 별점·후기를 매일 수집해 후기 장부와 대시보드를 자동 갱신.
+- **구글 색인 요청:** `fadongkwon.com`의 미색인 URL 대기열을 Search Console 일일 한도까지 매일 이어서 색인 요청.
 
-여기에 더해 `D:\Workspace\antigravity-automations`에는 12월 2일 기준 **`tiktok_picker.py`**와 **`tiktok_post.py`**도 추가해, Threads뿐 아니라 숏폼 채널 배포까지 같은 구조로 확장할 준비를 마쳤습니다.
+여기에 더해 12월 2일에는 **TikTok 자동 선택·게시 파이프라인**도 추가해, Threads뿐 아니라 숏폼 채널 배포까지 같은 구조로 확장할 준비를 마쳤습니다.
 
 > Windows에서 Jekyll 정적 사이트를 다룰 때는 **반드시 UTF-8 (Without BOM)**을 지켜야 하고, 새 영문 태그를 쓸 때는 `tags/<slug>/index.md` 짝을 함께 챙겨야 CI가 한 번에 통과합니다.
 {: .prompt-info }

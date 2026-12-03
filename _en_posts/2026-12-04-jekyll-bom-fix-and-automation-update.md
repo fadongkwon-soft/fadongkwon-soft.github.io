@@ -24,17 +24,17 @@ On the night of November 26, right after pushing three new app posts (`16ddfdd`)
 | `45819335254` | `7d1375f` | cancelled | Added the 7 English tag pages |
 | `45819381808` | `40ce233` | **success** | **Stripped UTF-8 BOM** from the 7 tag files → build and deploy passed |
 
-On Windows, creating markdown files with a **UTF-8 BOM** prevents Jekyll from recognizing the opening `---` front matter delimiter, breaking metadata or failing `htmlproofer` checks. It was a timely reminder of why `i18n_structcheck.py` checks front matter and BOMs.
+On Windows, creating markdown files with a **UTF-8 BOM** prevents Jekyll from recognizing the opening `---` front matter delimiter, breaking metadata or failing `htmlproofer` checks. It was a timely reminder of why our pre-deploy structure validator checks front matter and BOMs.
 
 ## 2. Nightly automation status and adding TikTok scripts
 
 The three scheduled nightly agents continue running unattended into December:
 
-- **`daily-threads-posts`:** Picks 5 unposted high-revenue apps daily and posts them with video/images to Threads (`@fadongkwon.soft`) via `threads_picker.py` and `threads_post.py`.
-- **`daily-toss-reviews`:** Collects ratings and reviews across all Apps in Toss mini-apps and updates the `revenue-ledger` dashboard.
-- **`gsc-daily-index-requests`:** Submits queued unindexed `fadongkwon.com` URLs to Google Search Console up to the daily quota.
+- **Threads auto-posting:** Picks 5 unposted high-revenue apps daily and posts them with video/images to Threads (`@fadongkwon.soft`).
+- **Toss review collection:** Collects ratings and reviews across all Apps in Toss mini-apps and updates the revenue dashboard.
+- **Google Search Console indexing:** Submits queued unindexed `fadongkwon.com` URLs to Google Search Console up to the daily quota.
 
-On top of that, on December 2 I added **`tiktok_picker.py`** and **`tiktok_post.py`** to `D:\Workspace\antigravity-automations` to extend the same automated publishing pattern to short-form video.
+On top of that, on December 2 I added **TikTok picker and publisher scripts** to extend the same automated publishing pattern to short-form video.
 
 > When maintaining a Jekyll site on Windows, always save files as **UTF-8 without BOM** and create matching `tags/<slug>/index.md` pages whenever introducing a new English tag.
 {: .prompt-info }

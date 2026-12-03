@@ -23,12 +23,12 @@ alt_url: /posts/play-age-signals-and-129-apps-batch/
 - **공통 안드로이드 래퍼 반영:** `com.google.android.play:age-signals` (`0.0.6`)을 붙이고, 미성년자 신호가 내려올 경우 **AdMob·MAX·LevelPlay·UMP·Firebase Analytics**에서 개인화 광고와 추적을 제한하는 보호 분기를 공통 코드 한 곳에 추가했습니다.
 - 대표 flavor(`mathMonsters`, `amazons`, `juiceSpinner`) 컴파일 검증까지 마친 뒤 커밋·푸시해 두었으므로, 앞으로 어떤 앱이든 새로 빌드하면 자동으로 반영됩니다.
 
-## 2. `registry/apps.csv` 129종 전수 출시 점검
+## 2. 129개 앱 전수 출시 점검
 
-12월 1일에는 "혹시 만들어 두고 Google Play에 올리지 않은 앱이 있나?" 싶어 전체 저장소와 `apps.csv`를 전수 대조했습니다.
+12월 1일에는 "혹시 만들어 두고 Google Play에 올리지 않은 앱이 있나?" 싶어 전체 저장소와 앱 레지스트리를 전수 대조했습니다.
 
-- **`registry/apps.csv` (129종):** **129/129 전부 `play=1` (Play 출시 완료)** — 누락 0건.
-- **`hubs/` (전체 허브) 및 자격증 CBT:** 전부 `play=1` 완료.
+- **등록 앱 129종:** **129/129 전부 Play 출시 완료** — 누락 0건.
+- **허브 앱 및 자격증 CBT:** 전부 Play 출시 완료.
 - **의도적 보류 1건:** `games/festival-calendar`(축제 달력)는 공공데이터에 향후 예정 축제가 극소수라 11월 13일 보류 결정 후 `forest-map`(자연휴양림 지도)으로 대체.
 - **웹 전용 2종:** `korean-history-quiz`, `nursing-past-quiz`는 `fadongkwon.com` 웹 전용으로 유지.
 

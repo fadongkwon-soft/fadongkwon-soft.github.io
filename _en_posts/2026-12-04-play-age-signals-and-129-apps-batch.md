@@ -24,12 +24,12 @@ Although adopting the API isn't mandatory yet, waiting until the deadline with 1
 - **Shared Android wrapper:** Integrated `com.google.android.play:age-signals` (`0.0.6`) and added underage protection branches across **AdMob, MAX, LevelPlay, UMP, and Firebase Analytics** in one shared location.
 - Verified compilation across representative flavors (`mathMonsters`, `amazons`, `juiceSpinner`) and committed it, so every future app build inherits it automatically.
 
-## 2. Auditing all 129 apps in `registry/apps.csv`
+## 2. Auditing all 129 apps for missed releases
 
-On December 1, I also ran a full cross-check against `apps.csv` to make sure no finished app was sitting unpublished:
+On December 1, I also ran a full cross-check against our app registry to make sure no finished app was sitting unpublished:
 
-- **`registry/apps.csv` (129 apps):** **129/129 marked `play=1`** (0 missing).
-- **`hubs/` and certification CBT apps:** All `play=1`.
+- **Registered apps (129 apps):** **129/129 released on Google Play** (0 missing).
+- **Hub apps and certification CBT apps:** All released.
 - **Intentional hold (1 app):** `games/festival-calendar` was paused on Nov 13 due to sparse upcoming public-data festivals and replaced by `forest-map`.
 - **Web-only (2 apps):** `korean-history-quiz` and `nursing-past-quiz` remain web-only on `fadongkwon.com`.
 

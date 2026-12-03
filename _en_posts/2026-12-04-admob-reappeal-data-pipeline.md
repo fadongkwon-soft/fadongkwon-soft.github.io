@@ -32,7 +32,7 @@ On December 2, I put two measurement tracks in place:
 
 ## 3. Locking in a December 16 decision checkpoint
 
-Because two weeks of live telemetry are needed for reliable numbers, I prepared `admob-appeal-draft-v2-2026-11-24.md` and added `admob-reappeal-evidence-check` to the **T0** section of `execution-checklist.html`.
+Because two weeks of live telemetry are needed for reliable numbers, I prepared a revised appeal draft and added a follow-up checkpoint (`admob-reappeal-evidence-check`) to the **T0** section of my operations checklist.
 
 - **Checkpoint date:** December 16
 - **Decision rule:** If the GA4 breakdown and LevelPlay comparison form a compelling rebuttal, submit one final appeal; if the evidence is inconclusive, stay purely on Unity LevelPlay without wasting further cycles.

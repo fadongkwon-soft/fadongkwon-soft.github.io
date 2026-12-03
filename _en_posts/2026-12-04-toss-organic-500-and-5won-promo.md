@@ -28,10 +28,10 @@ The key detail is that the threshold is **cumulative**. Even if a user first arr
 The most direct way to convert promotion traffic into repeat organic visits was encouraging users to add the mini-app to their home screen. However, checking `@apps-in-toss/web-framework` v3.5.0 type definitions and the [navigation bar docs](https://developers-apps-in-toss.toss.im/documentation/common/navigationbar) revealed a technical constraint:
 
 - **WebView JS cannot trigger the OS shortcut prompt directly:** The "Add to Home Screen" option lives inside the native `⋯` menu on the top navigation bar (Toss app `5.246.0+`), with no JS bridge API exposed.
-- **Workaround (`home-nudge.ts`):** Instead of fighting the native boundary, I added a Toss-only guidance banner in `home-nudge.ts` inside `@mini/platform`:
+- **Workaround (home-screen guidance banner):** Instead of fighting the native boundary, I added a Toss-only guidance banner inside our shared `@mini/platform` package:
   - Triggers on visit #1 for `?from=promo` entries and visit #2 for regular entries.
   - Clicking `✕` or `Don't show again` persists `dismissed = true` permanently on that device; only an unanswered auto-close (10 seconds) schedules a 14-day cooldown (up to 3 times).
-  - Integrated with `push-consent.ts` and `review.ts` so **at most one prompt/nudge appears per session**, with 27/27 regression tests passing (`home-nudge.test.mjs` and `review.test.mjs`).
+  - Integrated with our push-consent and review-prompt modules so **at most one prompt/nudge appears per session**, with 27/27 regression tests passing.
 
 ## 3. Ending 1-KRW promotions and moving 9 cost-effective apps to 5 KRW
 

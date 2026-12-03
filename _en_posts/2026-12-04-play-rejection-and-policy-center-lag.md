@@ -16,7 +16,7 @@ In late November, `Korea Forest Map - Stamps` (`com.fadongkwon.forest_map`) was 
 
 ## 1. Why valid URLs still triggered a rejection: `en-US` wording
 
-The issue wasn't broken links; it was how the **`en-US` full description** in `play-listings.json` read to an English-speaking reviewer:
+The issue wasn't broken links; it was how the **`en-US` full description** in the store listing read to an English-speaking reviewer:
 
 1. **Mentioning `local governments` twice:** Phrases like *"which compiles local government records..."* and *"186 records from South Korean local governments"* made reviewers assume the app pulled directly from multiple municipal governments without listing each municipality's URL.
 2. **Plural header + extra agency links:** The app actually uses **one** standard dataset (`data.go.kr`, ID `15013111`), yet using a plural `Official Data Sources` header alongside 5 agency URLs (`mois.go.kr`, `english.forest.go.kr`) reinforced the impression of missing sources.

@@ -31,7 +31,7 @@ alt_url: /posts/admob-reappeal-data-pipeline/
 
 ## 3. 12월 16일 후속 점검 태스크 고정
 
-데이터가 최소 2주 이상 쌓여야 통계적 의미가 생기기 때문에, `admob-appeal-draft-v2-2026-11-24.md` 초안을 준비해 두고 `execution-checklist.html`의 **T0(마감이 걸린 운영 과제)** 섹션에 후속 점검 항목(`admob-reappeal-evidence-check`)을 등록했습니다.
+데이터가 최소 2주 이상 쌓여야 통계적 의미가 생기기 때문에, 보강용 이의신청 초안을 준비해 두고 운영 체크리스트의 **T0(마감이 걸린 운영 과제)** 섹션에 후속 점검 항목(`admob-reappeal-evidence-check`)을 등록했습니다.
 
 - **점검 예정일:** 12월 16일
 - **결정 기준:** GA4 분리 수치와 LevelPlay 대조 데이터가 충분히 설득력 있게 나오면 마지막 1회 재이의신청을 제출하고, 근거가 약하면 Unity LevelPlay 단일 체제로 깔끔하게 매듭짓는 투트랙 전략입니다.
