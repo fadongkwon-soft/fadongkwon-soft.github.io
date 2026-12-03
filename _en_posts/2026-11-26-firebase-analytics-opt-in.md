@@ -20,7 +20,7 @@ While migrating to Unity LevelPlay, we decided not to rely solely on an ad netwo
 
 1. **Zero SDK in kids apps**: Family/kids flavors (`adsStub` such as the Monsters series and Korean History Quiz) never pull in Firebase dependencies or execute any analytics initialization.
 2. **Disable ad identifiers and personalization**: We need anomaly detection (which app, which screen, which version spiked), not user profiling or ad retargeting.
-3. **Flavor-scoped activation**: Only `adsLevelPlay` flavors compile the real `AnalyticsTracker.kt`. Every other flavor compiles a 14-line no-op stub.
+3. **Flavor-scoped activation**: Only `adsLevelPlay` flavors compile the real the analytics tracker module. Every other flavor compiles a 14-line no-op stub.
 
 ## 2. Turning Off Four Signals in AndroidManifest
 
@@ -45,9 +45,9 @@ Disabling AAID, SSAID, ad personalization signals, and ad user data keeps the bo
 
 ## 3. Clean Source-Set Isolation
 
-- `src/adsLevelPlay/.../AnalyticsTracker.kt` (82 lines) wraps Firebase event logging.
-- The default source set provides a 14-line no-op `AnalyticsTracker.kt`.
-- `MainActivity.kt` and `AdManager.kt` call only the thin wrapper, keeping core app code decoupled from Firebase.
+- the LevelPlay-flavor analytics tracker (82 lines) wraps Firebase event logging.
+- The default source set provides a 14-line no-op the analytics tracker module.
+- the main activity and ad manager call only the thin wrapper, keeping core app code decoupled from Firebase.
 - `google-services.json` is gitignored and wired selectively per flavor in `build.gradle.kts`.
 
 ## 4. Rollout So Far

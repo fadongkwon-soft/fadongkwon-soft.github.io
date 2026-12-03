@@ -12,7 +12,7 @@ alt_url: /posts/new-pc-antigravity-migration/
 
 1인 개발사로 앱을 100개 넘게 굴리다 보면 PC를 한 번 바꿀 때마다 식은땀이 납니다. 코드 저장소만 `git clone`해서 끝나는 게 아니라, 서명 키스토어, `.gitignore`된 120여 개 광고 설정 파일, 서비스 계정 JSON, ADB 키, 예약 자동화, 그리고 그동안 쌓아 둔 운영 수칙까지 빠짐없이 옮겨야 하기 때문입니다.
 
-11월 20일 기존 PC에서 Claude Code와 병행하던 개발·출시·자동화 환경을 새 PC의 **Antigravity**로 통째로 이관하면서, 아예 `antigravity-handoff-new-pc-2026-11-20.md`라는 이관 지시서를 만들어 진행했습니다. 막상 옮겨 보니 어디서 발목이 잡히는지 정리해 둡니다.
+11월 20일 기존 PC에서 Claude Code와 병행하던 개발·출시·자동화 환경을 새 PC의 **Antigravity**로 통째로 이관하면서, 아예 마이그레이션 인수인계 문서라는 이관 지시서를 만들어 진행했습니다. 막상 옮겨 보니 어디서 발목이 잡히는지 정리해 둡니다.
 
 ## 1. 복원 직후 가장 먼저 돌린 '읽기 전용 점검 표'
 
@@ -20,7 +20,7 @@ alt_url: /posts/new-pc-antigravity-migration/
 
 1. **주요 저장소 7곳 존재 여부**: `.claude`, `apps-in-toss`, `apps-in-toss-games`, `quiz-apps`, `revenue-ledger`, `tarot-content`, `Github\fadongkwon-soft.github.io` (+ `saju_lotto_android`).
 2. **비밀값·서명 키 유무 (값 출력 금지)**: 키스토어(`.jks`), `keystore.properties`, `admob-*.properties`(121개), `play_service_account.json`, `token.json`, `toss_mcp_token.json`, `.env`, 그리고 각 저장소 `.git/hooks` 비밀값 검사 훅 설치 여부.
-3. **도구·의존성 동작 확인**: `git`, `node 24 + pnpm`, `python 3.14`, `ffmpeg`, `adb`, `checklist_state.py`, `play.py`, Gradle 동기화.
+3. **도구·의존성 동작 확인**: `git`, `node 24 + pnpm`, `python 3.14`, `ffmpeg`, `adb`, 체크리스트·Play 배포 스크립트, Gradle 동기화.
 4. **자동화·MCP 연결**: `~/.gemini/config/sidecars/` 예약 작업 3종과 `apps-in-toss-console` MCP.
 
 비밀 파일은 **내용이나 값을 절대 출력하지 말고 파일 존재 여부만 확인**하도록 프롬프트에 못 박아 두었습니다.
@@ -28,7 +28,7 @@ alt_url: /posts/new-pc-antigravity-migration/
 ## 2. 새 PC에서 가장 자주 터지는 빌드 함정 3가지
 
 - **Gradle 8.11.1 + JBR 25 충돌**: Android Studio 최신판에 딸려 오는 JBR 25로 Gradle 8.11.1을 돌리면 바로 실패합니다. `JAVA_HOME`을 JDK 18 경로로 고정해야 빌드가 통과합니다.
-- **Android SDK 경로 불일치**: 이전 PC의 스토어판 샌드박스 경로(`LocalCache\Local\Android\Sdk`)가 `local.properties`에 남아 있으면 새 PC에서 빌드가 깨집니다. 정식 실경로(`D:\Android\sdk` 등)로 맞추고 `ANDROID_AVD_HOME`도 함께 잡았습니다.
+- **Android SDK 경로 불일치**: 이전 PC의 스토어판 샌드박스 경로(`LocalCache\Local\Android\Sdk`)가 로컬 SDK 경로 설정에 남아 있으면 새 PC에서 빌드가 깨집니다. 정식 실경로(`D:\Android\sdk` 등)로 맞추고 `ANDROID_AVD_HOME`도 함께 잡았습니다.
 - **Windows PowerShell 5.1 UTF-8 인코딩**: `Set-Content` 기본 BOM이나 CP949 때문에 토스 래퍼 빌드나 Jekyll 페이지 front matter가 깨지는 사고를 이미 겪었기 때문에, 파이썬 실행은 항상 `-X utf8`을 붙이고 래퍼 빌드 규칙을 핸드오프에 명시했습니다.
 
 ## 3. 에이전트가 반드시 승계해야 할 운영 수칙 명문화

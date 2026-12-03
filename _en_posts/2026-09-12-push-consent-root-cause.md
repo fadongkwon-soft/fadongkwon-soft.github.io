@@ -96,7 +96,7 @@ Once the cause was confirmed I went through every app, and the problem was not o
 Consent attaches to the **consent form (`termsId`)**, not to the template. That is what makes this repairable.
 
 1. Reuse the existing consent form and create **only a new template** whose group code equals its template code
-2. Point the app's `push-consent.json` at the new code and redeploy
+2. Point the app's the push consent config at the new code and redeploy
 3. Deactivate the old template
 
 The existing schedule keeps going out to the same people who consented. I rebuilt ten templates this way and all of them were approved. Only one app needed a brand-new consent form, because the old wording could not pass AI review — I moved its send time to 8pm to match the other games while I was there.

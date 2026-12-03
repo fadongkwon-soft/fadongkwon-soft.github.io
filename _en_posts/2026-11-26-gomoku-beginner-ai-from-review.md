@@ -20,7 +20,7 @@ A month earlier we had actually *strengthened* Easy mode after players said it w
 
 ## 1. Why Lowering Block Probability Alone Fails
 
-Our Gomoku AI (`games/gomoku/src/logic.ts`) evaluates moves in priority order: win in one → block opponent's four → create an open four → block opponent's open three → pick from top-scoring positional moves.
+Our Gomoku AI (the Gomoku game logic) evaluates moves in priority order: win in one → block opponent's four → create an open four → block opponent's open three → pick from top-scoring positional moves.
 
 Simply gating "block opponent's four" behind a 45% roll and skipping steps 3–4 looks right on paper, **until execution falls through to step 5**. Because the general shape evaluator assigns massive tactical weights (`300` to `100,000`) to open threes, open fours, and fives, step 5 immediately picks up the exact threat we just tried to ignore.
 
@@ -37,4 +37,4 @@ The result feels natural (stones still cluster around active play) while letting
 
 ## 3. Tests and Localization
 
-We updated `Difficulty` to `'beginner' | 'easy' | 'normal' | 'hard'`, expanded `games/gomoku/test/ai.test.mjs` with regression tests, and added 4-button difficulty selectors across all 9 supported languages. Designing an AI that loses *gracefully* turned out to be just as interesting as making one play well.
+We updated `Difficulty` to `'beginner' | 'easy' | 'normal' | 'hard'`, expanded the Gomoku AI unit tests with regression tests, and added 4-button difficulty selectors across all 9 supported languages. Designing an AI that loses *gracefully* turned out to be just as interesting as making one play well.

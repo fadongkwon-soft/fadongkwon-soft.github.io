@@ -28,7 +28,7 @@ The audit found that the mismatches came not from the new launches but from the 
 
 ### The name is part of the row key
 
-The ledger (`ledger.csv`) overwrites rows keyed by date, platform and app name.
+The ledger (the revenue ledger) overwrites rows keyed by date, platform and app name.
 
 ```python
 def upsert(records):
@@ -39,7 +39,7 @@ def upsert(records):
         rows[k] = r
 ```
 
-The Toss API reports revenue by appName, not by display name. So the collector used a name table (the `toss` section of `apps.json`) to turn each appName into a display name before writing it. That table mapped **one appName to one name**, and it knew nothing about dates.
+The Toss API reports revenue by appName, not by display name. So the collector used a name table (the `toss` section of the app mapping list) to turn each appName into a display name before writing it. That table mapped **one appName to one name**, and it knew nothing about dates.
 
 ```python
 yield dict(date=d['date'], platform='toss', app=alias.get(app, app), ...)
@@ -68,7 +68,7 @@ The direction was clear. The name table needed to know dates. Use the hub name o
 
 ### 1. A hub table with switch dates
 
-I added a `toss_hub` section to `apps.json` with the switch date and hub name for all nine. The existing `toss` table went back to the old individual app names.
+I added a `toss_hub` section to the app mapping list with the switch date and hub name for all nine. The existing `toss` table went back to the old individual app names.
 
 ```json
 "toss_hub": {

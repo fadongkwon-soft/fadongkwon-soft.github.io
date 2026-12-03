@@ -73,7 +73,7 @@ This is the second painful part. Creating the placements is not the finish line.
 3. Rebuild the bundle and **submit it to Apps in Toss for review again.**
 4. Ads only serve once that review passes.
 
-The `ad-groups.json` in each wrapper folder had shipped empty. Filling in the issued `groupId` values is step two.
+The the ad-group config in each wrapper folder had shipped empty. Filling in the issued `groupId` values is step two.
 
 **Before**
 
@@ -98,7 +98,7 @@ Things I wrote down so this does not repeat.
 
 **Monetization goes into the launch checklist.** Until now the checklist ended at "visible in the store." Creating ad placements moves inside it. The further a step sits from the main flow, the more it needs to be written down.
 
-The audit script I built to prevent this (`toss-ad-audit.mjs`) had a hole of its own. Games whose ad calls live inside a shared package never matched strings like `ads.showInterstitial(`, so they were skipped as "no ad calls." I changed it to also count games that pass `ads` into the hearts and ad-gate helpers.
+The audit script I built to prevent this (the ad audit script) had a hole of its own. Games whose ad calls live inside a shared package never matched strings like `ads.showInterstitial(`, so they were skipped as "no ad calls." I changed it to also count games that pass `ads` into the hearts and ad-gate helpers.
 
 **Before**
 

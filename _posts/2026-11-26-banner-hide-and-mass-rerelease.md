@@ -16,7 +16,7 @@ AdMob 이의신청 결과와 별개로, 11월 18~20일 사이 Google Play에 올
 
 ## 1. 125개 앱 소스 전수 점검 결과
 
-`android/app/build.gradle.kts`에 등록된 `adsRealFlavors` 125개(아동 앱 `adsStub` 5종 제외)의 CSS와 레이아웃을 하나하나 확인해 배너 오클릭 위험도를 세 등급으로 나눴습니다.
+안드로이드 빌드 설정에 등록된 `adsRealFlavors` 125개(아동 앱 `adsStub` 5종 제외)의 CSS와 레이아웃을 하나하나 확인해 배너 오클릭 위험도를 세 등급으로 나눴습니다.
 
 | 위험도 | 앱 수 | 주요 특징 |
 |---|---:|---|
@@ -32,7 +32,7 @@ AdMob 이의신청 결과와 별개로, 11월 18~20일 사이 Google Play에 올
 
 ## 2. 래퍼 공통 방어선 4가지
 
-먼저 Android 래퍼(`MainActivity.kt`·`MiniBridge.kt`·`AdManager.kt`·`AdSafety.kt`)와 공용 플랫폼 패키지(`@mini/platform`)에 모든 Play 앱에 공통으로 먹는 방어선을 깔았습니다.
+먼저 Android 래퍼(메인 액티비티·브릿지·광고 안전 모듈)와 공용 플랫폼 패키지(`@mini/platform`)에 모든 Play 앱에 공통으로 먹는 방어선을 깔았습니다.
 
 - **10dp 무반응 여백 띠 + 1dp 구분선**: 웹뷰와 배너 사이에 눌러도 아무 반응 없는 어두운(`#101116`) 10dp 띠를 넣고, 배너 컨테이너 높이를 로드 전부터 적응형 높이(56dp)로 고정해 레이아웃 밀림(CLS)을 막았습니다.
 - **하단·좌우 시스템 인셋 패딩**: `navigationBars() or displayCutout()` 인셋을 루트에 적용해 배너와 제스처 바 겹침을 없앴습니다.

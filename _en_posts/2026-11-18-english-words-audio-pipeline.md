@@ -13,7 +13,7 @@ tags: [english, vocabulary, ffmpeg, github pages, automation, solo developer, de
 
 [English Monsters](/posts/english-monsters/) is an app for learning 3,000 elementary, middle and high school English words by catching monsters. The intro post covers what the app does. This one is about what sits behind it: where the word list came from, how the meanings and example sentences were written and checked, how I made 6,146 voice clips small enough to ship, and how putting those clips on my website stalled the deploy.
 
-The numbers below were re-checked against the planning doc in my monorepo (`hubs/monsters/PLAN.md`), the generation scripts, commit history, and the site repo's commits and GitHub Actions run history.
+The numbers below were re-checked against the planning doc in my monorepo (the Monsters hub plan), the generation scripts, commit history, and the site repo's commits and GitHub Actions run history.
 
 ## 1. The word list: parsed straight from the official table
 
@@ -37,7 +37,7 @@ AI agents wrote meanings and example sentences in batches of 100 words. Keeping 
 | Step | Elementary + middle 2,000 | High school 1,000 |
 |---|---|---|
 | Generation | 20 batches (8 elementary + 12 middle) | 10 batches |
-| Format check `vocab_check.py` | 0 FAIL | 0 FAIL |
+| Format check the vocabulary checker | 0 FAIL | 0 FAIL |
 | Fixes from cross-review | 48 | 27 |
 
 The cross-review fixes are kept in six files, 75 in total. The format check only covers what a script can check: the part of speech is in the allowed set, there are 1–3 meanings of 12 characters or fewer, the example has 3–10 words and actually contains the word (or an inflected form), there is a Korean translation, and nothing in it is unsuitable for kids (drinking, smoking, violence and so on). Whether a meaning is right, and whether the example really uses that meaning, is the review step's job. Words that make poor four-choice questions, such as function words and sensitive words, stay on the study cards but are kept out of quizzes. They are spread evenly so every Day still has at least 18 quizzable words.
@@ -60,7 +60,7 @@ Measured on eight words, Edge TTS's raw output averaged 11.8 KB, about 0.6 secon
 
 At first I trimmed the trailing silence with ffmpeg's `silenceremove` using `stop_periods`. That treated short gaps **inside** a word as the end and cut there. "Responsibility" came out as a 0.34-second clip. Multi-syllable words have tiny silences between syllables, and that is where it cut.
 
-So I used a filter that only trims leading silence, twice, with a reverse in between. The leading silence of the reversed audio is the trailing silence of the original, so both ends get trimmed and the middle of the word is never touched. Here are the filter and the command from the actual script (`games/english-monsters/tools/gen-tts.py`):
+So I used a filter that only trims leading silence, twice, with a reverse in between. The leading silence of the reversed audio is the trailing silence of the original, so both ends get trimmed and the middle of the word is never touched. Here are the filter and the command from the actual script (the TTS generator script):
 
 ```python
 AF = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.06,areverse,"
@@ -84,7 +84,7 @@ There are 2,985 sentences instead of 3,000 because examples shared by two words 
 
 ## 5. Why listening was silent during development
 
-While the clips were being generated, the listening questions in the app made no sound. The cause was the order of the generation script: it writes the list file (`manifest.json`, mapping text to file name) at the very end, **after** thousands of clips are done. While it ran there was no list, so the app decided there were no clips and fell back to browser speech synthesis, which the in-app browser does not have. The result was silence.
+While the clips were being generated, the listening questions in the app made no sound. The cause was the order of the generation script: it writes the list file (the audio manifest, mapping text to file name) at the very end, **after** thousands of clips are done. While it ran there was no list, so the app decided there were no clips and fell back to browser speech synthesis, which the in-app browser does not have. The result was silence.
 
 I made a temporary list, confirmed the 20 Day 1 clips played, and moved on. Once generation finishes the list exists, so the shipped build was fine. But the symptom, "no sound," pointed at the playback code or webview settings first, when the real cause was the order files were written in.
 

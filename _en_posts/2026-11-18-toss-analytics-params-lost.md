@@ -58,7 +58,7 @@ export function logEvent(name: string, params: Record<string, LogValue> = {}): v
 }
 ```
 
-The actual sending happens in the bridge (`toss-bridge.js`) inside each Toss wrapper. That is where the problem was.
+The actual sending happens in the bridge  inside each Toss wrapper. That is where the problem was.
 
 ```js
 // Before

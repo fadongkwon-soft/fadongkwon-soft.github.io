@@ -56,7 +56,7 @@ export function logEvent(name: string, params: Record<string, LogValue> = {}): v
 }
 ```
 
-실제 전송은 토스용 래퍼마다 들어 있는 브릿지(`toss-bridge.js`)가 합니다. 문제는 여기였습니다.
+실제 전송은 토스용 래퍼마다 들어 있는 브릿지(토스 웹 브릿지)가 합니다. 문제는 여기였습니다.
 
 ```js
 // 바꾸기 전

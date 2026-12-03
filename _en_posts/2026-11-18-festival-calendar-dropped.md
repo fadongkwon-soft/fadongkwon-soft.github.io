@@ -13,7 +13,7 @@ tags: [travel, korea travel, app development, solo developer, dev log]
 
 On November 13 I finished a festival calendar app and decided not to ship it. Every screen was there, and type checks, tests, the build and my pre-launch checks all passed. The problem was not the code but the **dates** in the data. Almost no upcoming festivals were in it.
 
-This post covers why I built it, what made me shelve it, and how I tested and threw out the alternative that came up just before I did. The numbers were re-checked against the app folder's status doc (`games/festival-calendar/STATUS.md`), its data report and that day's session log.
+This post covers why I built it, what made me shelve it, and how I tested and threw out the alternative that came up just before I did. The numbers were re-checked against the app folder's status doc (the project status doc), its data report and that day's session log.
 
 ## What I set out to build
 

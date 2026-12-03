@@ -18,7 +18,7 @@ alt_url: /posts/gomoku-beginner-ai-from-review/
 
 ## 1. "확률만 낮추면 되겠지"가 안 통하는 이유
 
-기존 오목 AI(`games/gomoku/src/logic.ts`)는 우선순위 단계로 수를 고릅니다.
+기존 오목 AI(오목 게임 로직)는 우선순위 단계로 수를 고릅니다.
 
 1. 내가 당장 5목을 만들 수 있으면 완성
 2. 상대의 5목(4목)을 막기
@@ -43,8 +43,8 @@ alt_url: /posts/gomoku-beginner-ai-from-review/
 
 ## 3. 테스트와 UI 반영
 
-- `games/gomoku/src/logic.ts`: `Difficulty` 타입을 `'beginner' | 'easy' | 'normal' | 'hard'` 4단계로 확장.
-- `games/gomoku/test/ai.test.mjs`: 생초보 난이도가 기존 3단계를 깨뜨리지 않으면서 의도대로 동작하는지 회귀 테스트 케이스 추가.
-- `games/gomoku/src/i18n.ts`·`main.ts`·`style.css`: 9개 언어 라벨('생초보' / 'Beginner' 등)과 4버튼 난이도 선택 UI 반영.
+- 오목 게임 로직: `Difficulty` 타입을 `'beginner' | 'easy' | 'normal' | 'hard'` 4단계로 확장.
+- 오목 AI 단위 테스트: 생초보 난이도가 기존 3단계를 깨뜨리지 않으면서 의도대로 동작하는지 회귀 테스트 케이스 추가.
+- 오목 다국어·엔트리 모듈·`style.css`: 9개 언어 라벨('생초보' / 'Beginner' 등)과 4버튼 난이도 선택 UI 반영.
 
 별점 4점짜리 한 줄 후기가 자정 자동 수집을 거쳐 이틀 만에 4단계 난이도 패치로 이어졌습니다. AI를 똑똑하게 만드는 것만큼, **"초보가 기분 좋게 이길 수 있게 적당히 져 주는 AI"**를 설계하는 것도 생각보다 손이 가는 재미있는 문제였습니다.

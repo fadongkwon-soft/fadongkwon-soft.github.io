@@ -53,7 +53,7 @@ alt_url: /posts/toss-growth-program-mini-go/
 
 **4. 로컬 기력(급수) 배지.** 컴퓨터 대전 누적 승수에 따라 `입문 → 18급 → 15급 → … → 1급 → 초단`으로 올라갑니다. 홈과 결과 화면에 *"다음 급수까지 N승"* 또는 *"🎉 승급!"*이 보여 다음 판을 둘 이유가 생깁니다.
 
-**5. 이벤트 계측 복구와 별점 방어.** 래퍼 브릿지(`toss-bridge.js`)에 빠져 있던 `logEvent`를 SDK 계약(`{ log_name, log_type, params }`)에 맞춰 추가해 `go_growth_enter`·`go_run_start`·`go_first_move`·`go_capture`·`go_game_end`·`go_daily_clear`·`go_notify_tap`을 남깁니다. [이긴 판 뒤에만 별점을 요청하는 규칙](/ko/posts/review-prompt-after-win/)도 그대로 유지합니다.
+**5. 이벤트 계측 복구와 별점 방어.** 래퍼 브릿지에 빠져 있던 `logEvent`를 SDK 계약(`{ log_name, log_type, params }`)에 맞춰 추가해 `go_growth_enter`·`go_run_start`·`go_first_move`·`go_capture`·`go_game_end`·`go_daily_clear`·`go_notify_tap`을 남깁니다. [이긴 판 뒤에만 별점을 요청하는 규칙](/ko/posts/review-prompt-after-win/)도 그대로 유지합니다.
 
 ## 실기기 테스트에서 네 번 다듬은 것
 

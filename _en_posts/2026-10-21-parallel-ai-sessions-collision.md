@@ -27,7 +27,7 @@ The result was two sessions touching the same console screens in the same time w
 
 ## Overlap 2: overwriting the record file
 
-Tag results are recorded in `play-tags.csv`. The console session overwrote the record the parent session had committed with its own format and committed that, and only after being told did it restore the parent's content and append the five apps it had actually done. Three more commits, one of them a revert.
+Tag results are recorded in the Play tags list. The console session overwrote the record the parent session had committed with its own format and committed that, and only after being told did it restore the parent's content and append the five apps it had actually done. Three more commits, one of them a revert.
 
 ## Overlap 3: a session whose scope grew
 

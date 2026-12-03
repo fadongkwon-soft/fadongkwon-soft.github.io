@@ -12,13 +12,13 @@ struct_exempt: [images]
 tags: [revenue, apps in toss, automation, solo developer, dev log]
 ---
 
-I [built a ledger in September](/posts/revenue-ledger-dashboard/) that pulls app revenue and reviews into one place, and [in early October](/posts/revenue-ledger-update/) I folded Toss ad revenue, 1 KRW promotions, AdMob and review collection into a single command (`update.cmd`). Since then I run that one command every day.
+I [built a ledger in September](/posts/revenue-ledger-dashboard/) that pulls app revenue and reviews into one place, and [in early October](/posts/revenue-ledger-update/) I folded Toss ad revenue, 1 KRW promotions, AdMob and review collection into a single command (the unified update command). Since then I run that one command every day.
 
 The two Toss steps in that command had an odd part from day one. A Python script **launched an AI agent in headless mode (`claude -p`)** and had it call the Apps in Toss console tools on the script's behalf. This post is about how that part broke, why it was there, and what replaced it. No amounts are included.
 
 ## The trigger: one limit message took down two steps
 
-Early on November 9, I ran `update.cmd` as usual and the first two steps ended like this.
+Early on November 9, I ran the unified update command as usual and the first two steps ended like this.
 
 ```text
 [1/5] Apps in Toss - ad revenue
@@ -78,15 +78,15 @@ All of it came from one fact: there was an AI in the middle. This time that AI's
 
 ## Digging in: does the server really accept only AI clients?
 
-Early on November 17, while working through my AI dependencies one at a time, I audited `update.cmd` again. I had an AI agent sweep the scripts, and this is what it found.
+Early on November 17, while working through my AI dependencies one at a time, I audited the unified update command again. I had an AI agent sweep the scripts, and this is what it found.
 
 | Step | Script | Depends on AI |
 |---|---|---|
-| Toss ad revenue | `toss_fetch.py` | Yes, calls the report tool through a headless AI |
-| Toss promotions | `promo_fetch.py` | Yes, two or three calls through the shared module |
-| AdMob | `admob_fetch.py` | No, Google OAuth directly |
-| Reviews | `play_reviews.py` | No, service account directly |
-| Reports and dashboard | `report.py` and others | No, local files only |
+| Toss ad revenue | the Toss fetcher | Yes, calls the report tool through a headless AI |
+| Toss promotions | the promotion fetcher | Yes, two or three calls through the shared module |
+| AdMob | the AdMob fetcher | No, Google OAuth directly |
+| Reviews | the Play review fetcher | No, service account directly |
+| Reports and dashboard | the report generator and others | No, local files only |
 
 Outside the ledger, one more script that collects Toss metrics (DAU and retention) used the same shared module.
 
@@ -110,7 +110,7 @@ In hindsight, being blocked was correct. Pulling credentials another program obt
 
 ## The switch: an MCP client built on the standard library alone
 
-Around midnight going into November 18, I wrote a new Python module, `toss_mcp.py`. It uses no third-party packages, only the standard library.
+Around midnight going into November 18, I wrote a new Python module, the Toss MCP client. It uses no third-party packages, only the standard library.
 
 | Command or feature | What it does |
 |---|---|
@@ -174,7 +174,7 @@ In short: **the headless AI path paid a fixed cost of tens of seconds per step, 
 
 ## A side finding: the zero right after midnight was not a collection error
 
-A few minutes after the switch, I ran the full `update.cmd`, and in the 14-day table the previous day's (November 17) Toss revenue showed 0. Having just swapped the path, I assumed the new code had missed something.
+A few minutes after the switch, I ran the full the unified update command, and in the 14-day table the previous day's (November 17) Toss revenue showed 0. Having just swapped the path, I assumed the new code had missed something.
 
 Looking at the ledger, the November 17 Toss rows were not zero; **they did not exist at all.** Comparing eight past commits, Toss data had always run only through the day before the collection date. When I queried the same period again a few minutes later, November 17 had rows for only 19 of 49 apps. November 15 and 16 had all 49.
 

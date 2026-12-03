@@ -22,7 +22,7 @@ On 15 September I wrote about [the ledger that gathers revenue from 27 apps into
 - Our ad account suspension ended on 24 September, so **ad revenue from the Google Play apps** started coming in again.
 - On 1 October we started a **1 KRW promotion** on the Toss benefits tab ([how it started](/posts/toss-one-won-promotion/)). Now we need to watch the money going out as well as the money coming in.
 
-So the `update.cmd` I run every morning now has five steps.
+So the the unified update command I run every morning now has five steps.
 
 | Step | What it collects | Source |
 | --- | --- | --- |

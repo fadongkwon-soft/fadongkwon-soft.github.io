@@ -26,7 +26,7 @@ alt_url: /posts/ledger-double-count-after-rename/
 
 ### 행의 키에 이름이 들어 있습니다
 
-장부(`ledger.csv`)는 날짜·플랫폼·앱 이름을 키로 행을 덮어씁니다.
+장부(수익 장부)는 날짜·플랫폼·앱 이름을 키로 행을 덮어씁니다.
 
 ```python
 def upsert(records):
@@ -37,7 +37,7 @@ def upsert(records):
         rows[k] = r
 ```
 
-토스 API는 앱 이름이 아니라 appName으로 수익을 줍니다. 그래서 수집기는 이름표(`apps.json`의 `toss` 항목)로 appName을 표시 이름으로 바꾼 뒤 장부에 넣었습니다. 이름표는 **appName 하나에 이름 하나**였고, 날짜를 몰랐습니다.
+토스 API는 앱 이름이 아니라 appName으로 수익을 줍니다. 그래서 수집기는 이름표(앱 매핑 목록의 `toss` 항목)로 appName을 표시 이름으로 바꾼 뒤 장부에 넣었습니다. 이름표는 **appName 하나에 이름 하나**였고, 날짜를 몰랐습니다.
 
 ```python
 yield dict(date=d['date'], platform='toss', app=alias.get(app, app), ...)
@@ -66,7 +66,7 @@ yield dict(date=d['date'], platform='toss', app=alias.get(app, app), ...)
 
 ### 1. 전환일을 가진 허브 표
 
-`apps.json`에 `toss_hub` 항목을 새로 넣고, 9건 모두 전환일과 허브 이름을 적었습니다. 기존 `toss` 이름표는 옛 개별 앱 이름으로 되돌렸습니다.
+앱 매핑 목록에 `toss_hub` 항목을 새로 넣고, 9건 모두 전환일과 허브 이름을 적었습니다. 기존 `toss` 이름표는 옛 개별 앱 이름으로 되돌렸습니다.
 
 ```json
 "toss_hub": {

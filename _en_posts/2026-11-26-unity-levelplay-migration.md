@@ -20,9 +20,9 @@ Over the past week, we adopted **Unity LevelPlay mediation + Unity Ads**, starti
 
 Our Android wrapper (`apps-in-toss-games/android/app`) builds over 120 product flavors. Branching by app name in Kotlin would quickly become unmaintainable, so we made the **presence of a single config file** the switch:
 
-- If `android/levelplay-<id>.properties` exists, Gradle automatically wires that flavor to the `adsLevelPlay` source set.
-- `levelplay-*.properties` is gitignored so keys never touch the repository.
-- Both `AdManager.kt` and `ConsentManager.kt` preserve the exact same public contract as `adsReal`. `MainActivity.kt`, `MiniBridge.kt`, and all 100+ web games stay completely unaware of which ad SDK sits underneath.
+- If per-app LevelPlay configs exists, Gradle automatically wires that flavor to the `adsLevelPlay` source set.
+- per-app LevelPlay configs is gitignored so keys never touch the repository.
+- Both `AdManager.kt` and the consent manager preserve the exact same public contract as `adsReal`. `MainActivity.kt`, `MiniBridge.kt`, and all 100+ web games stay completely unaware of which ad SDK sits underneath.
 
 Apps in Toss builds use Toss IAA, so none of those bundles were touched.
 
@@ -30,7 +30,7 @@ Apps in Toss builds use Toss IAA, so none of those bundles were touched.
 
 Leaving Google Mobile Ads or `com.google.android.gms.ads.APPLICATION_ID` behind in manifests only adds bloat and confusion.
 
-- We moved the UMP `ConsentManager.kt` into `src/adsUmp/` so only legacy flavors pull it in.
+- We moved the UMP the consent manager into `src/adsUmp/` so only legacy flavors pull it in.
 - `src/adsLevelPlay/AndroidManifest.xml` omits `APPLICATION_ID` entirely and declares only `com.google.android.gms.permission.AD_ID`.
 - Dependencies are scoped to `mediation-sdk:9.8.0` and `unityads-adapter:5.17.0` (bundling Unity Ads SDK 4.22.0).
 

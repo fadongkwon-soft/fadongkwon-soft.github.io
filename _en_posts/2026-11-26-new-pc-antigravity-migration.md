@@ -14,7 +14,7 @@ tags: [workflow, android, automation, indiedev, devlog]
 
 Migrating a solo studio with over 100 apps to a new PC is never just `git clone`. Alongside seven repositories, you have upload keystores, 120+ gitignored ad config files, service-account JSONs, wireless ADB keys, scheduled automations, and months of hard-won operational rules.
 
-On November 20, we moved our entire workflow to a new PC running **Antigravity** using a dedicated handoff document (`antigravity-handoff-new-pc-2026-11-20.md`). Here is the checklist that kept the move smooth.
+On November 20, we moved our entire workflow to a new PC running **Antigravity** using a dedicated handoff document (the migration handoff doc). Here is the checklist that kept the move smooth.
 
 ## 1. Start With a Read-Only Verification Prompt
 
@@ -22,13 +22,13 @@ Before building anything on the new machine, we ran a read-only audit prompt to 
 
 1. **All 7 core repositories**: `.claude`, `apps-in-toss`, `apps-in-toss-games`, `quiz-apps`, `revenue-ledger`, `tarot-content`, and `fadongkwon-soft.github.io`.
 2. **Secrets & signing keys (existence only—never print contents)**: `.jks` keystores, `keystore.properties`, 121 `admob-*.properties` files, `play_service_account.json`, OAuth tokens, `.env`, and `.git/hooks` secret-scanning hooks.
-3. **Toolchain health**: `git`, Node 24 + `pnpm`, Python 3.14, `ffmpeg`, `adb`, `checklist_state.py`, `play.py`, and Gradle sync.
+3. **Toolchain health**: `git`, Node 24 + `pnpm`, Python 3.14, `ffmpeg`, `adb`, the checklist and Play deployment scripts, and Gradle sync.
 4. **Automations & MCP**: 3 scheduled sidecars under `~/.gemini/config/sidecars/` and `apps-in-toss-console` MCP.
 
 ## 2. Three Windows Build Traps to Fix Immediately
 
 - **Gradle 8.11.1 vs. JBR 25**: Bundled JBR 25 breaks Gradle 8.11.1; pinning `JAVA_HOME` to JDK 18 fixes it.
-- **Stale `local.properties` SDK path**: The old machine had a sandboxed SDK path. Pointing `local.properties` and `ANDROID_AVD_HOME` to clean host paths prevented silent build failures.
+- **Stale the local SDK path config SDK path**: The old machine had a sandboxed SDK path. Pointing the local SDK path config and `ANDROID_AVD_HOME` to clean host paths prevented silent build failures.
 - **PowerShell 5.1 UTF-8 BOM**: Always run Python with `-X utf8` and avoid BOM-writing cmdlets on Jekyll pages or wrapper scripts.
 
 ## 3. Carry Over Operating Rules Explicitly

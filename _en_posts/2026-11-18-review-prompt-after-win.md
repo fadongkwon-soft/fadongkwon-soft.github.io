@@ -53,7 +53,7 @@ There was also a control. [Tap Bird](/posts/toss-growth-program-tap-bird/) enter
 
 ## When the rating prompt was firing
 
-So I reread the shared gate that requests the rating dialog. My mini games live in one monorepo and share packages, and the decision to ask for a rating is made in one place, `packages/platform/src/review.ts`. Every game calls `pushConsent.noteRun()` when a round ends, and that call evaluates both the push-consent sheet and the rating gate.
+So I reread the shared gate that requests the rating dialog. My mini games live in one monorepo and share packages, and the decision to ask for a rating is made in one place, the shared review-prompt module. Every game calls `pushConsent.noteRun()` when a round ends, and that call evaluates both the push-consent sheet and the rating gate.
 
 At the time, the gate looked like this.
 
@@ -90,7 +90,7 @@ Even without a fully proven cause, there was enough reason to change it. Right a
 
 The implementation took one turn. My first idea was to call `noteRun()` only on wins, but then losses would not be counted at all. `noteRun()` also increments the rating gate's play count, the hub home screen's "today's mission" progress and the push-consent decision, so dropping losses would throw all of those off. Instead I changed the contract so that **every game is still counted, the outcome is passed as an argument, and the gate does the filtering**.
 
-Here is the change in the shared gate (`review.ts`).
+Here is the change in the shared gate (the review-prompt module).
 
 ```ts
 // before

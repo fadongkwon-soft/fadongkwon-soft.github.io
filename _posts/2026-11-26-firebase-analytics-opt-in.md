@@ -20,7 +20,7 @@ Firebase Analytics를 붙일 때 가장 먼저 정한 제약은 세 가지였습
 
 1. **아동 대상 앱 완전 배제**: `math-monsters`, `hangul-monsters`, `english-monsters`, `hub-monsters`, `korean-history` 등 아동·가족 정책 대상(`adsStub`) 앱에는 Firebase SDK 자체를 넣지 않고, 초기화 경로에도 태우지 않습니다.
 2. **광고 식별자·개인맞춤 신호 차단**: 우리가 필요한 건 "어느 앱에서 갑자기 비정상적인 노출·클릭·세션이 튀었는가"이지, 사용자 프로파일링이나 리타게팅이 아닙니다.
-3. **flavor 단위 선택적 활성화**: `adsLevelPlay` 전환 대상 앱에만 `AnalyticsTracker.kt`를 연결하고, 나머지 flavor에는 빈 스텁(`no-op`)을 둬서 빌드와 동작에 영향이 없게 분리했습니다.
+3. **flavor 단위 선택적 활성화**: `adsLevelPlay` 전환 대상 앱에만 Analytics 추적 모듈를 연결하고, 나머지 flavor에는 빈 스텁(`no-op`)을 둬서 빌드와 동작에 영향이 없게 분리했습니다.
 
 ## 2. 매니페스트에서 광고 신호 4종을 명시적으로 껐다
 
@@ -49,7 +49,7 @@ Firebase Analytics를 붙일 때 가장 먼저 정한 제약은 세 가지였습
 
 ## 3. 소스셋 분리: 본체 코드는 Firebase를 모른다
 
-`adsLevelPlay` 소스셋에 실제 `AnalyticsTracker.kt`(82줄)를 두고, 기본 `main`(또는 비대상 소스셋)에는 14줄짜리 빈 스텁 `AnalyticsTracker.kt`를 뒀습니다.
+`adsLevelPlay` 소스셋에 실제 Analytics 추적 모듈(82줄)를 두고, 기본 `main`(또는 비대상 소스셋)에는 14줄짜리 빈 스텁 Analytics 추적 모듈를 뒀습니다.
 
 - `MainActivity.kt`와 `AdManager.kt`는 `AnalyticsTracker`의 얇은 메서드만 호출합니다.
 - Firebase `google-services.json`도 `.gitignore`로 관리하고, Gradle 설정(`build.gradle.kts`)에서 대상 flavor에만 선택적으로 플러그인과 의존성을 적용합니다.

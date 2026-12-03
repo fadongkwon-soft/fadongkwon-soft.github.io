@@ -17,7 +17,7 @@ The catch is that **people are not the only ones ticking boxes**. An AI agent th
 
 ## Round one: a local server
 
-The first fix was a small Python server. The page posted checks and notes to a server on `127.0.0.1`, the server wrote them to `checklist-state.json`, and the agent read and wrote the same file with a script. Every 10 seconds the page re-read the server to pick up the other side's changes.
+The first fix was a small Python server. The page posted checks and notes to a server on `127.0.0.1`, the server wrote them to the checklist state file, and the agent read and wrote the same file with a script. Every 10 seconds the page re-read the server to pick up the other side's changes.
 
 It worked, but **keeping the server running** remained a chore. A server the agent launched from a shell died when that shell ended, after which the page quietly showed stale state and saved only locally. Adding it to the startup folder was an option, but the honest assessment was "I'm not putting something in startup for a checklist I won't use forever."
 
@@ -27,7 +27,7 @@ A page opened over `file://` cannot even `fetch` the file next to it, let alone 
 
 The structure:
 
-- **Connect**: a button opens `showOpenFilePicker` and the user picks `checklist-state.json`. The handle is stored in **IndexedDB**. Handles are serializable objects, so they can be saved.
+- **Connect**: a button opens `showOpenFilePicker` and the user picks the checklist state file. The handle is stored in **IndexedDB**. Handles are serializable objects, so they can be saved.
 - **Read**: every 10 seconds, and whenever the window regains focus, the page reads the file with `handle.getFile()` and merges.
 - **Write**: when a check or note changes, the page re-reads the file, layers the changed entries on top, and writes the whole thing with `createWritable()`. Writes are serialized through a promise chain so they never overlap.
 - **Merge rule**: every entry carries `{done, at, by}` and **the later timestamp wins**. The file format is the same as the server era, so not a single line of the agent-side script changed. The change history accumulates in a `log` inside the same file.

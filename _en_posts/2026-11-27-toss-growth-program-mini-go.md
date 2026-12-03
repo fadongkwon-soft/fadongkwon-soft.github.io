@@ -54,7 +54,7 @@ With Tap Bird and Gomoku, I patched the first screen and fixed a landing-URL det
 
 **4. Local kyu/dan rank badges.** Cumulative AI wins progress your local rank from `Novice → 18 Kyu → 15 Kyu → … → 1 Kyu → 1 Dan`, showing *"N wins to next rank"* or *"🎉 Promoted!"* on the result screen.
 
-**5. Event tracking restored and win-only reviews kept.** Added the missing `logEvent` method to the Toss wrapper (`toss-bridge.js`) using the SDK's `{ log_name, log_type, params }` contract to track `go_growth_enter`, `go_run_start`, `go_first_move`, `go_capture`, `go_game_end`, `go_daily_clear`, and `go_notify_tap`. The fix to [only prompt for a review after a win](/posts/review-prompt-after-win/) remains in place.
+**5. Event tracking restored and win-only reviews kept.** Added the missing `logEvent` method to the Toss wrapper  using the SDK's `{ log_name, log_type, params }` contract to track `go_growth_enter`, `go_run_start`, `go_first_move`, `go_capture`, `go_game_end`, `go_daily_clear`, and `go_notify_tap`. The fix to [only prompt for a review after a win](/posts/review-prompt-after-win/) remains in place.
 
 ## Four rounds of real-device polish
 

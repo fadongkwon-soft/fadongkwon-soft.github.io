@@ -18,9 +18,9 @@ alt_url: /posts/unity-levelplay-migration/
 
 모노레포(`apps-in-toss-games/android/app`)에는 120개가 넘는 product flavor가 들어 있습니다. 이걸 일일이 분기 코드로 나누면 유지보수가 불가능해집니다. 그래서 **설정 파일 존재 자체를 스위치**로 삼았습니다.
 
-- `android/levelplay-<id>.properties` 파일이 있으면 해당 flavor를 자동으로 `adsLevelPlay` 소스셋으로 배정합니다.
+- 앱별 LevelPlay 설정 파일 파일이 있으면 해당 flavor를 자동으로 `adsLevelPlay` 소스셋으로 배정합니다.
 - 이 파일은 `.gitignore`에 넣어 키가 저장소에 올라가지 않게 막습니다.
-- `AdManager.kt`와 `ConsentManager.kt`의 **공개 계약(메서드 시그니처)**을 기존 `adsReal`과 똑같이 맞췄습니다. 덕분에 `MainActivity.kt`, `MiniBridge.kt`, 그리고 100여 개 웹 게임 소스는 광고 네트워크가 바뀌었다는 사실조차 모른 채 그대로 동작합니다.
+- `AdManager.kt`와 동의 관리 모듈의 **공개 계약(메서드 시그니처)**을 기존 `adsReal`과 똑같이 맞췄습니다. 덕분에 `MainActivity.kt`, `MiniBridge.kt`, 그리고 100여 개 웹 게임 소스는 광고 네트워크가 바뀌었다는 사실조차 모른 채 그대로 동작합니다.
 
 토스(앱인토스) 쪽은 토스 자체 IAA를 쓰기 때문에 한 줄도 건드리지 않았습니다.
 
@@ -28,7 +28,7 @@ alt_url: /posts/unity-levelplay-migration/
 
 AdMob 계정이 종료된 상태에서 Google Mobile Ads SDK나 `com.google.android.gms.ads.APPLICATION_ID` 메타데이터가 매니페스트에 남아 있으면 혼선과 불필요한 용량만 늘어납니다.
 
-- 기존 UMP 기반 `ConsentManager.kt`는 `src/adsUmp/`로 분리해 기존 flavor에만 남겼습니다.
+- 기존 UMP 기반 동의 관리 모듈는 `src/adsUmp/`로 분리해 기존 flavor에만 남겼습니다.
 - `adsLevelPlay` 전용 `AndroidManifest.xml`을 두고, `APPLICATION_ID` 없이 targetSdk 33+ 필수 권한인 `com.google.android.gms.permission.AD_ID`만 선언했습니다.
 - 의존성은 `mediation-sdk:9.8.0`과 `unityads-adapter:5.17.0`(Unity Ads SDK 4.22.0 포함)으로 묶었습니다.
 
@@ -76,4 +76,4 @@ SDK만 바꾼다고 끝이 아닙니다. Play 콘솔과 사이트 쪽도 함께 
 1. **미출시 신작 7종 선제 심사 제출**: 어차피 첫 심사를 받아야 하는 앱들이니 처음부터 LevelPlay를 넣어 제출했습니다(이 중 6종은 11월 24일 승인 완료).
 2. **기존 라이브 앱 순차 전환**: 10종씩 묶어 P2 1차 10종, P2 2차 10종을 LevelPlay + Firebase Analytics 구성으로 전환하고 있습니다.
 
-아직 전체 앱 이관이 끝난 것은 아니지만, `levelplay-<id>.properties` 파일만 추가하면 같은 파이프라인으로 안전하게 넘어갈 수 있는 틀은 완성됐습니다. 나머지 앱 전환과 실트래픽 체결 결과는 데이터가 쌓이는 대로 이어서 기록하겠습니다.
+아직 전체 앱 이관이 끝난 것은 아니지만, 앱별 LevelPlay 설정 파일 파일만 추가하면 같은 파이프라인으로 안전하게 넘어갈 수 있는 틀은 완성됐습니다. 나머지 앱 전환과 실트래픽 체결 결과는 데이터가 쌓이는 대로 이어서 기록하겠습니다.
