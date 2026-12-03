@@ -24,7 +24,7 @@ On the night of November 26, right after pushing three new app posts (`16ddfdd`)
 | `45819335254` | `7d1375f` | cancelled | Added the 7 English tag pages |
 | `45819381808` | `40ce233` | **success** | **Stripped UTF-8 BOM** from the 7 tag files → build and deploy passed |
 
-On Windows, creating markdown files with a **UTF-8 BOM** prevents Jekyll from recognizing the opening `---` front matter delimiter, breaking metadata or failing `htmlproofer` checks. It was a timely reminder of why [i18n_structcheck.py](file:///d:/Workspace/Github/fadongkwon-soft.github.io/tools/i18n_structcheck.py) checks front matter and BOMs.
+On Windows, creating markdown files with a **UTF-8 BOM** prevents Jekyll from recognizing the opening `---` front matter delimiter, breaking metadata or failing `htmlproofer` checks. It was a timely reminder of why `i18n_structcheck.py` checks front matter and BOMs.
 
 ## 2. Nightly automation status and adding TikTok scripts
 

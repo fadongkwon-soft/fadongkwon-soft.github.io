@@ -23,7 +23,7 @@ alt_url: /posts/jekyll-bom-fix-and-automation-update/
 | `45819335254` | `7d1375f` | cancelled | 영문 태그 페이지 7종 추가 |
 | `45819381808` | `40ce233` | **success** | 태그 페이지 7종의 **UTF-8 BOM 제거** → 빌드·배포 정상 복구 |
 
-Windows 환경(PowerShell 등)에서 파일을 생성할 때 **UTF-8 BOM**이 앞머리에 붙으면, Jekyll이 front matter의 `---`를 인식하지 못해 문서를 통째로 깨뜨리거나 `htmlproofer` 링크 검증에서 떨어집니다. 우리 저장소의 [i18n_structcheck.py](file:///d:/Workspace/Github/fadongkwon-soft.github.io/tools/i18n_structcheck.py)가 front matter와 BOM을 검사하는 이유를 몸소 다시 확인한 셈입니다.
+Windows 환경(PowerShell 등)에서 파일을 생성할 때 **UTF-8 BOM**이 앞머리에 붙으면, Jekyll이 front matter의 `---`를 인식하지 못해 문서를 통째로 깨뜨리거나 `htmlproofer` 링크 검증에서 떨어집니다. 우리 저장소의 `i18n_structcheck.py`가 front matter와 BOM을 검사하는 이유를 몸소 다시 확인한 셈입니다.
 
 ## 2. 야간 예약 자동화 3종 운영 현황과 TikTok 확장
 

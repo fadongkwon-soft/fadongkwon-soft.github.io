@@ -26,7 +26,7 @@ Although adopting the API isn't mandatory yet, waiting until the deadline with 1
 
 ## 2. Auditing all 129 apps in `registry/apps.csv`
 
-On December 1, I also ran a full cross-check against [apps.csv](file:///d:/Workspace/Github/fadongkwon-soft.github.io/apps.csv) to make sure no finished app was sitting unpublished:
+On December 1, I also ran a full cross-check against `apps.csv` to make sure no finished app was sitting unpublished:
 
 - **`registry/apps.csv` (129 apps):** **129/129 marked `play=1`** (0 missing).
 - **`hubs/` and certification CBT apps:** All `play=1`.

@@ -15,7 +15,7 @@ alt_url: /posts/play-rejection-and-policy-center-lag/
 
 ## 1. URL이 멀쩡한데도 반려된 이유: `en-US` 문구의 함정
 
-원인은 링크가 아니라 [play-listings.json](file:///d:/Workspace/apps-in-toss-games/store-assets/forest-map/play-listings.json)의 **`자세한 설명 (en-US)` 문구 자체**였습니다.
+원인은 링크가 아니라 `play-listings.json`의 **`자세한 설명 (en-US)` 문구 자체**였습니다.
 
 1. **`local governments` 복수 표현:** 영문 설명 안에 *"which compiles local government records..."*, *"contains 186 records from South Korean local governments"* 같은 문장이 들어 있었습니다. 영문만 훑어보는 심사원 입장에서는 **"한국의 여러 지자체에서 데이터를 가져오는데, 지자체 URL 출처는 하나도 안 적었다"**고 읽힐 수밖에 없었습니다.
 2. **출처 제목 복수형 + 참고 기관 URL 혼재:** 실제 사용한 데이터셋은 공공데이터포털(`data.go.kr`) 표준데이터셋 **단 1개(ID `15013111`)**인데, 출처 제목을 복수형(`Official Data Sources`)으로 쓰고 행안부(`mois.go.kr`)·산림청(`english.forest.go.kr`) URL까지 5개를 나열하니 오히려 "여러 기관에서 모으는 앱인데 일부 출처가 빠졌다"는 오해를 키웠습니다.

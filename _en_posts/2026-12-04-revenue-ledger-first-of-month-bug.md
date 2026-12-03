@@ -18,8 +18,8 @@ On the morning of December 1, running `D:\Workspace\revenue-ledger\update.cmd` f
 
 The bug came from how finalized dates collided with the default month filter:
 
-1. On `2026-12-01`, both Toss and LevelPlay had finalized entries in [ledger.csv](file:///D:/Workspace/revenue-ledger/ledger.csv) only through **yesterday (`2026-11-30`)**.
-2. Running [report.py](file:///D:/Workspace/revenue-ledger/report.py) without arguments defaulted to the current month (`2026-12`), found zero rows, and called `sys.exit(...)` immediately.
+1. On `2026-12-01`, both Toss and LevelPlay had finalized entries in `ledger.csv` only through **yesterday (`2026-11-30`)**.
+2. Running `report.py` without arguments defaulted to the current month (`2026-12`), found zero rows, and called `sys.exit(...)` immediately.
 3. That prevented execution from ever reaching `summary()` (which prints the trailing 14-day revenue table).
 
 **The fix:** When no month argument is passed and the current month has no rows yet, `report.py` now falls back automatically to the latest month present in the ledger (`2026-11`). Re-running it cleanly generated `report.md` and the 14-day summary (`79,089 KRW` Toss + `5,037 KRW` Play = `84,126 KRW` total for Nov 17–30).

@@ -25,7 +25,7 @@ alt_url: /posts/play-age-signals-and-129-apps-batch/
 
 ## 2. `registry/apps.csv` 129종 전수 출시 점검
 
-12월 1일에는 "혹시 만들어 두고 Google Play에 올리지 않은 앱이 있나?" 싶어 전체 저장소와 [apps.csv](file:///d:/Workspace/Github/fadongkwon-soft.github.io/apps.csv)를 전수 대조했습니다.
+12월 1일에는 "혹시 만들어 두고 Google Play에 올리지 않은 앱이 있나?" 싶어 전체 저장소와 `apps.csv`를 전수 대조했습니다.
 
 - **`registry/apps.csv` (129종):** **129/129 전부 `play=1` (Play 출시 완료)** — 누락 0건.
 - **`hubs/` (전체 허브) 및 자격증 CBT:** 전부 `play=1` 완료.
