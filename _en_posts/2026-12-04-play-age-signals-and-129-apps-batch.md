@@ -3,13 +3,13 @@ title: "Preemptively Integrating Play Age Signals API Across 129 Apps and Batch 
 description: "After receiving Google Play's notice on US and Brazil age assurance laws, I integrated Play Age Signals API (0.0.6) into the shared Android wrapper ahead of schedule, audited all 129 apps in registry/apps.csv, and shipped Batch 9 (10 Release AABs)."
 date: 2026-12-04 00:50:00 +0900
 categories: [Devlog, Engineering]
-tags: [google play, android, app launch, automation, policy update, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_play-age-signals-and-129-apps-batch/cover.png
   alt: Summary cover for Play Age Signals integration and 129-app batch management
 permalink: /posts/play-age-signals-and-129-apps-batch/
 alt_url: /ko/posts/play-age-signals-and-129-apps-batch/
+tags: [google play, android, app launch, automation, policy update, solo developer, dev log]
 ---
 
 Once you manage more than 100 apps, the scariest scenario is **scrambling to patch and rebuild all of them right before a platform deadline**. When a Google Play email arrived regarding upcoming US and Brazil age-assurance laws, I decided to bake the integration into our shared Android wrapper immediately so every future batch release picks it up automatically.

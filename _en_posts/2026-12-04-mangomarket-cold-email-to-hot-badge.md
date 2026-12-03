@@ -3,13 +3,13 @@ title: "From a Spam-Folder Cold Email to a 1-Month HOT Badge and Backlinks on Ma
 description: "How I vetted a cold email from Korean indie maker directory MangoMarket (mangomarket.ai.kr) found in Gmail spam, submitted Gonu and Nursing Assistant Quiz using 2 free credits, and earned 1-month HOT badges plus SEO backlinks."
 date: 2026-12-04 00:40:00 +0900
 categories: [Devlog, Platform]
-tags: [marketing, seo, indiedev, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_mangomarket-cold-email-to-hot-badge/cover.png
   alt: Summary cover from spam-folder cold email vetting to HOT badge and backlinks
 permalink: /posts/mangomarket-cold-email-to-hot-badge/
 alt_url: /ko/posts/mangomarket-cold-email-to-hot-badge/
+tags: [marketing, seo, indiedev, solo developer, dev log]
 ---
 
 On November 25, while clearing out my Gmail spam folder, I noticed an outreach email from **MangoMarket (`mangomarket.ai.kr`)**, a Korean directory for indie makers and solo developers. Instead of deleting it immediately, I decided to verify whether it was a legitimate free exposure and backlink opportunity.

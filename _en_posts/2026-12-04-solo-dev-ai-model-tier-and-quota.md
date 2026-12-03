@@ -3,13 +3,13 @@ title: "A Solo Developer's Guide to Choosing AI Model Tiers and Managing Token Q
 description: "How I split daily coding (Gemini 4 Neon), lightweight tasks (Hydrogen), and deep design (Carbon/Orchestrator) in Antigravity, while accounting for 1M vs 200K context windows and separate quota pools."
 date: 2026-12-04 01:30:00 +0900
 categories: [Devlog, Engineering]
-tags: [workflow, productivity, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_solo-dev-ai-model-tier-and-quota/cover.png
   alt: Summary cover for solo developer AI model tier and quota management
 permalink: /posts/solo-dev-ai-model-tier-and-quota/
 alt_url: /ko/posts/solo-dev-ai-model-tier-and-quota/
+tags: [workflow, productivity, solo developer, dev log]
 ---
 
 With more AI models showing up in Antigravity, it helps to have a clear rule of thumb for which model to keep as a daily driver and when to step up or down to save quota without slowing down. Here is the practical tiering and quota playbook I am using.

@@ -3,13 +3,13 @@ title: "Google Play Repeated Rejections and the Policy Center Snapshot Lag"
 description: "Why Korea Forest Map - Stamps kept getting rejected over 'missing sources' despite valid HTTP 200 URLs, how simplifying the en-US listing resolved it, and why the Play Console Policy Center keeps showing old violations until re-review passes."
 date: 2026-12-04 01:10:00 +0900
 categories: [Devlog, Platform]
-tags: [google play, app review, opendata, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_play-rejection-and-policy-center-lag/cover.png
   alt: Summary cover for Google Play repeated rejections and Policy Center lag
 permalink: /posts/play-rejection-and-policy-center-lag/
 alt_url: /ko/posts/play-rejection-and-policy-center-lag/
+tags: [google play, app review, opendata, solo developer, dev log]
 ---
 
 In late November, `Korea Forest Map - Stamps` (`com.fadongkwon.forest_map`) was repeatedly rejected by Google Play review. Even though all five listed URLs returned HTTP `200`, the rejection notice kept claiming *"two or more sources appear to be used, not all sources listed"*—and even after submitting a fix, the Policy Center page still displayed the old violation.

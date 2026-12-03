@@ -3,13 +3,13 @@ title: "Responding to Toss's 500-Organic-User Ad Policy and Switching 9 Apps to 
 description: "Preparing for Apps in Toss's December 26 in-app ad policy (500 cumulative organic visitors) by building a home-screen shortcut nudge in @mini/platform and replacing 1-KRW promotions with 5-KRW promotions across 9 apps."
 date: 2026-12-04 00:10:00 +0900
 categories: [Devlog, Platform]
-tags: [apps in toss, toss, mini app, in-app ads, promotion, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_toss-organic-500-and-5won-promo/cover.png
   alt: Summary cover for Toss 500 organic visitor policy and 5-KRW promotion transition
 permalink: /posts/toss-organic-500-and-5won-promo/
 alt_url: /ko/posts/toss-organic-500-and-5won-promo/
+tags: [apps in toss, toss, mini app, in-app ads, promotion, solo developer, dev log]
 ---
 
 In late November, two major notices (`55579` and `55577`) went up on the Apps in Toss console. The headline rule: **starting December 26, 2026, creating or keeping in-app ads active requires at least 500 cumulative organic visitors**. During the 30-day grace period, I broke down the policy rules, updated our shared platform package, and restructured our promotion strategy.

@@ -3,13 +3,13 @@ title: "Analyzing the Engine Simulator Viral Webinar and Relaxing Review Gates A
 description: "Key takeaways from Apps in Toss's '600K Views in 5 Days: How Engine Simulator Went Viral' webinar, followed by relaxing review gates and polishing UX across 4 live games—Janggi, Quick Go, Make 10, and Gomoku—on the same day."
 date: 2026-12-04 00:20:00 +0900
 categories: [Devlog, Platform]
-tags: [apps in toss, toss, mini app, in-app review, game, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_engine-sim-webinar-and-review-gate/cover.png
   alt: Summary cover for Engine Simulator webinar analysis and review gate relaxation
 permalink: /posts/engine-sim-webinar-and-review-gate/
 alt_url: /ko/posts/engine-sim-webinar-and-review-gate/
+tags: [apps in toss, toss, mini app, in-app review, game, solo developer, dev log]
 ---
 
 On November 27, Apps in Toss sent out the replay link for their webinar: **"600K Views in 5 Days: How Did Engine Simulator Go Viral?"** Since I missed the live session, I reviewed the replay and materials, extracted what applied to my own games, and shipped updates across four apps the very same night.

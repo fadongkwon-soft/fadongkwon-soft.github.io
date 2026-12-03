@@ -3,13 +3,13 @@ title: "Debugging a Jekyll Build Failure (Missing Tags & UTF-8 BOM) and Expandin
 description: "Fixing a GitHub Actions Build and Deploy failure caused by missing English tag pages and UTF-8 BOM headers, plus an update on our nightly Threads, Toss review, GSC indexing, and new TikTok automation scripts."
 date: 2026-12-04 01:20:00 +0900
 categories: [Devlog, Engineering]
-tags: [jekyll, github pages, automation, debugging, workflow, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_jekyll-bom-fix-and-automation-update/cover.png
   alt: Summary cover for Jekyll UTF-8 BOM debugging and nightly automation expansion
 permalink: /posts/jekyll-bom-fix-and-automation-update/
 alt_url: /ko/posts/jekyll-bom-fix-and-automation-update/
+tags: [jekyll, github pages, automation, debugging, workflow, solo developer, dev log]
 ---
 
 As both the blog and operational automations grow, tiny encoding or structural slip-ups can halt the deployment pipeline. Here is a quick follow-up to [Three Agents Working Every Night](/posts/midnight-automation-agents/) covering a Jekyll CI failure and recent automation updates.

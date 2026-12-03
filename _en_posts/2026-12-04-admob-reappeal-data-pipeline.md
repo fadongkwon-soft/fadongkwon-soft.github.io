@@ -3,13 +3,13 @@ title: "Building an Evidence Pipeline for a Final AdSense/AdMob Re-Appeal"
 description: "Following a rejected appeal, I registered custom dimensions (install_source, trust_state) across three GA4 properties and paired them with Unity LevelPlay API metrics to decide objectively whether a final AdMob re-appeal is viable."
 date: 2026-12-04 00:30:00 +0900
 categories: [Devlog, Retrospective]
-tags: [admob, invalid traffic, analytics, monetization, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_admob-reappeal-data-pipeline/cover.png
   alt: Summary cover for building an AdMob re-appeal evidence pipeline
 permalink: /posts/admob-reappeal-data-pipeline/
 alt_url: /ko/posts/admob-reappeal-data-pipeline/
+tags: [admob, invalid traffic, analytics, monetization, solo developer, dev log]
 ---
 
 After my previous post ([Google Ads Appeal Rejected](/posts/google-ads-appeal-rejected/)), Android ad revenue was already recovering via Unity LevelPlay. Before closing the book on the suspended AdSense/AdMob account, however, I wanted to evaluate whether a **final re-appeal** was realistic—and whether splitting ad networks between **AdMob (non-game)** and **Unity Ads (games)** made sense if reinstated.

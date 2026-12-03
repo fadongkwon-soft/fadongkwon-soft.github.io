@@ -3,13 +3,13 @@ title: "Fixing the First-of-the-Month Revenue Ledger Bug and Auditing 121 App Ma
 description: "Why revenue-ledger's report.py exited on December 1 when current-month finalized data was empty, how falling back to the latest available month fixed it, and verifying zero unmapped apps across 52 Toss mini-apps and 69 Unity LevelPlay properties."
 date: 2026-12-04 01:00:00 +0900
 categories: [Devlog, Engineering]
-tags: [automation, revenue report, apps in toss, debugging, solo developer, dev log]
 pin: false
 image:
   path: /assets/img/20261204_revenue-ledger-first-of-month-bug/cover.png
   alt: Summary cover for fixing the first-of-the-month revenue ledger bug
 permalink: /posts/revenue-ledger-first-of-month-bug/
 alt_url: /ko/posts/revenue-ledger-first-of-month-bug/
+tags: [automation, revenue report, apps in toss, debugging, solo developer, dev log]
 ---
 
 On the morning of December 1, running `D:\Workspace\revenue-ledger\update.cmd` failed at the final reporting step. Because I had recently wired in Unity LevelPlay, I initially suspected the new integration—but it turned out to be a classic **first-of-the-month boundary bug** in the existing script.
