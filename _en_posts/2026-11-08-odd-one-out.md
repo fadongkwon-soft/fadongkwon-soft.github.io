@@ -15,6 +15,9 @@ tags: [game, android, focus, brain games, puzzle, solo developer]
 > **Odd One Out: Spot the Tile** — Find the one tile that looks different in 15 rounds and beat your best time. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/odd-one-out/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 A grid is full of the same shape, and exactly one tile is different. Find it and tap it as fast as you can. Clear 15 rounds and your total time is your record, so lower is better. It is the focus game from the brain games in FDK Brain Check, now also available as its own app on Google Play.
 

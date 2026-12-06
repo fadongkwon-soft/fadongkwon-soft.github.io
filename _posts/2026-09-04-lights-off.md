@@ -16,6 +16,9 @@ alt_url: /posts/lights-off/
 > Offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/lights-off/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 하나 누르면 넷이 뒤집힙니다
 격자판에 켜진 불을 모두 끄면 클리어. 단순해 보이지만 **불 하나를 누르면 상하좌우 불까지 함께 뒤집히기** 때문에,
 아무 생각 없이 누르다 보면 판이 더 환해집니다. 한 번 규칙이 손에 익으면 출근길 몇 판이 금방 지나갑니다.

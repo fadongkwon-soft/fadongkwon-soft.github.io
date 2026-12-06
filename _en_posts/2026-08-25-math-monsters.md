@@ -18,6 +18,9 @@ tags: [game, android, education, math, early education, monsters, solo developer
 > (easy) are free; other operations unlock via one-time in-app purchase. No ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/math-monsters/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > **Update (2026-09-05)**: every in-app purchase has been removed and all modes are now free. The story is in [Why we went free](/posts/monsters-go-free/).
 {: .prompt-tip }
 

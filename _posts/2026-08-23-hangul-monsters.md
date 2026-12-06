@@ -15,6 +15,9 @@ alt_url: /posts/hangul-monsters/
 > (consonants, vowels, Ga-na-da), premium word packs via one-time in-app purchase. No ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hangul-monsters/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > **2026-09-05 업데이트**: 인앱 구매를 전부 없애고 모든 모드를 무료로 열었습니다. 자세한 이야기는 [유료 상품을 없앤 이유](/ko/posts/monsters-go-free/)에 적었습니다.
 {: .prompt-tip }
 

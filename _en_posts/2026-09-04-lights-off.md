@@ -17,6 +17,9 @@ tags: [game, android, lights out, solo developer]
 > Offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/lights-off/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Press One, Four Flip
 Turn off every light on the grid and you clear the stage. It sounds simple, but
 **pressing a light also flips the ones above, below, left and right** — tap without

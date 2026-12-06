@@ -14,6 +14,9 @@ tags: [app, android, quiz, history, korea, solo developer]
 > **Daily Korean History** opens one new question every day, drawn evenly from ten eras of Korean history. Every answer comes with a short explanation, wrong answers collect into a notebook you can re-take, and the stats screen shows which era you keep missing.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/daily-history/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > The content is Korean only — questions, explanations and copy are all written in Korean, and the lottery draws it checks against are the Korean ones. It is listed in Korea.
 {: .prompt-warning }
 

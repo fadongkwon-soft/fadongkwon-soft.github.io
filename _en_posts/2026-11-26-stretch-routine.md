@@ -15,6 +15,9 @@ tags: [app, android, stretching, workout, health, voice, indiedev]
 > **Stretch Routine - Voice Guide** — follow 3-to-5-minute stretching routines by body area with pose illustrations and voice cues. Free on Google Play, with ads (banner and optional rewarded ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/stretch-routine/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Stretch Routine guides you through 3-to-5-minute stretching sessions across 6 body areas—neck, shoulders, back, wrists, legs, and full body—with 14 routines and 28 poses. A countdown ring and spoken prompts announce each pose, switch sides for left-right moves, and count down the final 3–2–1 seconds so you do not have to keep watching the screen.
 

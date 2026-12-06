@@ -14,6 +14,9 @@ tags: [game, android, arcade, casual, solo developer]
 > **Bubble Pop — Aim & Match 3** — Aim, bounce and pop three of a color. Stages, endless mode and shape marks. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/bubble-pop/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Drag to aim, release to shoot. Connect three or more of the same color to pop them — and everything hanging below falls for bonus points.
 

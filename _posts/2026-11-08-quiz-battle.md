@@ -13,6 +13,9 @@ alt_url: /posts/quiz-battle/
 > **Trivia Battle: Party Quiz** — Four-choice Korean trivia for groups, head-to-head duels on one phone and solo play. The questions are in Korean. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/quiz-battle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 폰 하나로 친구들과 상식 퀴즈 대결을 하는 게임이에요. 한국사·경제·과학·세계지리·사자성어·맞춤법 6가지 분야, 2,600문항 이상의 4지선다 문제를 여럿이서, 둘이서, 혼자서 풀 수 있어요.
 

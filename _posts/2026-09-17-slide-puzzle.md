@@ -13,6 +13,9 @@ alt_url: /posts/slide-puzzle/
 > **Number Slide** is the classic 15 puzzle: slide tiles into the gap to put them in order. Picture mode, a completion reveal, a daily board and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/slide-puzzle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 숫자로도, 그림으로도
 빈칸으로 타일을 밀어 순서를 맞추는 그 퍼즐입니다.
 숫자가 지겨워지면 **그림 모드**로 바꿀 수 있고, 다 맞추면 완성된 그림을 먼저 보여줍니다.

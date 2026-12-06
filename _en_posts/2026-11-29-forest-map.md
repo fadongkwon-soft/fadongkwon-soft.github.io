@@ -15,6 +15,9 @@ tags: [app, android, forest, travel, opendata, korea, indiedev]
 > **Korea Forest Map - Stamps** — find 169 natural recreation forests across Korea by region or near you, check admission fees and lodging, compare two forests, and stamp the places you visit. Free on Google Play, with ads (banner and optional rewarded ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/forest-map/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Built exclusively from Korea's Open Data Portal "National Recreational Forest Standard Data" (Dataset ID `15013111`), the app bundles 169 natural recreation forests (156 with lodging) locally so the dot map and lists open right away with no external map service.
 

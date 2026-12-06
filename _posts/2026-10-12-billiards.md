@@ -13,6 +13,9 @@ alt_url: /posts/billiards/
 > **Billiards — 8-Ball & 3-Cushion** — Pocket and carom billiards with one finger: 8-Ball, 9-Ball, Four-Ball, Three-Ball and 3-Cushion. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/billiards/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 손가락 하나로 즐기는 포켓볼과 캐롬 당구예요. 8번·9번 공을 넣는 포켓볼, 4구·3구로 점수를 쌓는 캐롬, 그리고 3쿠션까지 다섯 가지 게임을 한 앱에 담았어요.
 

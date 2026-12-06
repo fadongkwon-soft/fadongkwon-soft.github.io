@@ -13,6 +13,9 @@ alt_url: /posts/juice-spinner/
 > **Juice Spinner** picks who pays. Choose one of nine fruits, set the table size from 2 to 12, and spin. The wheel is numbered clockwise from twelve o'clock and the winning slice turns red. Seven languages, works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/juice-spinner/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 정하기 싫은 걸 대신 정해 줍니다
 카페에서 "오늘 누가 쏘지"를 정하는 데 생각보다 시간이 오래 걸립니다.
 가위바위보는 인원이 늘면 잘 안 끝나고, 사다리는 그릴 자리가 필요합니다.

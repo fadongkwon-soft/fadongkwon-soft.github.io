@@ -14,6 +14,9 @@ tags: [game, android, puzzle, logic puzzle, solo developer]
 > **Minesweeper** with three difficulties, a flag mode so you never mis-tap a mine, a cell size you can change mid-game, a daily challenge and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/minesweeper/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## I Wanted a Minesweeper That Works on a Phone
 Minesweeper lives or dies on **input**, not rules. Small cells mean you tap the neighbour and lose,
 and reaching for a flag detonates a mine. Those two came first.

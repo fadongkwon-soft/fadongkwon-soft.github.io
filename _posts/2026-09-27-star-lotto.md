@@ -13,6 +13,9 @@ alt_url: /posts/star-lotto/
 > **Star Sign Lotto** finds your sign from your birth date and folds that sign's lucky numbers into each pick. Two of the six come from the sign, the rest from your birth date, and the ones that came from the sign are marked on the balls.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/star-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 별자리에서 두 개, 생일에서 네 개
 생년월일을 넣으면 열두 별자리 중 어디에 해당하는지 찾아 줍니다.
 별자리마다 행운수가 세 개 있고, 게임마다 그중 두 개를 담습니다. 나머지 네 개는 생년월일로 고릅니다.

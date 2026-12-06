@@ -14,6 +14,9 @@ tags: [game, android, memory, brain training, casual, solo developer]
 > **Memory Cards** is the pair-matching game timed to the tenth of a second. Three sizes — 6, 8 or 10 pairs — with both your time and your flip count on screen, a TOP 10 board and a shareable result. Works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/memory-card/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Flip, Remember, Match
 Turn two cards over. Same picture and they stay; different and they flip back. That is the whole rule.
 What this version adds is that **it times you and counts your flips.** Turning cards at random will still finish the board, but it will not leave a record.

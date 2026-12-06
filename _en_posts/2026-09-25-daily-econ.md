@@ -15,6 +15,9 @@ tags: [app, android, quiz, finance, korea, solo developer]
 > **Daily Money Quiz** opens one everyday-finance question a day across ten topics — savings, loans and rates, investing basics, stocks, funds and ETFs, taxes, insurance, pensions, property and consumer protection. Every answer is followed by a plain-language explanation. It recommends no products and promises no returns.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/daily-econ/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > The content is Korean only — questions, explanations and copy are all written in Korean, and the lottery draws it checks against are the Korean ones. It is listed in Korea.
 {: .prompt-warning }
 

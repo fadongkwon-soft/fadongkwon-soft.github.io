@@ -13,6 +13,9 @@ alt_url: /posts/odd-one-out/
 > **Odd One Out: Spot the Tile** — Find the one tile that looks different in 15 rounds and beat your best time. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/odd-one-out/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 같은 도형이 가득한 격자에서 딱 하나만 달라요. 다른 칸을 찾아 최대한 빨리 누르면 되고, 15라운드를 끝낸 총 시간이 내 기록이에요. 빠를수록 좋아요. 파동권 뇌나이에 들어 있는 두뇌 게임 중 집중력 영역을 맡은 게임을 Google Play에 따로 내놓았어요.
 

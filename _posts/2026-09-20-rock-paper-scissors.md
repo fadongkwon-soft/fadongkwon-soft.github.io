@@ -13,6 +13,9 @@ alt_url: /posts/rock-paper-scissors/
 > **Rock Paper Scissors Streak** has two AI levels: Random plays on pure luck, Master reads the patterns in your hands. Or hand the phone to a friend and play face to face, first to 3 wins. TOP 10 streaks per level, works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/rock-paper-scissors/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 규칙은 다 아는데, 상대가 나를 읽습니다
 구호에 맞춰 가위·바위·보 중 하나를 고릅니다. 여기까지는 설명이 필요 없습니다.
 다만 **고수**는 내가 지금까지 낸 손을 기억하고 다음 수를 읽습니다.

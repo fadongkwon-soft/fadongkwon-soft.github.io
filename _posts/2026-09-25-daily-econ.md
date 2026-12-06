@@ -13,6 +13,9 @@ alt_url: /posts/daily-econ/
 > **Daily Money Quiz** opens one everyday-finance question a day across ten topics — savings, loans and rates, investing basics, stocks, funds and ETFs, taxes, insurance, pensions, property and consumer protection. Every answer is followed by a plain-language explanation. It recommends no products and promises no returns.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/daily-econ/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 뉴스에 나오는 그 말, 무슨 뜻인지
 예금과 적금은 뭐가 다른지, 금리가 오르면 내 대출은 어떻게 되는지, 연말정산에서 놓치기 쉬운 게 무엇인지.
 알아야 할 것 같긴 한데 따로 공부하기는 애매한 것들을 하루 한 문제씩 정리합니다.

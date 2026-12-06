@@ -13,6 +13,9 @@ alt_url: /posts/four-in-a-row/
 > **Four in a Row — Classic Game** — Drop discs and line up four first. Play 3 AI levels or a friend on one phone. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/four-in-a-row/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 열을 탭하면 돌이 그 열의 맨 아래 빈칸까지 떨어져요. 7×6 판에서 가로·세로·대각선으로 내 돌 네 개를 먼저 이으면 이겨요.
 

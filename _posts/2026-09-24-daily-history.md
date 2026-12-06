@@ -13,6 +13,9 @@ alt_url: /posts/daily-history/
 > **Daily Korean History** opens one new question every day, drawn evenly from ten eras of Korean history. Every answer comes with a short explanation, wrong answers collect into a notebook you can re-take, and the stats screen shows which era you keep missing.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/daily-history/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 하루에 딱 한 문제
 공부하겠다고 마음먹으면 사흘을 못 갑니다. 그래서 하루에 한 문제만 열리게 만들었습니다.
 오늘의 문제를 풀면 오늘 할 일은 끝입니다. 더 풀고 싶으면 '한 문제 더'를 누르면 되고, 안 눌러도 연속 기록은 이어집니다.

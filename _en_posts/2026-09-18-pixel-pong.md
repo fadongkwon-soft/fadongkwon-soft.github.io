@@ -14,6 +14,9 @@ tags: [game, android, arcade, two player, solo developer]
 > **Pixel Pong** is one-on-one pong: three AI difficulties, local two-player on a single phone, and an arcade mode with power-ups you can turn off. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/pixel-pong/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Two People, One Phone
 Each player takes one end of the screen and faces the other. Alone, the AI takes a side.
 **Paddles move by dragging sideways**, so your finger never sits on top of the ball.

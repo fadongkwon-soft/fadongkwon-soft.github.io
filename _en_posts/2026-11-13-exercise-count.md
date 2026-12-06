@@ -15,6 +15,9 @@ tags: [android, home workout, fitness, squats, rep counter, solo developer]
 > **Rep Counter Voice** — A voice counts your reps, sets and rests, so you can skip the screen. Free on Google Play, with ads. On Toss there is no separate app; use it inside Weekend Life.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/exercise-count/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 Halfway through a set of squats it is easy to lose count, and glancing at your phone breaks your form. Rep Counter Voice is a counter that **says your reps, sets and rest time out loud**. Pick an exercise, set reps, tempo, sets and rest, then tap Start workout. After "Get ready, 3-2-1, go!" the voice counts one, two, three... on your beat. You just move.
 

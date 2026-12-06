@@ -14,6 +14,9 @@ tags: [game, android, arcade, reflex, solo developer]
 > **Mole Tap** gives you 60 seconds. A mole is +1, a gold mole is +3, and a bomb takes 2 away. Three difficulties, a combo counter for consecutive hits, six rank badges and TOP 10 scores per difficulty. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/whack-a-mole/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Sixty Seconds. How Many Can You Catch?
 Moles pop out of the holes. Tap one and your score goes up.
 That is the whole rule, and yet the moment you start rushing your hand moves first. Bombs included.

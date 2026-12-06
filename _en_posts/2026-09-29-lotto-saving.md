@@ -15,6 +15,9 @@ tags: [app, android, savings, calculator, korea, solo developer]
 > **Save Instead of Lotto** puts two numbers side by side: what weekly lottery tickets cost and won against real Korean draws, and what the same weekly amount would have become in a savings account at a rate you set. It does not tell you which is right.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/lotto-saving/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > The content is Korean only — questions, explanations and copy are all written in Korean, and the lottery draws it checks against are the Korean ones. It is listed in Korea.
 {: .prompt-warning }
 

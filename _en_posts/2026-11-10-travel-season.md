@@ -15,6 +15,9 @@ tags: [android, travel, weather, korea travel, solo developer]
 > **Best Time to Travel** — See the best month to visit 60 places, scored from climate normals. Free on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/travel-season/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 Pick the month before you pick the flight. Best Time to Travel paints a calendar of how pleasant each month is at 60 places (32 in Korea and 28 abroad), using official 1991-2020 climate normals. The darker the color, the better that month is for a trip.
 

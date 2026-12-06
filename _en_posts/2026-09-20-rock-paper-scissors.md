@@ -14,6 +14,9 @@ tags: [game, android, casual, rock paper scissors, solo developer]
 > **Rock Paper Scissors Streak** has two AI levels: Random plays on pure luck, Master reads the patterns in your hands. Or hand the phone to a friend and play face to face, first to 3 wins. TOP 10 streaks per level, works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/rock-paper-scissors/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## You Know the Rules. The Opponent Knows You
 Pick rock, paper or scissors on the count. That part needs no explanation.
 What changes is **Master**, which remembers the hands you have thrown and plays the next one against you.

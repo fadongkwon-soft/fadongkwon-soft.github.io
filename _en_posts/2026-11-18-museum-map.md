@@ -15,6 +15,9 @@ tags: [app, android, museum, gallery, opendata, travel, korea, indiedev]
 > **Korea Museum Map** — find museums and galleries across Korea by region or near you, check address, hours and admission, and stamp the places you visit. Free on Google Play, with ads. On Toss it lives inside [Weekend Life](/posts/hub-weekend/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/museum-map/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 It carries the Korean government's "National Museum and Art Gallery Standard Data" from data.go.kr: 1,070 records merged into 1,024 places. Each place shows its address, opening hours, closing days and admission, and you can filter for the 571 that list free admission. The map uses no external map service: every place is a dot, and together the dots draw the shape of the country.
 

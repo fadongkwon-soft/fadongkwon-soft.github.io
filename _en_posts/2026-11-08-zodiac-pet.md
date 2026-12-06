@@ -15,6 +15,9 @@ tags: [app, android, fortune telling, zodiac, daily fortune, solo developer]
 > **Zodiac Pet: Daily Fortune Card** — Your birth year's zodiac animal becomes your pet, and it shows a daily fortune card with the data behind it. For fun only. Free to use on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/zodiac-pet/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 Your birth year gives you a zodiac animal, and that animal is your pet. Raise one of the 12 zodiac pets, open a daily fortune card and see how today's day sign relates to yours in the classical tables. Every card shows the data behind it instead of a prediction.
 

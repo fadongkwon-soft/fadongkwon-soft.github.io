@@ -15,6 +15,9 @@ tags: [game, android, card game, solitaire, golf solitaire, solo developer]
 > **Golf Solitaire** — A classic card game where you clear all 35 cards by playing one rank above or below the waste card. Free on Google Play, with ads. It is also part of the [FDK Card Games](/posts/hub-card/) collection on Google Play.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/golf-solitaire/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Seven columns of five cards, all 35 face up. Tap a card one rank higher or lower than the top waste card and it moves onto the waste pile. Suits do not matter, so on a 7 you can play a 6 or an 8. The longer you keep a run going up and down, like 7-6-5-6-7, the faster the table clears. Scoring works like golf: lower is better.
 

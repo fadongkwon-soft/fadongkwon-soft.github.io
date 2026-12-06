@@ -15,6 +15,9 @@ tags: [game, android, tower defense, merge game, strategy, casual, solo develope
 > **Merge Gate Guards** — Merge matching guards to level them up and defend the castle gate from enemies on a winding road. Free on Google Play, with ads. On Toss, play it inside [FDK Arcade](/posts/hub-arcade/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/merge-defense/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Merge meets tower defense. Spend coins to summon a guard onto the board, then drag identical guards of the same level together to merge them into a stronger one. Enemies march along the road toward the gate, and your record is how many waves you hold.
 

@@ -15,6 +15,9 @@ tags: [game, android, two player, casual, solo developer]
 > **Billiards — 8-Ball & 3-Cushion** — Pocket and carom billiards with one finger: 8-Ball, 9-Ball, Four-Ball, Three-Ball and 3-Cushion. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/billiards/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Pocket and carom billiards you play with one finger. Sink the 8-ball or the 9-ball, build points in Four-Ball and Three-Ball, or take on the three-cushion shot — five games in one app.
 

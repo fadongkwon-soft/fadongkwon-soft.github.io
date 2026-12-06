@@ -16,6 +16,9 @@ tags: [game, android, reaction speed, brain training, solo developer]
 > score sharing, simple rules. Offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/number-tap/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 1 to 25 — How Fast?
 When the countdown ends, the numbers 1 to 25 appear shuffled across the board.
 Find the next number, tap it, repeat; hit 25 and your time is locked in.

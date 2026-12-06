@@ -13,6 +13,9 @@ alt_url: /posts/zodiac-pet/
 > **Zodiac Pet: Daily Fortune Card** — Your birth year's zodiac animal becomes your pet, and it shows a daily fortune card with the data behind it. For fun only. Free to use on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/zodiac-pet/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 앱입니다
 띠 운세 펫은 태어난 해의 십이지 동물을 펫으로 키우는 앱이에요. 매일 운세 카드를 열면 오늘의 간지와 내 띠가 고전 관계표에서 어떤 사이인지 근거와 함께 보여 줘요. 카드에는 예언 대신 계산된 데이터만 담겨요.
 

@@ -16,6 +16,9 @@ tags: [game, android, education, hangul, early education, monsters, solo develop
 > (consonants, vowels, Ga-na-da), premium word packs via one-time in-app purchase. No ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hangul-monsters/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > **Update (2026-09-05)**: every in-app purchase has been removed and all modes are now free. The story is in [Why we went free](/posts/monsters-go-free/).
 {: .prompt-tip }
 

@@ -15,6 +15,9 @@ tags: [game, android, baseball, ragdoll, physics, casual, solo developer]
 > **Wobbly Baseball** — Become a floppy ragdoll pitcher and win a 1:1 baseball duel. Free on Google Play, with ads. On Toss, play it inside [FDK Olympics](/posts/hub-sports/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/wobbly-baseball/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Press anywhere, pull the other way to aim, and let go to throw. Your opponent throws back, so a hit makes you stagger and an empty health bar drops you to the ground. It runs on ragdoll physics, and watching a hit doll's arms and legs flop around is half the fun. Headshots do double damage, so you will be aiming high.
 

@@ -15,6 +15,9 @@ tags: [game, android, quiz, trivia, party, solo developer]
 > **Trivia Battle: Party Quiz** — Four-choice Korean trivia for groups, head-to-head duels on one phone and solo play. The questions are in Korean. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/quiz-battle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Trivia Battle lets you challenge your friends with four-choice trivia on one phone. It has more than 2,600 questions in six subjects: Korean history, economics, science, world geography, Korean idioms and spelling. You can play in a group, in a two-player duel, or alone.
 

@@ -15,6 +15,9 @@ tags: [game, android, quiz, education, hangul, solo developer]
 > **Daily Korean Spelling Quiz** — One Korean spelling question a day, with explanations and a streak. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/daily-spelling/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Daily Korean Spelling asks one Korean spelling question a day. Pick from four choices, see the answer at once and read why. Keep going with more questions whenever you like.
 

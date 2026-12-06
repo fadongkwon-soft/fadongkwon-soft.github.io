@@ -15,6 +15,9 @@ tags: [game, android, focus, brain games, puzzle, solo developer]
 > **Shell Game: Follow the Cup** — Watch the ball, follow the cup as it shuffles, then pick it. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/shell-game/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 The ball goes under a cup, then the cups shuffle. Keep your eyes on the right cup and tap it when the shuffling stops. Every correct pick sends you to the next round, where the cups move faster and swap more times. Miss three times and the game is over. Your record is the number of rounds you won. It is one of the brain games in FDK Brain Check, now also available as its own app on Google Play.
 

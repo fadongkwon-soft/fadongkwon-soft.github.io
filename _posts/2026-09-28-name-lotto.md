@@ -13,6 +13,9 @@ alt_url: /posts/name-lotto/
 > **Name Lotto** breaks a Korean name into consonants and vowels, reads them as the five elements (wood, fire, earth, metal, water), and draws from the number band belonging to the strongest element. The element balance shows as bars, and numbers from that band are marked on the balls.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/name-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이름을 자모로 풀면 기운이 보입니다
 한글 이름을 자음과 모음으로 나누면 목·화·토·금·수 다섯 기운으로 읽을 수 있습니다.
 이름을 넣으면 다섯 기운의 비중이 막대로 바로 나타납니다.

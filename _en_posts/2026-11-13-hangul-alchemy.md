@@ -15,6 +15,9 @@ tags: [game, android, puzzle, hangul, word puzzle, solo developer]
 > **Hangul Alchemy: Word Puzzle** — Mix Hangul letters into syllables, then syllables into real Korean words, and fill your collection book. Free on Google Play, with ads. The app is in Korean only. On Toss, play it inside [FDK Daily Quiz](/posts/hub-edu/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hangul-alchemy/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 It takes the classic alchemy game, where you mix elements to discover new ones, and plays it with the Korean alphabet. You begin with six consonants (ㄱ ㄴ ㄹ ㅁ ㅅ ㅇ), six vowels (ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ) and a single stroke. Add a stroke to ㄱ and you get ㅋ, mix ㄱ with ㅏ and you get 가, and mix 이 with 슬 to find the word 이슬 (dew). Every word in the book is a real everyday Korean word.
 

@@ -14,6 +14,9 @@ tags: [game, android, board game, two player, solo developer]
 > **Four in a Row — Classic Game** — Drop discs and line up four first. Play 3 AI levels or a friend on one phone. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/four-in-a-row/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Tap a column and your disc drops to the lowest empty space. Be the first to line up four of your discs — across, down or diagonally — on the 7×6 board.
 

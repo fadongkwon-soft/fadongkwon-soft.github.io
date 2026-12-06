@@ -13,6 +13,9 @@ alt_url: /posts/minesweeper/
 > **Minesweeper** with three difficulties, a flag mode so you never mis-tap a mine, a cell size you can change mid-game, a daily challenge and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/minesweeper/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 폰에서 하기 편한 지뢰찾기를 만들고 싶었습니다
 지뢰찾기는 규칙이 아니라 **조작**에서 갈립니다. 칸이 작으면 옆칸을 눌러 판이 끝나고,
 깃발을 꽂으려다 지뢰를 밟습니다. 그 두 가지를 먼저 해결했습니다.

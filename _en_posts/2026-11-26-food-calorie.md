@@ -15,6 +15,9 @@ tags: [app, android, calories, nutrition, opendata, korea, health, indiedev]
 > **Korean Food Calorie Guide** — search 4,344 everyday Korean foods by name or Hangul initial consonants, inspect calories and nutrients, compare two foods, and keep a daily intake total. Free on Google Play, with ads (banner and optional rewarded ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/food-calorie/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Built from the Korean Ministry of Food and Drug Safety (MFDS) standard food nutrition dataset on data.go.kr (excluding franchise brand menus), the app bundles 4,344 foods locally so search results appear instantly by Korean name or Hangul initials (choseong).
 

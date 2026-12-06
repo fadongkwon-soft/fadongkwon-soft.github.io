@@ -13,6 +13,9 @@ alt_url: /posts/daily-spelling/
 > **Daily Korean Spelling Quiz** — One Korean spelling question a day, with explanations and a streak. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/daily-spelling/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 하루 한 문제로 맞춤법 실력을 키우는 퀴즈예요. 보기 4개 중에 고르면 바로 정답과 해설이 나와서, 왜 그런지까지 확인할 수 있어요. 더 풀고 싶으면 이어서 계속 풀 수도 있어요.
 

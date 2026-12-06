@@ -17,6 +17,9 @@ tags: [game, android, hangul, wordle, solo developer]
 > Great for Korean learners. Offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hangul-word/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Wordle, in Hangul
 This one is for everyone who played the English Wordle and wondered why there wasn't
 a Korean one. **Each word is spread across six jamo tiles**, and you type consonants

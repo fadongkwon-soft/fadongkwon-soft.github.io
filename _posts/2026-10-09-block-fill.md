@@ -13,6 +13,9 @@ alt_url: /posts/block-fill/
 > **Block Fill — Line Clear Puzzle** — Drag blocks onto the grid and clear lines. A new daily board every day. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/block-fill/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 조각을 8×8 격자에 끌어다 놓으세요. 가로나 세로 한 줄이 꽉 차면 지워져요. 여러 줄을 한 번에, 또는 연달아 지우면 콤보 점수가 커져요.
 

@@ -13,6 +13,9 @@ alt_url: /posts/shell-game/
 > **Shell Game: Follow the Cup** — Watch the ball, follow the cup as it shuffles, then pick it. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/shell-game/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 공을 컵 하나 아래에 넣고 컵을 섞어요. 공이 든 컵을 눈으로 끝까지 따라가다가 섞기가 멈추면 그 컵을 누르면 돼요. 맞히면 다음 라운드로 넘어가고, 컵은 더 빠르게, 더 많이 섞여요. 세 번 틀리면 끝이고 맞힌 라운드 수가 내 기록이에요. 파동권 뇌나이에 들어 있는 두뇌 게임 중 하나를 Google Play에 따로 내놓았어요.
 

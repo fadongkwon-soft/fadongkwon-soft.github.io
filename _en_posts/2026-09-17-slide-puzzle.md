@@ -14,6 +14,9 @@ tags: [game, android, puzzle, sliding puzzle, solo developer]
 > **Number Slide** is the classic 15 puzzle: slide tiles into the gap to put them in order. Picture mode, a completion reveal, a daily board and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/slide-puzzle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## Numbers, or a Picture
 Slide tiles into the empty square until they are in order.
 When numbers get dull, switch to **picture mode** — and on the last tile you see the finished image first.

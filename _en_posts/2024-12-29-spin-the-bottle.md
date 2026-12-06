@@ -14,6 +14,9 @@ tags: [game, android, party, roulette, casual, solo developer]
 > **Spin the Bottle** picks one person at the table. Choose one of nine bottles, set the group size from 2 to 12, and spin. The wheel is numbered clockwise from twelve o'clock and the winning slice turns red. Seven languages, works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/spin-the-bottle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## You Do Not Need an Actual Bottle
 There are plenty of ways to pick one person, but at a table everyone's hands are already busy.
 A real bottle rolls off in the wrong direction on an uneven table, and then people argue about who it landed on.

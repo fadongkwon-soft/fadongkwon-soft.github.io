@@ -13,6 +13,9 @@ alt_url: /posts/memory-card/
 > **Memory Cards** is the pair-matching game timed to the tenth of a second. Three sizes — 6, 8 or 10 pairs — with both your time and your flip count on screen, a TOP 10 board and a shareable result. Works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/memory-card/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 뒤집고, 기억하고, 맞춥니다
 카드를 두 장 뒤집어 같은 그림이면 남고 아니면 다시 덮입니다. 규칙은 이것뿐입니다.
 다만 이 게임은 **시간과 시도 횟수를 같이 잽니다.** 아무렇게나 뒤집어도 언젠가는 끝나지만 기록은 남지 않습니다.

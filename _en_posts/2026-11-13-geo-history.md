@@ -15,6 +15,9 @@ tags: [game, android, quiz, history, korea, geography, map quiz, solo developer]
 > **History Map Pin: Korea Quiz** — Pin where events in Korean history happened on a map of the Korean Peninsula and score by distance. Free on Google Play, with ads. The app is in Korean only. On Toss, play it inside [FDK Daily Quiz](/posts/hub-edu/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/geo-history/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 A card shows a year and an event, such as "1388, Retreat from Wihwa Island". Tap the map of the Korean Peninsula where it happened to drop a pin, then confirm. The real spot appears, and your score depends on the distance between the two points in kilometres. Instead of memorising dates, it asks where things happened.
 

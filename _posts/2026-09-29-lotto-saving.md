@@ -13,6 +13,9 @@ alt_url: /posts/lotto-saving/
 > **Save Instead of Lotto** puts two numbers side by side: what weekly lottery tickets cost and won against real Korean draws, and what the same weekly amount would have become in a savings account at a rate you set. It does not tell you which is right.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/lotto-saving/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 두 숫자를 나란히 놓습니다
 매주 5천 원이면 1년에 26만 원, 5년이면 130만 원입니다. 그 돈으로 뭘 얻었는지는 실제 당첨 번호로 계산하면 나옵니다.
 같은 돈을 적금에 넣었으면 얼마가 됐는지도 계산할 수 있습니다. 이 앱은 그 둘을 한 화면에 놓습니다.

@@ -15,6 +15,9 @@ tags: [game, android, mental math, math game, brain game, casual, solo developer
 > **Lightning Math** — A mental math game where you pick the answer from four choices, fast. Free on Google Play, with ads. On Toss, play it inside [FDK Brain Age](/posts/hub-brain/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/mental-math/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Solve as fast as you can. Every question has four big answer buttons, so there is no typing, only quick thinking. Numbers are large, and the wrong choices are the mistakes people really make, like forgetting to carry. There are no lessons or hints, just speed.
 

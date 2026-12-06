@@ -13,6 +13,9 @@ alt_url: /posts/castle-topple/
 > **Castle Topple: Cannon Puzzle** — Pull back, fire the cannon and topple the castle in this physics puzzle. Free to play on Google Play, with ads. Korean and English.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/castle-topple/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > **2026-11-10 업데이트**: 1.2.0에서 새 모드 3D 공성전이 생겼습니다. 자세한 이야기는 [파괴왕 공성전 3D 공성전 모드](/ko/posts/castle-topple-3d/)에 적었습니다.
 {: .prompt-tip }
 

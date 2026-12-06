@@ -13,6 +13,9 @@ alt_url: /posts/daily-science/
 > **Daily Science Quiz (Korean)** — One science question a day with a short explanation. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/daily-science/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 하루 한 문제로 과학 상식을 쌓는 퀴즈예요. 보기 4개 중 고르면 바로 정답과 짧은 해설이 나와요. 더 풀고 싶으면 이어서 계속 풀 수 있어요.
 

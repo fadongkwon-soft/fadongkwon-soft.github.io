@@ -13,6 +13,9 @@ alt_url: /posts/dots-boxes/
 > **Dots and Boxes — Classic Game** — Draw lines, close boxes, claim the most. 3 board sizes, 3 AI levels, 2 players. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/dots-boxes/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 점과 점 사이에 번갈아 선을 하나씩 그어요. 네모의 네 번째 변을 그으면 그 칸을 차지하고 한 번 더 그을 수 있고, 선을 다 그었을 때 칸이 더 많은 쪽이 이겨요.
 

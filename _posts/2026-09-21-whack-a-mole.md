@@ -13,6 +13,9 @@ alt_url: /posts/whack-a-mole/
 > **Mole Tap** gives you 60 seconds. A mole is +1, a gold mole is +3, and a bomb takes 2 away. Three difficulties, a combo counter for consecutive hits, six rank badges and TOP 10 scores per difficulty. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/whack-a-mole/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 60초, 그 안에 몇 마리나 잡을까요
 구멍에서 두더지가 튀어나옵니다. 손가락으로 톡 치면 점수가 오릅니다.
 규칙은 그게 전부인데, 급해지면 손이 먼저 나갑니다. 폭탄까지 두드리게 됩니다.

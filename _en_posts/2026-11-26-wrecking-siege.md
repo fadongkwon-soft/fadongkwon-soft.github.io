@@ -15,6 +15,9 @@ tags: [app, android, physics, casual, indiedev]
 > **Wrecking Siege** — a landscape physics game where you swing a crane wrecking ball and cut the chain mid-swing to topple castles. Free on Google Play, with ads (no banner ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/wrecking-siege/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 A landscape destruction game built around pendulum momentum and chain-cut timing. Smash close walls on the swing, or release the chain at the right angle to lob the ball across the courtyard.
 

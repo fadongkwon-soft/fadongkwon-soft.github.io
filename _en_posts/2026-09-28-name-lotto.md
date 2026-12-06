@@ -15,6 +15,9 @@ tags: [app, android, lottery, korea, solo developer]
 > **Name Lotto** breaks a Korean name into consonants and vowels, reads them as the five elements (wood, fire, earth, metal, water), and draws from the number band belonging to the strongest element. The element balance shows as bars, and numbers from that band are marked on the balls.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/name-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > The content is Korean only — questions, explanations and copy are all written in Korean, and the lottery draws it checks against are the Korean ones. It is listed in Korea.
 {: .prompt-warning }
 

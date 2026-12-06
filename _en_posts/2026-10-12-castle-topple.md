@@ -15,6 +15,9 @@ tags: [game, android, puzzle, casual, solo developer]
 > **Castle Topple: Cannon Puzzle** — Pull back, fire the cannon and topple the castle in this physics puzzle. Free to play on Google Play, with ads. Korean and English.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/castle-topple/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > **2026-11-10 update**: Version 1.2.0 adds a new 3D Siege mode. The full story is in [Castle Topple 3D Siege Mode](/posts/castle-topple-3d/).
 {: .prompt-tip }
 

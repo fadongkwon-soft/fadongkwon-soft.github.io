@@ -15,6 +15,9 @@ tags: [game, android, brain games, puzzle, seniors, solo developer]
 > **Daily Brain Workout** — Four easy puzzles a day, taken at your own pace, and a stamp when you finish. No scores, rankings or time limits. Free on Google Play, with ads. The app is in Korean only.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/senior-brain/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 Four easy puzzles a day, taken at your own pace, and a "Well done" stamp when you finish them. Each day has a set course: three of memory cards, number grid, word guess and sequence memory, plus a closing puzzle (sudoku or minesweeper). Everyone gets the same course and boards on the same day. It is the senior daily course from FDK Brain Check, now also available as its own app on Google Play.
 

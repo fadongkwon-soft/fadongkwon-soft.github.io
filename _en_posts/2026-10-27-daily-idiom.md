@@ -15,6 +15,9 @@ tags: [game, android, quiz, education, solo developer]
 > **Daily Korean Idiom Quiz** — One Korean four-character idiom question a day, with the meaning and origin explained. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/daily-idiom/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Daily Korean Idiom Quiz asks one four-character idiom (sajaseongeo) question a day. Pick from four choices, see the answer at once and read the meaning and origin. Keep going with extra questions whenever you like.
 

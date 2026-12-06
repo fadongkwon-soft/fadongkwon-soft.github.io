@@ -15,6 +15,9 @@ tags: [app, android, physics, puzzle, indiedev]
 > **Cue Ball Siege** — a landscape physics puzzle where you bank the cue ball off cushions to knock down block castles and their flags. Free on Google Play, with ads (no banner ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/billiards-castle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Part billiards bank-shot puzzle, part castle-toppling physics game. Each cushion rebound boosts your shot multiplier, and landing a three-cushion shot awards an extra ball.
 

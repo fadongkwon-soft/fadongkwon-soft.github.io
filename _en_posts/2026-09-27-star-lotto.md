@@ -15,6 +15,9 @@ tags: [app, android, lottery, zodiac, korea, solo developer]
 > **Star Sign Lotto** finds your sign from your birth date and folds that sign's lucky numbers into each pick. Two of the six come from the sign, the rest from your birth date, and the ones that came from the sign are marked on the balls.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/star-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > The content is Korean only — questions, explanations and copy are all written in Korean, and the lottery draws it checks against are the Korean ones. It is listed in Korea.
 {: .prompt-warning }
 

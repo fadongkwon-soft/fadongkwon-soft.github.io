@@ -16,6 +16,9 @@ alt_url: /posts/hangul-word/
 > Great for Korean learners. Offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hangul-word/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 한글로 즐기는 워들
 영어 워들을 하다가 "한글로는 왜 없지?" 싶었던 분들을 위해 만들었습니다.
 **단어를 자모 여섯 칸으로 풀어** 자음과 모음을 하나씩 입력하는 방식이라,

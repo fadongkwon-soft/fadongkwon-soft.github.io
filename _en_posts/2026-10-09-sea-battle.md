@@ -14,6 +14,9 @@ tags: [game, android, board game, two player, solo developer]
 > **Sea Battle — Sink the Fleet** — Hide your fleet, then hunt down the enemy's. Three computer levels. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/sea-battle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Each side hides a fleet of five ships on a 10×10 sea and fires one shot at a time into the other's waters. Find and sink every enemy ship before yours go down.
 

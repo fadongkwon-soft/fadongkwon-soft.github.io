@@ -13,6 +13,9 @@ alt_url: /posts/daily-idiom/
 > **Daily Korean Idiom Quiz** — One Korean four-character idiom question a day, with the meaning and origin explained. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/daily-idiom/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 하루 한 문제로 사자성어를 익히는 퀴즈예요. 보기 4개 중 고르면 바로 정답과 뜻, 유래 해설이 나와요. 더 풀고 싶으면 이어서 계속 풀 수 있어요.
 

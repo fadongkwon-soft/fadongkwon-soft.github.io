@@ -13,6 +13,9 @@ alt_url: /posts/spin-the-bottle/
 > **Spin the Bottle** picks one person at the table. Choose one of nine bottles, set the group size from 2 to 12, and spin. The wheel is numbered clockwise from twelve o'clock and the winning slice turns red. Seven languages, works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/spin-the-bottle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 병이 없어도 병 돌리기는 됩니다
 자리에서 한 명을 뽑는 방법은 많은데, 정작 술자리에서는 다들 손이 바쁩니다.
 실제 병을 돌리면 기울어진 상 위에서 엉뚱한 데로 굴러가고, 누가 걸렸는지로 또 실랑이가 납니다.

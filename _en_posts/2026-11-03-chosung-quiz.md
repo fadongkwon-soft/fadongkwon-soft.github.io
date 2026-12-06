@@ -15,6 +15,9 @@ tags: [game, android, quiz, hangul, party, solo developer]
 > **Chosung Quiz: Korean Initials** — Guess Korean words from their initial consonants. Play solo or with a group. The words are in Korean. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/chosung-quiz/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Guess the Korean word from its initial consonants (chosung). Play with friends on one phone or practice alone.
 

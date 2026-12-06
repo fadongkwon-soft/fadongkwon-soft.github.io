@@ -15,6 +15,9 @@ tags: [game, android, quiz, puns, riddles, party, solo developer]
 > **Nonsense Quiz: Korean Puns** — 320 Korean pun riddles, party classics to new wordplay. Play together or solo. The riddles are in Korean. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/nonsense-quiz/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Nonsense Quiz is a collection of Korean pun riddles that make everyone groan and then laugh. 320 riddles, centered on classics Koreans actually trade at parties, with every explanation written fresh. Play together in a group or alone.
 

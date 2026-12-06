@@ -14,6 +14,9 @@ tags: [game, android, puzzle, memory, solo developer]
 > **Sequence Memory** lights up a sequence of pads and asks you to repeat it, adding one more step every round. Choose 4, 6 or 9 pads, keep a streak going on the shared Daily Sequence, and track TOP 10 rounds per mode. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/sequence-memory/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## One More Step Every Round
 The pads light up in order. Once they stop, you press the same order back.
 Round one is a single pad, so everyone gets it. The trouble starts after that.

@@ -13,6 +13,9 @@ alt_url: /posts/bubble-pop/
 > **Bubble Pop — Aim & Match 3** — Aim, bounce and pop three of a color. Stages, endless mode and shape marks. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/bubble-pop/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 끌어서 조준하고 손을 떼면 발사! 같은 색 3개 이상을 이어 터뜨리면 그 아래 매달린 버블까지 떨어지며 보너스 점수가 붙어요.
 

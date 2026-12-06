@@ -13,6 +13,9 @@ alt_url: /posts/sea-battle/
 > **Sea Battle — Sink the Fleet** — Hide your fleet, then hunt down the enemy's. Three computer levels. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/sea-battle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 10×10 바다에 함대 5척을 숨기고, 번갈아 한 발씩 쏘며 상대 함대를 먼저 모두 격침하면 이기는 해전 게임이에요.
 

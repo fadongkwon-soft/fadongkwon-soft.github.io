@@ -14,6 +14,9 @@ tags: [game, android, puzzle, casual, solo developer]
 > **Block Fill — Line Clear Puzzle** — Drag blocks onto the grid and clear lines. A new daily board every day. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/block-fill/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Drag pieces onto the 8×8 grid. Fill a whole row or column and it clears — clear several at once, or keep clearing turn after turn, for big combos.
 

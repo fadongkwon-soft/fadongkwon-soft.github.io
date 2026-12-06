@@ -15,6 +15,9 @@ tags: [game, android, idle, clicker, zodiac, fortune, casual, solo developer]
 > **Zodiac Fortune Workshop** — An idle workshop game where the twelve zodiac animals are your staff and you collect lucky shards. Free on Google Play, with ads. On Toss, play it inside [FDK Arcade](/posts/hub-arcade/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/fortune-tycoon/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 An idle workshop game staffed by the twelve zodiac animals. Pick your animal and it becomes the workshop head, boosting all production. Level up workbenches, hire animal staff and collect lucky shards. Production keeps running even when the app is closed, and when you come back you collect what piled up.
 

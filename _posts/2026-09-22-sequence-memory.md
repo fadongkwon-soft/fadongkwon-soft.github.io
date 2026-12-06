@@ -13,6 +13,9 @@ alt_url: /posts/sequence-memory/
 > **Sequence Memory** lights up a sequence of pads and asks you to repeat it, adding one more step every round. Choose 4, 6 or 9 pads, keep a streak going on the shared Daily Sequence, and track TOP 10 rounds per mode. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/sequence-memory/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 한 라운드에 한 칸씩 길어집니다
 패드가 순서대로 빛납니다. 다 보고 나면 그대로 따라 누르면 됩니다.
 1라운드는 한 칸이라 누구나 맞힙니다. 문제는 그다음입니다.

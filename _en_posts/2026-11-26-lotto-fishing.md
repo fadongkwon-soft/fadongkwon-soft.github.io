@@ -15,6 +15,9 @@ tags: [app, android, casual, arcade, indiedev]
 > **Number Ball Angler** — a relaxed one-button fishing game where you lower the line from your boat to collect six different numbered balls. Free on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/lotto-fishing/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 A calm, one-button timing and collection game—no wagers, no real money, just casting your line into a drifting pond and filling out your collection book.
 

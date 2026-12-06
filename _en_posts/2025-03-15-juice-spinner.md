@@ -14,6 +14,9 @@ tags: [game, android, party, roulette, casual, solo developer]
 > **Juice Spinner** picks who pays. Choose one of nine fruits, set the table size from 2 to 12, and spin. The wheel is numbered clockwise from twelve o'clock and the winning slice turns red. Seven languages, works offline, no sign-up.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/juice-spinner/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## It Decides the Thing Nobody Wants to Decide
 Working out who pays for the round takes longer than it should.
 Rock paper scissors drags on once the group is big, and drawing lots needs paper.

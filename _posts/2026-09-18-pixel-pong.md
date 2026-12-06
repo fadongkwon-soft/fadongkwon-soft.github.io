@@ -13,6 +13,9 @@ alt_url: /posts/pixel-pong/
 > **Pixel Pong** is one-on-one pong: three AI difficulties, local two-player on a single phone, and an arcade mode with power-ups you can turn off. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/pixel-pong/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 두 사람이 한 폰을 나눠 씁니다
 화면 위아래를 각자 맡아 마주 보고 칩니다. 혼자일 때는 AI가 상대가 됩니다.
 **패들은 좌우로 끌어서** 움직이니 손가락이 공을 가리지 않습니다.

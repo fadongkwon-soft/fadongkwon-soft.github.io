@@ -13,6 +13,9 @@ alt_url: /posts/nonsense-quiz/
 > **Nonsense Quiz: Korean Puns** — 320 Korean pun riddles, party classics to new wordplay. Play together or solo. The riddles are in Korean. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/nonsense-quiz/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 듣고 나면 '아~' 하고 웃게 되는 넌센스 퀴즈 게임이에요. 모임에서 주고받는 유명한 넌센스를 중심으로 320문제를 모았고, 풀이는 모두 새로 썼어요. 모임에서 다 같이 웃거나 혼자서 풀 수 있어요.
 

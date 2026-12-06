@@ -15,6 +15,9 @@ alt_url: /posts/number-tap/
 > score sharing, simple rules. Offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/number-tap/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 1부터 25까지, 얼마나 빨리?
 카운트다운이 끝나면 숫자판에 1부터 25까지가 뒤섞여 나타납니다.
 다음 차례 숫자를 찾아 순서대로 탭하고, 25를 누르면 기록 확정.

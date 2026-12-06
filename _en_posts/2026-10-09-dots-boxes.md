@@ -14,6 +14,9 @@ tags: [game, android, board game, two player, solo developer]
 > **Dots and Boxes — Classic Game** — Draw lines, close boxes, claim the most. 3 board sizes, 3 AI levels, 2 players. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/dots-boxes/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Take turns drawing a line between two neighboring dots — draw a box's fourth side to claim it and move again. When every line is drawn, whoever claimed more boxes wins.
 

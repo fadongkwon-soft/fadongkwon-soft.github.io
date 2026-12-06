@@ -15,6 +15,9 @@ tags: [game, android, quiz, education, solo developer]
 > **Daily Science Quiz (Korean)** — One science question a day with a short explanation. Korean language only. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/daily-science/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Daily Science Quiz asks one science question a day. Pick from four choices, see the answer at once and read a short explanation. Keep going with extra questions whenever you like.
 
