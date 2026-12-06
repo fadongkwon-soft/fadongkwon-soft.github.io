@@ -7,7 +7,7 @@ icon: fas fa-gamepad
 alt_url: /play/
 ---
 
-설치 없이 브라우저에서 바로 해볼 수 있는 학습 게임입니다. 스마트폰·태블릿·PC 모두 됩니다. 기록은 이 브라우저 안에만 저장됩니다.
+설치 없이 브라우저에서 바로 해볼 수 있는 미니게임·학습 게임입니다. 스마트폰·태블릿·PC 모두 됩니다. 기록은 이 브라우저 안에만 저장됩니다.
 
 {::nomarkdown}
 <div class="play-tabs">
@@ -292,11 +292,11 @@ alt_url: /play/
 </script>
 {:/nomarkdown}
 
-> 앱으로 쓰시려면 Google Play와 앱인토스에서도 받을 수 있어요. 광고와 인앱 결제는 없습니다.
+> 앱으로 쓰시려면 Google Play와 앱인토스에서도 받을 수 있어요. (학습 게임 3종인 한글·수학·영어 몬스터는 광고와 인앱 결제가 없고, 그 외 게임 앱은 무료로 제공되며 광고가 포함됩니다.)
 {: .prompt-tip }
 
 - 한글 몬스터: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.hangul_monsters) · [앱인토스 / Apps in Toss](https://fadongkwon.com/toss/hangul-monsters/) · [소개 글](/ko/posts/hangul-monsters/)
 - 수학 몬스터: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.math_monsters) · [앱인토스 / Apps in Toss](https://fadongkwon.com/toss/math-monsters/) · [소개 글](/ko/posts/math-monsters/)
-- 영어 몬스터: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.english_monsters) (출시 심사 중) · [소개 글](/ko/posts/english-monsters/)
+- 영어 몬스터: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.english_monsters) · [소개 글](/ko/posts/english-monsters/)
 
 <small>한글 몬스터의 '말하기' 모드는 마이크 음성 인식을 지원하는 브라우저(크롬 등)에서 동작합니다. 🎤 버튼을 처음 누르면 브라우저가 마이크 권한을 묻고, 허용하면 바로 시작됩니다. 게임 화면 자체는 브라우저 언어를 따라갑니다(9개 언어).</small>

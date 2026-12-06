@@ -9,7 +9,7 @@ locale: en_US
 alt_url: /ko/play/
 ---
 
-Learning games you can try right here, no install needed. They work on phones, tablets and desktops. Progress is saved in this browser only.
+Mini games and learning games you can try right here, no install needed. They work on phones, tablets and desktops. Progress is saved in this browser only.
 
 {::nomarkdown}
 <div class="play-tabs">
@@ -294,11 +294,11 @@ Learning games you can try right here, no install needed. They work on phones, t
 </script>
 {:/nomarkdown}
 
-> The same games are also available as apps on Google Play and Apps in Toss. No ads, no in-app purchases.
+> These games are also available as apps on Google Play and Apps in Toss. (The 3 learning apps — Hangul, Math, and English Monsters — have no ads or in-app purchases; the other game apps are free with ads.)
 {: .prompt-tip }
 
 - Hangul Monsters: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.hangul_monsters) · [Apps in Toss](https://fadongkwon.com/toss/hangul-monsters/) · [Post](/posts/hangul-monsters/)
 - Math Monsters: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.math_monsters) · [Apps in Toss](https://fadongkwon.com/toss/math-monsters/) · [Post](/posts/math-monsters/)
-- English Monsters: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.english_monsters) (in review) · [Post](/posts/english-monsters/)
+- English Monsters: [Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.english_monsters) · [Post](/posts/english-monsters/)
 
 <small>Hangul Monsters' speaking mode needs a browser with microphone speech recognition (Chrome). The first tap on 🎤 asks for microphone permission; once allowed, it starts right away. The games themselves follow your browser language (9 languages supported).</small>
