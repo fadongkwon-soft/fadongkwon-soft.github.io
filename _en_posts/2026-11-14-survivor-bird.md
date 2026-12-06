@@ -15,6 +15,9 @@ tags: [game, android, survivor, roguelite, one-button, casual, solo developer]
 > **Wingbeat Survivors** — A survivor game where you tap to flap and your attacks fire automatically. Free on Google Play, with ads. On Toss, play it inside [FDK Arcade](/posts/hub-arcade/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/survivor-bird/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 One-button flying meets the survivor genre. Your bird stays at the left of the screen and you only control its height. Weapons fire automatically while bug swarms pour in from the right. Defeated enemies drop gems that drift left with the sky, so you have to line up your height to grab them. Dodge, collect, power up.
 

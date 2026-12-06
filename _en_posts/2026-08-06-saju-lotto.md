@@ -14,6 +14,9 @@ tags: [app, android, lottery, lotto, saju, number generator, solo developer]
 > **Saju Lotto** turns a birth date and time into a fixed set of numbers for the week — the same input always produces the same numbers, and they roll over after each draw. It covers range games like Lotto 6/45 and the Korean Pension Lottery 720+ (조 + 6 digits), with saved profiles, draw presets and 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/saju-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## If It Changes Every Time, It Is Just a Random Number
 Plenty of apps pick lottery numbers, and most of them hand you something different on every tap.
 So you keep tapping until a set looks right, which leaves you exactly where you started: choosing them yourself.

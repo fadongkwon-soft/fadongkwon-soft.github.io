@@ -16,6 +16,9 @@ tags: [game, android, mahjong, roguelike, puzzle, casual, indiedev]
 > **Mahjong Quest** — A puzzle game that mixes mahjong solitaire with a roguelike run. Free on Google Play, with ads (banner and rewarded). On Toss, play it inside [FDK Puzzle Cafe](/posts/hub-puzzle/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/mahjong-rogue/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 You solve each board like mahjong solitaire, then carry relics from stage to stage like a roguelike. Only tiles with nothing on top and an open left or right side can be picked, and tapping two matching tiles removes them. Every stage has a target score you must beat to move on. After each stage you pick 1 of 3 relics that change how scoring works, and clearing all 8 stages completes the quest.
 

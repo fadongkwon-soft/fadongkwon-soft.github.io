@@ -14,6 +14,9 @@ tags: [game, android, card game, solitaire, solo developer]
 > **Solitaire** is classic Klondike: the rules you already know, plus auto-collect, undo, a daily deal and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/solitaire/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## A Card Game With Nothing New to Learn
 I wanted one game that needs no instructions.
 So I left the rules alone and spent the time **on the taps you shouldn't have to make.**

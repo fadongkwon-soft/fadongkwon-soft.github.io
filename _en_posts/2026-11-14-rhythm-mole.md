@@ -15,6 +15,9 @@ tags: [game, android, rhythm game, whack-a-mole, music game, casual, solo develo
 > **Drum Beat Moles** — A rhythm game where you whack moles right on the beat. Free on Google Play, with ads. On Toss, play it inside [FDK Arcade](/posts/hub-arcade/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/rhythm-mole/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Moles pop out of a 3 by 3 field of holes, and you tap them in time with the music. A ring around each hole shrinks, and the beat lands the moment it fits the hole exactly. Tap then for the best score. The 5 songs are original tracks synthesized in code, from a relaxed 90 BPM walk to a 150 BPM sprint.
 

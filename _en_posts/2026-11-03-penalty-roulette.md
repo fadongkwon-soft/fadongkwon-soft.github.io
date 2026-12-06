@@ -15,6 +15,9 @@ tags: [game, android, roulette, party, solo developer]
 > **Penalty Wheel: Party Spinner** — Spin the wheel to pick a dare. Edit the slots for your own party games. Free to play on Google Play, with ads. Korean, English, Japanese and Chinese.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/penalty-roulette/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Spin the wheel and let it pick the dare. Use the ready-made sets or write your own for parties, trips and game nights.
 

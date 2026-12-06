@@ -13,6 +13,9 @@ alt_url: /posts/saju-lotto/
 > **Saju Lotto** turns a birth date and time into a fixed set of numbers for the week — the same input always produces the same numbers, and they roll over after each draw. It covers range games like Lotto 6/45 and the Korean Pension Lottery 720+ (조 + 6 digits), with saved profiles, draw presets and 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/saju-lotto/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 매번 다르게 나오면 그건 그냥 난수입니다
 번호를 뽑아 주는 앱은 많은데, 대부분 누를 때마다 다른 번호를 줍니다.
 그러면 마음에 드는 번호가 나올 때까지 계속 누르게 되고, 결국 직접 고른 것과 다를 게 없습니다.

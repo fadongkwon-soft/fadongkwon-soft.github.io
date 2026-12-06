@@ -15,6 +15,9 @@ tags: [game, android, gomoku, card game, roguelike, board game, solo developer]
 > **Gomoku Card Duel** — A roguelike Gomoku where one-time power cards help you beat five rivals in a row. Free on Google Play, with ads. On Toss, play it inside [FDK Board Duel](/posts/hub-board/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/board-cards/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 A roguelike twist on Gomoku. You play black on a 15 by 15 board and face five rivals one after another in a single run. Before each match you draw 3 cards from your deck, and you can play one card per turn before placing a stone. Win a match and you add 1 of 3 new cards to your deck. Lose and the run is over.
 

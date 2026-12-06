@@ -15,6 +15,9 @@ tags: [app, android, puzzle, casual, indiedev]
 > **Bolt Drop Fill** — unscrew layered plates and place the falling pieces onto an 8x8 grid to clear full rows and columns. Free on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/screw-fill/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Bolt Drop Fill combines a bolt-unscrewing puzzle with an 8x8 line-clearing block board. Clear the covering plates first so their bolts can be removed, then drop the freed pieces onto the grid below.
 

@@ -98,6 +98,166 @@ Learning games you can try right here, no install needed. They work on phones, t
       <a class="play-btn" href="/play/tarot/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/solitaire/" target="_blank" rel="noopener"><img src="/app-icons/solitaire.png" alt="Solitaire"></a>
+    <div class="play-body">
+      <b>Solitaire</b>
+      <small>The timeless classic card game</small>
+      <a class="play-btn" href="/play/solitaire/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/freecell/" target="_blank" rel="noopener"><img src="/app-icons/freecell.png" alt="Free Cell Solitaire"></a>
+    <div class="play-body">
+      <b>Free Cell Solitaire</b>
+      <small>Solve every deal with four free cells</small>
+      <a class="play-btn" href="/play/freecell/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/spider/" target="_blank" rel="noopener"><img src="/app-icons/spider.png" alt="Spider Solitaire"></a>
+    <div class="play-body">
+      <b>Spider Solitaire</b>
+      <small>Build King to Ace runs in one suit</small>
+      <a class="play-btn" href="/play/spider/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/mahjong-rogue/" target="_blank" rel="noopener"><img src="/app-icons/mahjong-rogue.png" alt="Mahjong Quest"></a>
+    <div class="play-body">
+      <b>Mahjong Quest</b>
+      <small>Match tile pairs and collect relics to beat 8 stages</small>
+      <a class="play-btn" href="/play/mahjong-rogue/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/screw-fill/" target="_blank" rel="noopener"><img src="/app-icons/screw-fill.png" alt="Bolt Drop Fill"></a>
+    <div class="play-body">
+      <b>Bolt Drop Fill</b>
+      <small>Unscrew plates and fill lines with the pieces</small>
+      <a class="play-btn" href="/play/screw-fill/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/block-escape/" target="_blank" rel="noopener"><img src="/app-icons/block-escape.png" alt="Block Escape"></a>
+    <div class="play-body">
+      <b>Block Escape</b>
+      <small>Drag blocks out through the door of the same color</small>
+      <a class="play-btn" href="/play/block-escape/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/mini-go/" target="_blank" rel="noopener"><img src="/app-icons/mini-go.png" alt="Quick Go"></a>
+    <div class="play-body">
+      <b>Quick Go</b>
+      <small>Go from 9×9 to 19×19 vs AI or a friend</small>
+      <a class="play-btn" href="/play/mini-go/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/hex/" target="_blank" rel="noopener"><img src="/app-icons/hex.png" alt="Hex"></a>
+    <div class="play-body">
+      <b>Hex</b>
+      <small>Link your two sides of the hex board first</small>
+      <a class="play-btn" href="/play/hex/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/amazons/" target="_blank" rel="noopener"><img src="/app-icons/amazons.png" alt="Amazons"></a>
+    <div class="play-body">
+      <b>Amazons</b>
+      <small>Move a queen and shoot arrows to trap your rival</small>
+      <a class="play-btn" href="/play/amazons/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/board-cards/" target="_blank" rel="noopener"><img src="/app-icons/board-cards.png" alt="Gomoku Card Duel"></a>
+    <div class="play-body">
+      <b>Gomoku Card Duel</b>
+      <small>Beat five Gomoku rivals with power cards</small>
+      <a class="play-btn" href="/play/board-cards/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/yut-territory/" target="_blank" rel="noopener"><img src="/app-icons/yut-territory.png" alt="Yut Land Grab"></a>
+    <div class="play-body">
+      <b>Yut Land Grab</b>
+      <small>Throw yut and fence in land to claim it</small>
+      <a class="play-btn" href="/play/yut-territory/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/snake-2048/" target="_blank" rel="noopener"><img src="/app-icons/snake-2048.png" alt="Doubling Snake"></a>
+    <div class="play-body">
+      <b>Doubling Snake</b>
+      <small>Eat numbers and merge them like 2048</small>
+      <a class="play-btn" href="/play/snake-2048/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/survivor-bird/" target="_blank" rel="noopener"><img src="/app-icons/survivor-bird.png" alt="Wingbeat Survivors"></a>
+    <div class="play-body">
+      <b>Wingbeat Survivors</b>
+      <small>Flap to dodge while your weapons auto-fire</small>
+      <a class="play-btn" href="/play/survivor-bird/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/rhythm-mole/" target="_blank" rel="noopener"><img src="/app-icons/rhythm-mole.png" alt="Drum Beat Moles"></a>
+    <div class="play-body">
+      <b>Drum Beat Moles</b>
+      <small>Whack the moles right on the beat</small>
+      <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/merge-diner/" target="_blank" rel="noopener"><img src="/app-icons/merge-diner.png" alt="Bunsik Snack Merge"></a>
+    <div class="play-body">
+      <b>Bunsik Snack Merge</b>
+      <small>Merge ingredients and serve Korean snacks</small>
+      <a class="play-btn" href="/play/merge-diner/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/hoop-shot/" target="_blank" rel="noopener"><img src="/app-icons/hoop-shot.png" alt="Hoop Shot"></a>
+    <div class="play-body">
+      <b>Hoop Shot</b>
+      <small>Flick up and sink baskets in 60 seconds</small>
+      <a class="play-btn" href="/play/hoop-shot/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/saju-lotto/" target="_blank" rel="noopener"><img src="/app-icons/saju-lotto.png" alt="Saju Lotto"></a>
+    <div class="play-body">
+      <b>Saju Lotto</b>
+      <small>Lucky lotto numbers from your saju</small>
+      <a class="play-btn" href="/play/saju-lotto/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/ladder/" target="_blank" rel="noopener"><img src="/app-icons/ladder.png" alt="Ladder Game"></a>
+    <div class="play-body">
+      <b>Ladder Game</b>
+      <small>Type names and draw the ladder</small>
+      <a class="play-btn" href="/play/ladder/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/penalty-roulette/" target="_blank" rel="noopener"><img src="/app-icons/penalty-roulette.png" alt="Penalty Wheel"></a>
+    <div class="play-body">
+      <b>Penalty Wheel</b>
+      <small>Spin the wheel to pick a dare</small>
+      <a class="play-btn" href="/play/penalty-roulette/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/twenty-q/" target="_blank" rel="noopener"><img src="/app-icons/twenty-q.png" alt="Twenty Questions"></a>
+    <div class="play-body">
+      <b>Twenty Questions</b>
+      <small>Guess the word in twenty questions</small>
+      <a class="play-btn" href="/play/twenty-q/" target="_blank" rel="noopener">▶ Play now</a>
+    </div>
+  </div>
 </div>
 <style>
 .play-grid{display:grid;gap:14px;margin:1.2rem 0}

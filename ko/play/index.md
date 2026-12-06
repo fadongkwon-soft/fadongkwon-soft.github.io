@@ -96,6 +96,166 @@ alt_url: /play/
       <a class="play-btn" href="/play/tarot/" target="_blank" rel="noopener">▶ 바로 하기</a>
     </div>
   </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/solitaire/" target="_blank" rel="noopener"><img src="/app-icons/solitaire.png" alt="솔리테어"></a>
+    <div class="play-body">
+      <b>솔리테어</b>
+      <small>클래식 카드 게임의 정석</small>
+      <a class="play-btn" href="/play/solitaire/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/freecell/" target="_blank" rel="noopener"><img src="/app-icons/freecell.png" alt="프리셀"></a>
+    <div class="play-body">
+      <b>프리셀</b>
+      <small>빈칸 네 개로 푸는 두뇌 카드 게임</small>
+      <a class="play-btn" href="/play/freecell/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/spider/" target="_blank" rel="noopener"><img src="/app-icons/spider.png" alt="스파이더"></a>
+    <div class="play-body">
+      <b>스파이더</b>
+      <small>같은 무늬로 K부터 A까지 한 줄 완성</small>
+      <a class="play-btn" href="/play/spider/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/mahjong-rogue/" target="_blank" rel="noopener"><img src="/app-icons/mahjong-rogue.png" alt="마작 원정"></a>
+    <div class="play-body">
+      <b>마작 원정</b>
+      <small>같은 패를 짝지어 걷고 유물을 모아 8판을 넘어요</small>
+      <a class="play-btn" href="/play/mahjong-rogue/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/screw-fill/" target="_blank" rel="noopener"><img src="/app-icons/screw-fill.png" alt="나사 퍼즐 블록"></a>
+    <div class="play-body">
+      <b>나사 퍼즐 블록</b>
+      <small>나사를 풀어 떨어진 조각으로 줄을 채워 지워요</small>
+      <a class="play-btn" href="/play/screw-fill/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/block-escape/" target="_blank" rel="noopener"><img src="/app-icons/block-escape.png" alt="블록 탈출"></a>
+    <div class="play-body">
+      <b>블록 탈출</b>
+      <small>블록을 끌어 같은 색 문으로 탈출시켜요</small>
+      <a class="play-btn" href="/play/block-escape/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/mini-go/" target="_blank" rel="noopener"><img src="/app-icons/mini-go.png" alt="한판 바둑"></a>
+    <div class="play-body">
+      <b>한판 바둑</b>
+      <small>9줄 입문부터 19줄까지 바둑 한 판</small>
+      <a class="play-btn" href="/play/mini-go/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/hex/" target="_blank" rel="noopener"><img src="/app-icons/hex.png" alt="헥스"></a>
+    <div class="play-body">
+      <b>헥스</b>
+      <small>육각 판의 두 변을 내 색으로 먼저 잇기</small>
+      <a class="play-btn" href="/play/hex/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/amazons/" target="_blank" rel="noopener"><img src="/app-icons/amazons.png" alt="아마존스"></a>
+    <div class="play-body">
+      <b>아마존스</b>
+      <small>여왕을 옮기고 화살로 상대를 가두기</small>
+      <a class="play-btn" href="/play/amazons/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/board-cards/" target="_blank" rel="noopener"><img src="/app-icons/board-cards.png" alt="오목 카드 대국"></a>
+    <div class="play-body">
+      <b>오목 카드 대국</b>
+      <small>능력 카드로 오목 고수 5명을 차례로 꺾어요</small>
+      <a class="play-btn" href="/play/board-cards/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/yut-territory/" target="_blank" rel="noopener"><img src="/app-icons/yut-territory.png" alt="윷 땅따먹기"></a>
+    <div class="play-body">
+      <b>윷 땅따먹기</b>
+      <small>윷을 던진 만큼 나가 땅을 둘러싸 차지해요</small>
+      <a class="play-btn" href="/play/yut-territory/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/snake-2048/" target="_blank" rel="noopener"><img src="/app-icons/snake-2048.png" alt="숫자 뱀"></a>
+    <div class="play-body">
+      <b>숫자 뱀</b>
+      <small>숫자를 먹고 같은 숫자끼리 합쳐 짧아지는 뱀</small>
+      <a class="play-btn" href="/play/snake-2048/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/survivor-bird/" target="_blank" rel="noopener"><img src="/app-icons/survivor-bird.png" alt="버드 서바이버"></a>
+    <div class="play-body">
+      <b>버드 서바이버</b>
+      <small>날갯짓으로 피하며 자동 공격으로 버텨요</small>
+      <a class="play-btn" href="/play/survivor-bird/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/rhythm-mole/" target="_blank" rel="noopener"><img src="/app-icons/rhythm-mole.png" alt="박자 두더지"></a>
+    <div class="play-body">
+      <b>박자 두더지</b>
+      <small>음악 박자에 맞춰 두더지를 두드리는 리듬 게임</small>
+      <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/merge-diner/" target="_blank" rel="noopener"><img src="/app-icons/merge-diner.png" alt="분식집 머지"></a>
+    <div class="play-body">
+      <b>분식집 머지</b>
+      <small>재료를 합쳐 분식을 만들고 손님에게 서빙해요</small>
+      <a class="play-btn" href="/play/merge-diner/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/hoop-shot/" target="_blank" rel="noopener"><img src="/app-icons/hoop-shot.png" alt="농구 슛"></a>
+    <div class="play-body">
+      <b>농구 슛</b>
+      <small>60초 동안 튕겨 올려 골을 넣어요</small>
+      <a class="play-btn" href="/play/hoop-shot/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/saju-lotto/" target="_blank" rel="noopener"><img src="/app-icons/saju-lotto.png" alt="사주로또"></a>
+    <div class="play-body">
+      <b>사주로또</b>
+      <small>내 사주로 뽑는 로또 번호</small>
+      <a class="play-btn" href="/play/saju-lotto/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/ladder/" target="_blank" rel="noopener"><img src="/app-icons/ladder.png" alt="사다리타기"></a>
+    <div class="play-body">
+      <b>사다리타기</b>
+      <small>이름과 결과 적고 사다리 타기</small>
+      <a class="play-btn" href="/play/ladder/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/penalty-roulette/" target="_blank" rel="noopener"><img src="/app-icons/penalty-roulette.png" alt="벌칙 룰렛"></a>
+    <div class="play-body">
+      <b>벌칙 룰렛</b>
+      <small>돌려서 벌칙 정하는 모임 룰렛</small>
+      <a class="play-btn" href="/play/penalty-roulette/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
+  <div class="play-card">
+    <a class="play-thumb" href="/play/twenty-q/" target="_blank" rel="noopener"><img src="/app-icons/twenty-q.png" alt="스무고개"></a>
+    <div class="play-body">
+      <b>스무고개</b>
+      <small>질문 스무 번 안에 정답 맞히기</small>
+      <a class="play-btn" href="/play/twenty-q/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    </div>
+  </div>
 </div>
 <style>
 .play-grid{display:grid;gap:14px;margin:1.2rem 0}

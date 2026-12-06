@@ -15,6 +15,9 @@ tags: [app, android, puzzle, casual, indiedev]
 > **Bunsik Snack Merge** — run a Korean snack shop by merging ingredients on a 6x6 board and serving customers across 8 business days. Free on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/merge-diner/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 A casual merge-and-serve game themed around a Korean bunsik snack shop. Combine basic ingredients into higher-tier dishes and keep the queue happy before patience runs out.
 

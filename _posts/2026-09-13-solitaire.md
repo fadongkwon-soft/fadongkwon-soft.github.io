@@ -13,6 +13,9 @@ alt_url: /posts/solitaire/
 > **Solitaire** is classic Klondike: the rules you already know, plus auto-collect, undo, a daily deal and auto-save. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/solitaire/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 새로 배울 것이 없는 카드 게임
 설명을 읽지 않아도 되는 게임이 하나쯤 있으면 좋겠다고 생각했습니다.
 **규칙은 그대로 두고, 손이 덜 가게 만드는 것**만 했습니다.

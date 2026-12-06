@@ -15,6 +15,9 @@ tags: [game, android, board game, yut nori, territory, solo developer]
 > **Yut Land Grab** — A turn-based land-grab game: throw the yut sticks, trail a tail out of your land and loop back to claim everything you enclose. Free on Google Play, with ads. On Toss, play it inside [FDK Board Duel](/posts/hub-board/).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/yut-territory/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Yut Nori meets a land-grab game. On a 12 by 16 board you (the rabbit) and 2 or 3 AI rivals (Tiger, Fox and Bear) each start on a 3 by 3 home territory. Throw the yut sticks and move that many cells, choosing a direction for every step. Once you leave your land, your path becomes a tail. Get back to your land safely and the tail plus every cell inside it becomes yours in one go. A bigger loop claims more, but your tail stays exposed for longer.
 

@@ -15,6 +15,9 @@ tags: [game, android, puzzle, brain training, solo developer]
 > **Block Escape: Color Puzzle** — Slide colorful blocks out through doors of the same color. 120 levels, aim for 3 stars. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/block-escape/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 Drag colorful blocks across the board and slide each one out through the door of the same color on the edge. Blocks move up, down, left and right but never rotate, and a block only fits through a door that is at least as wide as it is. Clear every block to finish the level.
 

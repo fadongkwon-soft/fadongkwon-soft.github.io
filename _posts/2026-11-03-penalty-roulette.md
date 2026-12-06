@@ -13,6 +13,9 @@ alt_url: /posts/penalty-roulette/
 > **Penalty Wheel: Party Spinner** — Spin the wheel to pick a dare. Edit the slots for your own party games. Free to play on Google Play, with ads. Korean, English, Japanese and Chinese.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/penalty-roulette/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 룰렛을 돌려 벌칙을 정해요. 준비된 벌칙 세트를 쓰거나 직접 적어서 모임, 여행, 게임 나이트에 써 보세요.
 
