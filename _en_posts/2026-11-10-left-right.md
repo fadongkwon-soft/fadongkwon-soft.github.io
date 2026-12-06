@@ -15,6 +15,9 @@ tags: [game, android, reaction, brain games, focus, solo developer]
 > **Left or Right: Quick Sort** — Send each card left or right by the rule. The rule changes while you play. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/left-right/)
+{: .prompt-tip }
+
 ## About the Game
 A card appears in the middle. Send it left or right by the current rule, shown on both sides of the screen. You have 60 seconds, and the rule changes while you play. Your score is correct answers minus wrong ones. It is one of the brain games in FDK Brain Check, now also available as its own app on Google Play.
 

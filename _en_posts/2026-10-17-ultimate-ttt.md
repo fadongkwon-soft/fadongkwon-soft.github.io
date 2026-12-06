@@ -15,6 +15,9 @@ tags: [game, android, board game, two player, solo developer]
 > **Ultimate Tic-Tac-Toe — 9×9** — Tic-tac-toe on nine small boards: where you play inside a small board decides which board your opponent plays in. Play against 3 AI levels or with a friend on one phone. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/ultimate-ttt/)
+{: .prompt-tip }
+
 ## About the Game
 Nine small tic-tac-toe boards sit inside one big board. Get three in a row on a small board to claim it, and claim **three small boards in a row** on the big board to win.
 

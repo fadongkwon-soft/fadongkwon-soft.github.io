@@ -13,6 +13,9 @@ alt_url: /posts/ultimate-ttt/
 > **Ultimate Tic-Tac-Toe — 9×9** — Tic-tac-toe on nine small boards: where you play inside a small board decides which board your opponent plays in. Play against 3 AI levels or with a friend on one phone. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/ultimate-ttt/)
+{: .prompt-tip }
+
 ## 이런 게임입니다
 큰 판 안에 작은 틱택토 판 9개가 들어 있는 틱택토예요. 작은 판에서 3개를 이으면 그 판을 차지하고, 큰 판에서 **차지한 작은 판 3개를 한 줄로** 이으면 이겨요.
 

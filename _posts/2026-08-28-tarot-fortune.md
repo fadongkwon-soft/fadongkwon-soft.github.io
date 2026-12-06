@@ -15,6 +15,9 @@ alt_url: /posts/tarot-fortune/
 > advice cards, 9 languages. Free with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 카드 뽑기](/play/tarot/)
+{: .prompt-tip }
+
 ## 주제를 고르고, 카드 한 장
 연애·직장·금전·학업 같은 **12가지 주제** 중 하나를 고르고 카드를 뽑으면,
 그 주제에 맞춰 쓰인 해석이 나옵니다. 정방향·역방향을 구분해

@@ -15,6 +15,9 @@ tags: [app, android, party, casual, solo developer]
 > **Marble Race: Random Picker** — Give everyone a marble, watch them race down the board and let the finish order decide who pays or goes first. Free to use on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/marble-race/)
+{: .prompt-tip }
+
 ## About the App
 A party tool for picking who pays, who goes first or who does the chore. Give everyone a marble, watch them race down the board and let the finish order decide.
 

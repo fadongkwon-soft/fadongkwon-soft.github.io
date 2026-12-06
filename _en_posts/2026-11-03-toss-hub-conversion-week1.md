@@ -8,8 +8,8 @@ date: 2026-11-03 21:45:00 +0900
 categories: [Devlog, Platform]
 permalink: /posts/toss-hub-conversion-week1/
 alt_url: /ko/posts/toss-hub-conversion-week1/
-tags: [apps in toss, toss, mini app, solo developer, dev log]
 struct_exempt: [images]
+tags: [apps in toss, toss, mini app, solo developer, dev log]
 ---
 
 > **Update, November 19** — The promised week-three table, filled with the same columns, is in [the follow-up post](/posts/toss-hub-conversion-week3/). While building it I found that October 27–28 of the "three-day gap after the switch" below also appeared in apps that were never converted, so that explanation is corrected there too.

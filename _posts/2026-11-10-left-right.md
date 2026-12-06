@@ -13,6 +13,9 @@ alt_url: /posts/left-right/
 > **Left or Right: Quick Sort** — Send each card left or right by the rule. The rule changes while you play. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/left-right/)
+{: .prompt-tip }
+
 ## 이런 게임입니다
 가운데에 카드가 나와요. 화면 양쪽에 그려진 지금 규칙에 따라 왼쪽이나 오른쪽으로 보내면 돼요. 제한 시간은 60초이고, 하는 도중에 규칙이 바뀌어요. 점수는 정답 수에서 오답 수를 뺀 값이에요. 파동권 뇌나이에 들어 있는 두뇌 게임 중 하나를 Google Play에 따로 내놓았어요.
 

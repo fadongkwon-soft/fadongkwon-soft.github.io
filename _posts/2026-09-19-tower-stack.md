@@ -13,6 +13,9 @@ alt_url: /posts/tower-stack/
 > **Tower Stack** is a timing game: every tap drops a floor, and missing shaves the block down. Power-ups you can switch off, separate records for height and score, and a stop button that banks your run. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/tower-stack/)
+{: .prompt-tip }
+
 ## 빗나간 만큼 다음 층이 좁아집니다
 블록이 좌우로 지나갈 때 탭하면 그 자리에 쌓입니다. **빗나간 만큼 블록이 깎이고,**
 깎인 폭이 그대로 다음 층의 난이도가 됩니다. 그래서 초반 한 번의 실수가 끝까지 따라옵니다.

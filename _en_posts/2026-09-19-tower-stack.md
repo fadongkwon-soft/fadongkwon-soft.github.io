@@ -14,6 +14,9 @@ tags: [game, android, arcade, timing game, solo developer]
 > **Tower Stack** is a timing game: every tap drops a floor, and missing shaves the block down. Power-ups you can switch off, separate records for height and score, and a stop button that banks your run. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/tower-stack/)
+{: .prompt-tip }
+
 ## Every Miss Narrows the Next Floor
 Tap as the block slides past and it lands there. **Whatever hangs over gets shaved off,**
 and the narrower block becomes the next floor's difficulty. An early slip follows you to the top.

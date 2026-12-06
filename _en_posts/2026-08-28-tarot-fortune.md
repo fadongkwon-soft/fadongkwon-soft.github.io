@@ -15,6 +15,9 @@ tags: [app, android, tarot, tarot card, fortune telling, daily fortune, solo dev
 > advice cards, 9 languages. Free with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Draw tarot cards online](/play/tarot/)
+{: .prompt-tip }
+
 ## Pick a theme, draw one card
 Choose one of **12 themes** — love, career, money, study and more — then draw a card,
 and you get an interpretation written for that theme. Upright and reversed are handled
