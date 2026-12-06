@@ -11,26 +11,27 @@ alt_url: /play/
 
 {::nomarkdown}
 <div class="play-controls">
-  <div class="play-top-row">
-    <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체 (120)</button>
-  <button type="button" class="play-tab" data-topic="board">보드 (19)</button>
-  <button type="button" class="play-tab" data-topic="puzzle">퍼즐 (16)</button>
-  <button type="button" class="play-tab" data-topic="arcade">아케이드 (13)</button>
-  <button type="button" class="play-tab" data-topic="brain">두뇌 (11)</button>
-  <button type="button" class="play-tab" data-topic="edu">상식·학습 (9)</button>
-  <button type="button" class="play-tab" data-topic="fortune">운세·로또 (9)</button>
-  <button type="button" class="play-tab" data-topic="sports">스포츠 (8)</button>
-  <button type="button" class="play-tab" data-topic="card">카드 (7)</button>
-  <button type="button" class="play-tab" data-topic="party">복불복·파티 (7)</button>
-  <button type="button" class="play-tab" data-topic="quiz">퀴즈 (5)</button>
-  <button type="button" class="play-tab" data-topic="monsters">몬스터즈 (4)</button>
-  <button type="button" class="play-tab" data-topic="siege">공성전 (4)</button>
-  <button type="button" class="play-tab" data-topic="health">건강 (4)</button>
-  <button type="button" class="play-tab" data-topic="weekend">주말·지도 (4)</button>
-</div>
-    <input type="search" class="play-search" placeholder="앱 이름 검색..." aria-label="앱 이름 검색...">
+  <div class="play-search-row">
+    <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
+    <span class="play-count">120개</span>
   </div>
+  <div class="play-tabs">
+  <button type="button" class="play-tab active" data-topic="all">전체<span>120</span></button>
+  <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
+  <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="brain">두뇌<span>11</span></button>
+  <button type="button" class="play-tab" data-topic="edu">상식·학습<span>9</span></button>
+  <button type="button" class="play-tab" data-topic="fortune">운세·로또<span>9</span></button>
+  <button type="button" class="play-tab" data-topic="sports">스포츠<span>8</span></button>
+  <button type="button" class="play-tab" data-topic="card">카드<span>7</span></button>
+  <button type="button" class="play-tab" data-topic="party">복불복·파티<span>7</span></button>
+  <button type="button" class="play-tab" data-topic="quiz">퀴즈<span>5</span></button>
+  <button type="button" class="play-tab" data-topic="monsters">몬스터즈<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="siege">공성전<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="health">건강<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="weekend">주말·지도<span>4</span></button>
+</div>
 </div>
 <div class="play-grid">
   <div class="play-card is-hub" data-topic="board" data-q="hub-board 파동권 한판승부 fdk board duel 장기·바둑·오목 등 보드게임 16종을 한 앱에 보드">
@@ -38,7 +39,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-board/" target="_blank" rel="noopener"><img src="/app-icons/hub-board.png" alt="파동권 한판승부"></a>
       <div class="play-title-wrap">
         <b>파동권 한판승부</b>
-        <span class="play-badge badge-hub">보드 허브</span>
+        <span class="play-badge badge-hub">보드 허브 · 18종</span>
       </div>
     </div>
     <p class="play-desc">장기·바둑·오목 등 보드게임 16종을 한 앱에</p>
@@ -247,7 +248,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-puzzle/" target="_blank" rel="noopener"><img src="/app-icons/hub-puzzle.png" alt="파동권 퍼즐카페"></a>
       <div class="play-title-wrap">
         <b>파동권 퍼즐카페</b>
-        <span class="play-badge badge-hub">퍼즐 허브</span>
+        <span class="play-badge badge-hub">퍼즐 허브 · 15종</span>
       </div>
     </div>
     <p class="play-desc">매일 새 퍼즐을 푸는 퍼즐 모음</p>
@@ -423,7 +424,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="파동권 오락실"></a>
       <div class="play-title-wrap">
         <b>파동권 오락실</b>
-        <span class="play-badge badge-hub">아케이드 허브</span>
+        <span class="play-badge badge-hub">아케이드 허브 · 12종</span>
       </div>
     </div>
     <p class="play-desc">벽돌깨기·뱀 게임 등 아케이드 7종을 한 앱에</p>
@@ -566,7 +567,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="파동권 뇌나이"></a>
       <div class="play-title-wrap">
         <b>파동권 뇌나이</b>
-        <span class="play-badge badge-hub">두뇌 허브</span>
+        <span class="play-badge badge-hub">두뇌 허브 · 10종</span>
       </div>
     </div>
     <p class="play-desc">매일 두뇌 게임 모음으로 머리 운동</p>
@@ -687,7 +688,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-edu/" target="_blank" rel="noopener"><img src="/app-icons/hub-edu.png" alt="파동권 하루상식"></a>
       <div class="play-title-wrap">
         <b>파동권 하루상식</b>
-        <span class="play-badge badge-hub">상식·학습 허브</span>
+        <span class="play-badge badge-hub">상식·학습 허브 · 8종</span>
       </div>
     </div>
     <p class="play-desc">하루 한 문제 상식 퀴즈 6과목</p>
@@ -786,7 +787,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-fortune/" target="_blank" rel="noopener"><img src="/app-icons/hub-fortune.png" alt="파동권 행운연구소"></a>
       <div class="play-title-wrap">
         <b>파동권 행운연구소</b>
-        <span class="play-badge badge-hub">운세·로또 허브</span>
+        <span class="play-badge badge-hub">운세·로또 허브 · 8종</span>
       </div>
     </div>
     <p class="play-desc">사주·타로·로또 운세를 한 앱에</p>
@@ -885,7 +886,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-sports/" target="_blank" rel="noopener"><img src="/app-icons/hub-sports.png" alt="파동권 올림픽"></a>
       <div class="play-title-wrap">
         <b>파동권 올림픽</b>
-        <span class="play-badge badge-hub">스포츠 허브</span>
+        <span class="play-badge badge-hub">스포츠 허브 · 7종</span>
       </div>
     </div>
     <p class="play-desc">가볍게 즐기는 스포츠 미니게임 모음</p>
@@ -973,7 +974,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-card/" target="_blank" rel="noopener"><img src="/app-icons/hub-card.png" alt="파동권 카드놀이"></a>
       <div class="play-title-wrap">
         <b>파동권 카드놀이</b>
-        <span class="play-badge badge-hub">카드 허브</span>
+        <span class="play-badge badge-hub">카드 허브 · 6종</span>
       </div>
     </div>
     <p class="play-desc">클래식 카드 솔리테어 모음</p>
@@ -1050,7 +1051,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-party/" target="_blank" rel="noopener"><img src="/app-icons/hub-party.png" alt="파동권 복불복"></a>
       <div class="play-title-wrap">
         <b>파동권 복불복</b>
-        <span class="play-badge badge-hub">복불복·파티 허브</span>
+        <span class="play-badge badge-hub">복불복·파티 허브 · 6종</span>
       </div>
     </div>
     <p class="play-desc">룰렛·사다리·제비뽑기 모임 도구 6종</p>
@@ -1127,7 +1128,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-quiz/" target="_blank" rel="noopener"><img src="/app-icons/hub-quiz.png" alt="파동권 퀴즈한마당"></a>
       <div class="play-title-wrap">
         <b>파동권 퀴즈한마당</b>
-        <span class="play-badge badge-hub">퀴즈 허브</span>
+        <span class="play-badge badge-hub">퀴즈 허브 · 4종</span>
       </div>
     </div>
     <p class="play-desc">상식·초성·스무고개·넌센스 퀴즈 4종</p>
@@ -1182,7 +1183,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-monsters/" target="_blank" rel="noopener"><img src="/app-icons/hub-monsters.png" alt="파동권 몬스터즈"></a>
       <div class="play-title-wrap">
         <b>파동권 몬스터즈</b>
-        <span class="play-badge badge-hub">몬스터즈 허브</span>
+        <span class="play-badge badge-hub">몬스터즈 허브 · 3종</span>
       </div>
     </div>
     <p class="play-desc">한글·수학·영어 몬스터 3종을 한 앱에</p>
@@ -1226,7 +1227,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-siege/" target="_blank" rel="noopener"><img src="/app-icons/hub-siege.png" alt="파동권 공성전"></a>
       <div class="play-title-wrap">
         <b>파동권 공성전</b>
-        <span class="play-badge badge-hub">공성전 허브</span>
+        <span class="play-badge badge-hub">공성전 허브 · 3종</span>
       </div>
     </div>
     <p class="play-desc">대포와 당구로 성을 무너뜨리는 물리 게임 모음</p>
@@ -1270,7 +1271,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-health/" target="_blank" rel="noopener"><img src="/app-icons/hub-health.png" alt="파동권 건강생활"></a>
       <div class="play-title-wrap">
         <b>파동권 건강생활</b>
-        <span class="play-badge badge-hub">건강 허브</span>
+        <span class="play-badge badge-hub">건강 허브 · 3종</span>
       </div>
     </div>
     <p class="play-desc">홈트·스트레칭·칼로리 생활 도구 3종을 한 앱에</p>
@@ -1314,7 +1315,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-weekend/" target="_blank" rel="noopener"><img src="/app-icons/hub-weekend.png" alt="파동권 주말생활"></a>
       <div class="play-title-wrap">
         <b>파동권 주말생활</b>
-        <span class="play-badge badge-hub">주말·지도 허브</span>
+        <span class="play-badge badge-hub">주말·지도 허브 · 3종</span>
       </div>
     </div>
     <p class="play-desc">여행 시기·박물관·홈트 생활 도구 3종을 한 앱에</p>
@@ -1355,45 +1356,60 @@ alt_url: /play/
   </div>
 </div>
 <style>
-.play-controls{display:flex;flex-direction:column;gap:10px;margin:1rem 0 1.1rem}
-.play-top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.play-tabs{display:flex;flex-wrap:wrap;gap:6px;flex:1}
-.play-tab{padding:.38rem .82rem;border-radius:999px;border:1px solid var(--main-border-color,#dcdcdc);background:transparent;color:var(--text-color,inherit);font-size:.82rem;font-weight:700;cursor:pointer;transition:all .15s ease}
-.play-tab.active,.play-tab:hover{background:#4f8cff;border-color:#4f8cff;color:#fff}
-.play-search{padding:.42rem .85rem;border-radius:999px;border:1px solid var(--main-border-color,#dcdcdc);background:var(--card-bg,transparent);color:var(--text-color,inherit);font-size:.84rem;min-width:185px;outline:none}
-.play-search:focus{border-color:#4f8cff}
-.play-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:.6rem 0 1.4rem}
-.play-card{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--main-border-color,#e5e5e5);border-radius:14px;background:var(--card-bg,transparent);transition:transform .12s ease,box-shadow .15s ease,border-color .15s ease}
-.play-card.is-hub{border-color:rgba(139,92,246,.45);background:rgba(139,92,246,.04)}
-.play-card:hover{transform:translateY(-2px);border-color:#4f8cff;box-shadow:0 6px 18px rgba(79,140,255,.12)}
+.play-controls{display:flex;flex-direction:column;gap:12px;margin:1.1rem 0 1.2rem;padding:14px;border-radius:16px;border:1px solid var(--main-border-color,#e6e8ec);background:var(--card-bg,rgba(127,127,127,.03))}
+.play-search-row{display:flex;align-items:center;gap:10px}
+.play-search-box{position:relative;flex:1;display:flex;align-items:center}
+.play-search-ico{position:absolute;left:13px;font-size:.88rem;opacity:.55;pointer-events:none}
+.play-search{width:100%;padding:.52rem 2.2rem .52rem 2.3rem;border-radius:11px;border:1px solid var(--main-border-color,#dcdcdc);background:var(--main-bg,#fff);color:var(--text-color,inherit);font-size:.88rem;outline:none;transition:border-color .15s ease,box-shadow .15s ease}
+.play-search:focus{border-color:#4f8cff;box-shadow:0 0 0 3px rgba(79,140,255,.15)}
+.play-count{flex:none;font-size:.8rem;font-weight:700;color:var(--text-muted-color,#666);padding:0 4px;font-variant-numeric:tabular-nums}
+.play-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.play-tab{padding:.34rem .74rem;border-radius:999px;border:1px solid var(--main-border-color,#e0e2e7);background:var(--main-bg,transparent);color:var(--text-color,inherit);font-size:.79rem;font-weight:600;cursor:pointer;outline:none;transition:all .15s ease;line-height:1.3}
+.play-tab span{opacity:.68;font-weight:500;margin-left:2px}
+.play-tab:hover{border-color:#4f8cff;color:#4f8cff}
+.play-tab.active{background:#4f8cff;border-color:#4f8cff;color:#fff;box-shadow:0 2px 8px rgba(79,140,255,.28)}
+.play-tab.active span{opacity:.9}
+.play-tab:focus-visible{box-shadow:0 0 0 3px rgba(79,140,255,.3)}
+.play-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:13px;margin:.6rem 0 1.6rem}
+.play-card{display:flex;flex-direction:column;gap:10px;padding:15px;border:1px solid var(--main-border-color,#e6e8ec);border-radius:16px;background:var(--card-bg,transparent);transition:transform .14s ease,box-shadow .16s ease,border-color .16s ease}
+.play-card.is-hub{border-color:rgba(124,58,237,.35);background:linear-gradient(155deg,rgba(124,58,237,.06),rgba(79,140,255,.03))}
+.play-card:hover{transform:translateY(-2px);border-color:#4f8cff;box-shadow:0 8px 22px rgba(15,23,42,.08)}
 .play-card[hidden]{display:none}
-.play-head{display:flex;align-items:center;gap:11px;min-width:0}
+.play-head{display:flex;align-items:center;gap:12px;min-width:0}
 .play-thumb{flex:none;line-height:0}
-.play-thumb img{width:52px;height:52px;border-radius:13px;display:block}
-.play-title-wrap{display:flex;flex-direction:column;gap:3px;min-width:0}
-.play-title-wrap b{font-size:.98rem;line-height:1.28;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.play-badge{display:inline-block;align-self:flex-start;padding:1px 7px;border-radius:999px;font-size:.69rem;font-weight:700;letter-spacing:.01em}
-.badge-hub{background:rgba(139,92,246,.16);color:#7c3aed}
-.badge-topic{background:rgba(79,140,255,.12);color:#3b82f6}
-@media (prefers-color-scheme:dark){.badge-hub{color:#a78bfa}.badge-topic{color:#60a5fa}}
-.play-desc{margin:0;color:var(--text-muted-color,#666);font-size:.83rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
-.play-btn{display:block;text-align:center;margin-top:auto;padding:.45rem .9rem;border-radius:10px;background:#4f8cff;color:#fff!important;font-weight:700;font-size:.85rem;text-decoration:none!important;border-bottom:none!important}
+.play-thumb img{width:52px;height:52px;border-radius:14px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.play-title-wrap{display:flex;flex-direction:column;gap:4px;min-width:0}
+.play-title-wrap b{font-size:.97rem;line-height:1.28;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.play-badge{display:inline-block;align-self:flex-start;padding:2px 8px;border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.01em}
+.badge-hub{background:rgba(124,58,237,.15);color:#6d28d9}
+.badge-topic{background:rgba(79,140,255,.11);color:#3b82f6}
+@media (prefers-color-scheme:dark){.badge-hub{color:#c4b5fd;background:rgba(139,92,246,.22)}.badge-topic{color:#7cb3ff}.play-search{background:rgba(255,255,255,.04)}.play-tab{background:rgba(255,255,255,.03)}}
+.play-desc{margin:0;color:var(--text-muted-color,#666);font-size:.82rem;line-height:1.48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+.play-btn{display:block;text-align:center;margin-top:auto;padding:.48rem .9rem;border-radius:10px;background:#4f8cff;color:#fff!important;font-weight:700;font-size:.84rem;text-decoration:none!important;border-bottom:none!important;transition:background .15s ease}
 .play-btn:hover{background:#3b78ea}
+.play-card.is-hub .play-btn{background:linear-gradient(135deg,#6366f1,#4f8cff)}
+.play-card.is-hub .play-btn:hover{filter:brightness(1.06)}
 </style>
 <script>
 (function(){
   var topic='all', q='';
   var tabs=document.querySelectorAll('.play-tab');
   var searchEl=document.querySelector('.play-search');
+  var countEl=document.querySelector('.play-count');
   var cards=document.querySelectorAll('.play-card');
+  var isKo=document.documentElement.lang==='ko'||location.pathname.indexOf('/ko/')===0;
   function apply(){
+    var shown=0;
     cards.forEach(function(c){
       var t=c.getAttribute('data-topic');
       var txt=(c.getAttribute('data-q')||'');
       var okT=(topic==='all'||t===topic);
       var okQ=(!q||txt.indexOf(q)!==-1);
-      c.hidden=!(okT&&okQ);
+      var vis=okT&&okQ;
+      c.hidden=!vis;
+      if(vis) shown++;
     });
+    if(countEl) countEl.textContent=isKo?(shown+'개'):(shown+' apps');
   }
   tabs.forEach(function(btn){
     btn.addEventListener('click',function(){

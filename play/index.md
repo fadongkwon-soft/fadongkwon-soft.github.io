@@ -13,26 +13,27 @@ Mini games and learning games you can try right here, no install needed. They wo
 
 {::nomarkdown}
 <div class="play-controls">
-  <div class="play-top-row">
-    <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">All (120)</button>
-  <button type="button" class="play-tab" data-topic="board">Board (19)</button>
-  <button type="button" class="play-tab" data-topic="puzzle">Puzzle (16)</button>
-  <button type="button" class="play-tab" data-topic="arcade">Arcade (13)</button>
-  <button type="button" class="play-tab" data-topic="brain">Brain (11)</button>
-  <button type="button" class="play-tab" data-topic="edu">Knowledge (9)</button>
-  <button type="button" class="play-tab" data-topic="fortune">Fortune (9)</button>
-  <button type="button" class="play-tab" data-topic="sports">Sports (8)</button>
-  <button type="button" class="play-tab" data-topic="card">Card (7)</button>
-  <button type="button" class="play-tab" data-topic="party">Party (7)</button>
-  <button type="button" class="play-tab" data-topic="quiz">Quiz (5)</button>
-  <button type="button" class="play-tab" data-topic="monsters">Monsters (4)</button>
-  <button type="button" class="play-tab" data-topic="siege">Siege (4)</button>
-  <button type="button" class="play-tab" data-topic="health">Health (4)</button>
-  <button type="button" class="play-tab" data-topic="weekend">Weekend (4)</button>
-</div>
-    <input type="search" class="play-search" placeholder="Search apps..." aria-label="Search apps...">
+  <div class="play-search-row">
+    <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="Search games or tools..." aria-label="Search games or tools..."></div>
+    <span class="play-count">120 apps</span>
   </div>
+  <div class="play-tabs">
+  <button type="button" class="play-tab active" data-topic="all">All<span>120</span></button>
+  <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
+  <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="brain">Brain<span>11</span></button>
+  <button type="button" class="play-tab" data-topic="edu">Knowledge<span>9</span></button>
+  <button type="button" class="play-tab" data-topic="fortune">Fortune<span>9</span></button>
+  <button type="button" class="play-tab" data-topic="sports">Sports<span>8</span></button>
+  <button type="button" class="play-tab" data-topic="card">Card<span>7</span></button>
+  <button type="button" class="play-tab" data-topic="party">Party<span>7</span></button>
+  <button type="button" class="play-tab" data-topic="quiz">Quiz<span>5</span></button>
+  <button type="button" class="play-tab" data-topic="monsters">Monsters<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="siege">Siege<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="health">Health<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="weekend">Weekend<span>4</span></button>
+</div>
 </div>
 <div class="play-grid">
   <div class="play-card is-hub" data-topic="board" data-q="hub-board 파동권 한판승부 fdk board duel 16 board games to play against the computer board">
@@ -40,7 +41,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-board/" target="_blank" rel="noopener"><img src="/app-icons/hub-board.png" alt="FDK Board Duel"></a>
       <div class="play-title-wrap">
         <b>FDK Board Duel</b>
-        <span class="play-badge badge-hub">Board Hub</span>
+        <span class="play-badge badge-hub">Board Hub · 18</span>
       </div>
     </div>
     <p class="play-desc">16 board games to play against the computer</p>
@@ -249,7 +250,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-puzzle/" target="_blank" rel="noopener"><img src="/app-icons/hub-puzzle.png" alt="FDK Puzzle Cafe"></a>
       <div class="play-title-wrap">
         <b>FDK Puzzle Cafe</b>
-        <span class="play-badge badge-hub">Puzzle Hub</span>
+        <span class="play-badge badge-hub">Puzzle Hub · 15</span>
       </div>
     </div>
     <p class="play-desc">A puzzle collection with daily challenges</p>
@@ -425,7 +426,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="FDK Arcade"></a>
       <div class="play-title-wrap">
         <b>FDK Arcade</b>
-        <span class="play-badge badge-hub">Arcade Hub</span>
+        <span class="play-badge badge-hub">Arcade Hub · 12</span>
       </div>
     </div>
     <p class="play-desc">7 classic arcade games and a weekly league</p>
@@ -568,7 +569,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="FDK Brain Check"></a>
       <div class="play-title-wrap">
         <b>FDK Brain Check</b>
-        <span class="play-badge badge-hub">Brain Hub</span>
+        <span class="play-badge badge-hub">Brain Hub · 10</span>
       </div>
     </div>
     <p class="play-desc">Quick brain games for daily training</p>
@@ -689,7 +690,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-edu/" target="_blank" rel="noopener"><img src="/app-icons/hub-edu.png" alt="FDK Daily Quiz"></a>
       <div class="play-title-wrap">
         <b>FDK Daily Quiz</b>
-        <span class="play-badge badge-hub">Knowledge Hub</span>
+        <span class="play-badge badge-hub">Knowledge Hub · 8</span>
       </div>
     </div>
     <p class="play-desc">A daily quiz across six subjects</p>
@@ -788,7 +789,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-fortune/" target="_blank" rel="noopener"><img src="/app-icons/hub-fortune.png" alt="FDK Lucky Lab"></a>
       <div class="play-title-wrap">
         <b>FDK Lucky Lab</b>
-        <span class="play-badge badge-hub">Fortune Hub</span>
+        <span class="play-badge badge-hub">Fortune Hub · 8</span>
       </div>
     </div>
     <p class="play-desc">Saju · tarot and lotto picks in one app</p>
@@ -887,7 +888,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-sports/" target="_blank" rel="noopener"><img src="/app-icons/hub-sports.png" alt="FDK Olympics"></a>
       <div class="play-title-wrap">
         <b>FDK Olympics</b>
-        <span class="play-badge badge-hub">Sports Hub</span>
+        <span class="play-badge badge-hub">Sports Hub · 7</span>
       </div>
     </div>
     <p class="play-desc">Light sports mini games in one app</p>
@@ -975,7 +976,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-card/" target="_blank" rel="noopener"><img src="/app-icons/hub-card.png" alt="FDK Card Games"></a>
       <div class="play-title-wrap">
         <b>FDK Card Games</b>
-        <span class="play-badge badge-hub">Card Hub</span>
+        <span class="play-badge badge-hub">Card Hub · 6</span>
       </div>
     </div>
     <p class="play-desc">Classic card solitaire collection</p>
@@ -1052,7 +1053,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-party/" target="_blank" rel="noopener"><img src="/app-icons/hub-party.png" alt="FDK Lucky Pick"></a>
       <div class="play-title-wrap">
         <b>FDK Lucky Pick</b>
-        <span class="play-badge badge-hub">Party Hub</span>
+        <span class="play-badge badge-hub">Party Hub · 6</span>
       </div>
     </div>
     <p class="play-desc">Roulette · ladder and lots for your group</p>
@@ -1129,7 +1130,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-quiz/" target="_blank" rel="noopener"><img src="/app-icons/hub-quiz.png" alt="FDK Quiz Fest"></a>
       <div class="play-title-wrap">
         <b>FDK Quiz Fest</b>
-        <span class="play-badge badge-hub">Quiz Hub</span>
+        <span class="play-badge badge-hub">Quiz Hub · 4</span>
       </div>
     </div>
     <p class="play-desc">Four party quiz games in one app</p>
@@ -1184,7 +1185,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-monsters/" target="_blank" rel="noopener"><img src="/app-icons/hub-monsters.png" alt="FDK Monsters"></a>
       <div class="play-title-wrap">
         <b>FDK Monsters</b>
-        <span class="play-badge badge-hub">Monsters Hub</span>
+        <span class="play-badge badge-hub">Monsters Hub · 3</span>
       </div>
     </div>
     <p class="play-desc">Hangul · math · English monsters in one app</p>
@@ -1228,7 +1229,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-siege/" target="_blank" rel="noopener"><img src="/app-icons/hub-siege.png" alt="FDK Siege"></a>
       <div class="play-title-wrap">
         <b>FDK Siege</b>
-        <span class="play-badge badge-hub">Siege Hub</span>
+        <span class="play-badge badge-hub">Siege Hub · 3</span>
       </div>
     </div>
     <p class="play-desc">Physics games for toppling castles</p>
@@ -1272,7 +1273,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-health/" target="_blank" rel="noopener"><img src="/app-icons/hub-health.png" alt="Health Life"></a>
       <div class="play-title-wrap">
         <b>Health Life</b>
-        <span class="play-badge badge-hub">Health Hub</span>
+        <span class="play-badge badge-hub">Health Hub · 3</span>
       </div>
     </div>
     <p class="play-desc">Workouts · stretches and food calories</p>
@@ -1316,7 +1317,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-weekend/" target="_blank" rel="noopener"><img src="/app-icons/hub-weekend.png" alt="Weekend Life"></a>
       <div class="play-title-wrap">
         <b>Weekend Life</b>
-        <span class="play-badge badge-hub">Weekend Hub</span>
+        <span class="play-badge badge-hub">Weekend Hub · 3</span>
       </div>
     </div>
     <p class="play-desc">Travel timing · museums and home workouts</p>
@@ -1357,45 +1358,60 @@ Mini games and learning games you can try right here, no install needed. They wo
   </div>
 </div>
 <style>
-.play-controls{display:flex;flex-direction:column;gap:10px;margin:1rem 0 1.1rem}
-.play-top-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
-.play-tabs{display:flex;flex-wrap:wrap;gap:6px;flex:1}
-.play-tab{padding:.38rem .82rem;border-radius:999px;border:1px solid var(--main-border-color,#dcdcdc);background:transparent;color:var(--text-color,inherit);font-size:.82rem;font-weight:700;cursor:pointer;transition:all .15s ease}
-.play-tab.active,.play-tab:hover{background:#4f8cff;border-color:#4f8cff;color:#fff}
-.play-search{padding:.42rem .85rem;border-radius:999px;border:1px solid var(--main-border-color,#dcdcdc);background:var(--card-bg,transparent);color:var(--text-color,inherit);font-size:.84rem;min-width:185px;outline:none}
-.play-search:focus{border-color:#4f8cff}
-.play-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:.6rem 0 1.4rem}
-.play-card{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--main-border-color,#e5e5e5);border-radius:14px;background:var(--card-bg,transparent);transition:transform .12s ease,box-shadow .15s ease,border-color .15s ease}
-.play-card.is-hub{border-color:rgba(139,92,246,.45);background:rgba(139,92,246,.04)}
-.play-card:hover{transform:translateY(-2px);border-color:#4f8cff;box-shadow:0 6px 18px rgba(79,140,255,.12)}
+.play-controls{display:flex;flex-direction:column;gap:12px;margin:1.1rem 0 1.2rem;padding:14px;border-radius:16px;border:1px solid var(--main-border-color,#e6e8ec);background:var(--card-bg,rgba(127,127,127,.03))}
+.play-search-row{display:flex;align-items:center;gap:10px}
+.play-search-box{position:relative;flex:1;display:flex;align-items:center}
+.play-search-ico{position:absolute;left:13px;font-size:.88rem;opacity:.55;pointer-events:none}
+.play-search{width:100%;padding:.52rem 2.2rem .52rem 2.3rem;border-radius:11px;border:1px solid var(--main-border-color,#dcdcdc);background:var(--main-bg,#fff);color:var(--text-color,inherit);font-size:.88rem;outline:none;transition:border-color .15s ease,box-shadow .15s ease}
+.play-search:focus{border-color:#4f8cff;box-shadow:0 0 0 3px rgba(79,140,255,.15)}
+.play-count{flex:none;font-size:.8rem;font-weight:700;color:var(--text-muted-color,#666);padding:0 4px;font-variant-numeric:tabular-nums}
+.play-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.play-tab{padding:.34rem .74rem;border-radius:999px;border:1px solid var(--main-border-color,#e0e2e7);background:var(--main-bg,transparent);color:var(--text-color,inherit);font-size:.79rem;font-weight:600;cursor:pointer;outline:none;transition:all .15s ease;line-height:1.3}
+.play-tab span{opacity:.68;font-weight:500;margin-left:2px}
+.play-tab:hover{border-color:#4f8cff;color:#4f8cff}
+.play-tab.active{background:#4f8cff;border-color:#4f8cff;color:#fff;box-shadow:0 2px 8px rgba(79,140,255,.28)}
+.play-tab.active span{opacity:.9}
+.play-tab:focus-visible{box-shadow:0 0 0 3px rgba(79,140,255,.3)}
+.play-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(225px,1fr));gap:13px;margin:.6rem 0 1.6rem}
+.play-card{display:flex;flex-direction:column;gap:10px;padding:15px;border:1px solid var(--main-border-color,#e6e8ec);border-radius:16px;background:var(--card-bg,transparent);transition:transform .14s ease,box-shadow .16s ease,border-color .16s ease}
+.play-card.is-hub{border-color:rgba(124,58,237,.35);background:linear-gradient(155deg,rgba(124,58,237,.06),rgba(79,140,255,.03))}
+.play-card:hover{transform:translateY(-2px);border-color:#4f8cff;box-shadow:0 8px 22px rgba(15,23,42,.08)}
 .play-card[hidden]{display:none}
-.play-head{display:flex;align-items:center;gap:11px;min-width:0}
+.play-head{display:flex;align-items:center;gap:12px;min-width:0}
 .play-thumb{flex:none;line-height:0}
-.play-thumb img{width:52px;height:52px;border-radius:13px;display:block}
-.play-title-wrap{display:flex;flex-direction:column;gap:3px;min-width:0}
-.play-title-wrap b{font-size:.98rem;line-height:1.28;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.play-badge{display:inline-block;align-self:flex-start;padding:1px 7px;border-radius:999px;font-size:.69rem;font-weight:700;letter-spacing:.01em}
-.badge-hub{background:rgba(139,92,246,.16);color:#7c3aed}
-.badge-topic{background:rgba(79,140,255,.12);color:#3b82f6}
-@media (prefers-color-scheme:dark){.badge-hub{color:#a78bfa}.badge-topic{color:#60a5fa}}
-.play-desc{margin:0;color:var(--text-muted-color,#666);font-size:.83rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
-.play-btn{display:block;text-align:center;margin-top:auto;padding:.45rem .9rem;border-radius:10px;background:#4f8cff;color:#fff!important;font-weight:700;font-size:.85rem;text-decoration:none!important;border-bottom:none!important}
+.play-thumb img{width:52px;height:52px;border-radius:14px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.play-title-wrap{display:flex;flex-direction:column;gap:4px;min-width:0}
+.play-title-wrap b{font-size:.97rem;line-height:1.28;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.play-badge{display:inline-block;align-self:flex-start;padding:2px 8px;border-radius:999px;font-size:.68rem;font-weight:700;letter-spacing:.01em}
+.badge-hub{background:rgba(124,58,237,.15);color:#6d28d9}
+.badge-topic{background:rgba(79,140,255,.11);color:#3b82f6}
+@media (prefers-color-scheme:dark){.badge-hub{color:#c4b5fd;background:rgba(139,92,246,.22)}.badge-topic{color:#7cb3ff}.play-search{background:rgba(255,255,255,.04)}.play-tab{background:rgba(255,255,255,.03)}}
+.play-desc{margin:0;color:var(--text-muted-color,#666);font-size:.82rem;line-height:1.48;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+.play-btn{display:block;text-align:center;margin-top:auto;padding:.48rem .9rem;border-radius:10px;background:#4f8cff;color:#fff!important;font-weight:700;font-size:.84rem;text-decoration:none!important;border-bottom:none!important;transition:background .15s ease}
 .play-btn:hover{background:#3b78ea}
+.play-card.is-hub .play-btn{background:linear-gradient(135deg,#6366f1,#4f8cff)}
+.play-card.is-hub .play-btn:hover{filter:brightness(1.06)}
 </style>
 <script>
 (function(){
   var topic='all', q='';
   var tabs=document.querySelectorAll('.play-tab');
   var searchEl=document.querySelector('.play-search');
+  var countEl=document.querySelector('.play-count');
   var cards=document.querySelectorAll('.play-card');
+  var isKo=document.documentElement.lang==='ko'||location.pathname.indexOf('/ko/')===0;
   function apply(){
+    var shown=0;
     cards.forEach(function(c){
       var t=c.getAttribute('data-topic');
       var txt=(c.getAttribute('data-q')||'');
       var okT=(topic==='all'||t===topic);
       var okQ=(!q||txt.indexOf(q)!==-1);
-      c.hidden=!(okT&&okQ);
+      var vis=okT&&okQ;
+      c.hidden=!vis;
+      if(vis) shown++;
     });
+    if(countEl) countEl.textContent=isKo?(shown+'개'):(shown+' apps');
   }
   tabs.forEach(function(btn){
     btn.addEventListener('click',function(){
