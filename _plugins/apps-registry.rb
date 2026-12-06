@@ -94,6 +94,21 @@ Jekyll::Hooks.register :site, :post_read do |site|
   members = site.data['hub_members'] || {}
   by_id = rows.to_h { |h| [h['id'], h] }
   rows.each do |h|
+    h['is_hub'] = h['id'].start_with?('hub-') || h['id'] == 'cert-hub'
+    hub_key = if h['is_hub']
+                h['id']
+              else
+                found_hid, = members.find { |_, list| list.include?(h['id']) }
+                found_hid
+              end
+    topic = if hub_key
+              t = hub_key.sub(/\Ahub-/, '').sub(/-hub\z/, '')
+              t == 'cert' ? 'cert' : t
+            else
+              'etc'
+            end
+    h['hub_topic'] = topic
+
     h['toss_hub'] = nil
     next if h['on_toss']
     hub_id, = members.find { |hid, list| list.include?(h['id']) && by_id[hid] && by_id[hid]['on_toss'] }
@@ -105,11 +120,9 @@ Jekyll::Hooks.register :site, :post_read do |site|
     }
   end
 
-  # 출시 역순(최신 먼저). 같은 날 출시가 많아 2차 키로 pos(유사도 좌표)를 써서
-  # 같은 계열이 붙어 나오게 한다.
+  # 허브앱 먼저, 그 안에서 출시 역순(최신 먼저)
   live = rows.select { |h| h['live'] }
-             .sort_by { |h| [h['released_key'], -h['sort']] }
-             .reverse
+             .sort_by { |h| [h['is_hub'] ? 0 : 1, -(h['released_key'].delete('-').to_i), h['sort']] }
   site.data['apps'] = live
   site.data['apps_games'] = live.select { |h| h['is_game'] }
   site.data['apps_others'] = live.reject { |h| h['is_game'] }
