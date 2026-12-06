@@ -15,7 +15,7 @@ tags: [game, android, reaction, brain games, focus, solo developer]
 > **Left or Right: Quick Sort** — Send each card left or right by the rule. The rule changes while you play. Free to play on Google Play, with ads.
 {: .prompt-info }
 
-> ▶ **Try it right in your browser**: [Play online now](/play/left-right/)
+> ▶ **Try it right in your browser**: [Play online now](/play/left-right/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## About the Game

@@ -13,7 +13,7 @@ alt_url: /posts/left-right/
 > **Left or Right: Quick Sort** — Send each card left or right by the rule. The rule changes while you play. Free to play on Google Play, with ads.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/left-right/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/left-right/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 이런 게임입니다

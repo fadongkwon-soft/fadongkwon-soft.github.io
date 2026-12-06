@@ -13,7 +13,7 @@ alt_url: /posts/ultimate-ttt/
 > **Ultimate Tic-Tac-Toe — 9×9** — Tic-tac-toe on nine small boards: where you play inside a small board decides which board your opponent plays in. Play against 3 AI levels or with a friend on one phone. 9 languages.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/ultimate-ttt/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/ultimate-ttt/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 이런 게임입니다

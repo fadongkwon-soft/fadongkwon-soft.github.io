@@ -15,7 +15,7 @@ tags: [game, android, board game, two player, solo developer]
 > **Backgammon — Classic Dice Game** — Roll the dice and bear off all 15 checkers first. Play 3 AI levels or a friend on one phone. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
-> ▶ **Try it right in your browser**: [Play online now](/play/backgammon/)
+> ▶ **Try it right in your browser**: [Play online now](/play/backgammon/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## About the Game

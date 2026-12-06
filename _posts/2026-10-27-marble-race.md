@@ -13,7 +13,7 @@ alt_url: /posts/marble-race/
 > **Marble Race: Random Picker** — Give everyone a marble, watch them race down the board and let the finish order decide who pays or goes first. Free to use on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/marble-race/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/marble-race/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 이런 앱입니다

@@ -13,7 +13,7 @@ alt_url: /posts/backgammon/
 > **Backgammon — Classic Dice Game** — Roll the dice and bear off all 15 checkers first. Play 3 AI levels or a friend on one phone. Free to play on Google Play, with ads. 9 languages.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/backgammon/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/backgammon/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 이런 게임입니다

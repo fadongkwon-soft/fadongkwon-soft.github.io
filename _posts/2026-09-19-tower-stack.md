@@ -13,7 +13,7 @@ alt_url: /posts/tower-stack/
 > **Tower Stack** is a timing game: every tap drops a floor, and missing shaves the block down. Power-ups you can switch off, separate records for height and score, and a stop button that banks your run. Works offline, no sign-up. 9 languages.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/tower-stack/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/tower-stack/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 빗나간 만큼 다음 층이 좁아집니다

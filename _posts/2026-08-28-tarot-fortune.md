@@ -15,7 +15,7 @@ alt_url: /posts/tarot-fortune/
 > advice cards, 9 languages. Free with ads.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 카드 뽑기](/play/tarot/)
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 카드 뽑기](/play/tarot/){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 주제를 고르고, 카드 한 장

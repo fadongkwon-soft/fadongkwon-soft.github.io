@@ -14,28 +14,28 @@ Learning games you can try right here, no install needed. They work on phones, t
 {::nomarkdown}
 <div class="play-grid">
   <div class="play-card">
-    <a class="play-thumb" href="/play/hangul-monsters/"><img src="/app-icons/hangul-monsters.png" alt="Hangul Monsters"></a>
+    <a class="play-thumb" href="/play/hangul-monsters/" target="_blank" rel="noopener"><img src="/app-icons/hangul-monsters.png" alt="Hangul Monsters"></a>
     <div class="play-body">
       <b>Hangul Monsters</b>
       <small>Listen and pick the right letter or word to catch monsters. From consonants and vowels to words and sentences, all free.</small>
-      <a class="play-btn" href="/play/hangul-monsters/">▶ Play now</a>
+      <a class="play-btn" href="/play/hangul-monsters/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/math-monsters/"><img src="/app-icons/math-monsters.png" alt="Math Monsters"></a>
+    <a class="play-thumb" href="/play/math-monsters/" target="_blank" rel="noopener"><img src="/app-icons/math-monsters.png" alt="Math Monsters"></a>
     <div class="play-body">
       <b>Math Monsters</b>
       {% include app-badge.html id='math-monsters' %}
       <small>Solve problems to catch monsters. Addition, subtraction, multiplication and division at three difficulties, all free.</small>
-      <a class="play-btn" href="/play/math-monsters/">▶ Play now</a>
+      <a class="play-btn" href="/play/math-monsters/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/english-monsters/"><img src="/app-icons/english-monsters.png" alt="English Monsters"></a>
+    <a class="play-thumb" href="/play/english-monsters/" target="_blank" rel="noopener"><img src="/app-icons/english-monsters.png" alt="English Monsters"></a>
     <div class="play-body">
       <b>English Monsters</b>
       <small>Learn English words on cards, then catch monsters in a 10-question hunt. 3,000 curriculum words and 127 irregular verbs, all free.</small>
-      <a class="play-btn" href="/play/english-monsters/">▶ Play now</a>
+      <a class="play-btn" href="/play/english-monsters/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
 </div>
@@ -43,59 +43,59 @@ Learning games you can try right here, no install needed. They work on phones, t
 <h3>Board · Puzzle · Arcade · Tarot (Free web preview)</h3>
 <div class="play-grid">
   <div class="play-card">
-    <a class="play-thumb" href="/play/backgammon/"><img src="/app-icons/backgammon.png" alt="Backgammon"></a>
+    <a class="play-thumb" href="/play/backgammon/" target="_blank" rel="noopener"><img src="/app-icons/backgammon.png" alt="Backgammon"></a>
     <div class="play-body">
       <b>Backgammon</b>
       <small>Classic 2-player &amp; AI backgammon board with clean moves and doubling cube.</small>
-      <a class="play-btn" href="/play/backgammon/">▶ Play now</a>
+      <a class="play-btn" href="/play/backgammon/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/marble-race/"><img src="/app-icons/marble-race.png" alt="Marble Race"></a>
+    <a class="play-thumb" href="/play/marble-race/" target="_blank" rel="noopener"><img src="/app-icons/marble-race.png" alt="Marble Race"></a>
     <div class="play-body">
       <b>Marble Race</b>
       <small>Physics marble racing &amp; random draw — pick your marble and watch the obstacle course.</small>
-      <a class="play-btn" href="/play/marble-race/">▶ Play now</a>
+      <a class="play-btn" href="/play/marble-race/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/sudoku/"><img src="/app-icons/sudoku.png" alt="Sudoku"></a>
+    <a class="play-thumb" href="/play/sudoku/" target="_blank" rel="noopener"><img src="/app-icons/sudoku.png" alt="Sudoku"></a>
     <div class="play-body">
       <b>Sudoku</b>
       <small>Clean 9x9 Sudoku with notes, daily puzzle and four difficulty levels.</small>
-      <a class="play-btn" href="/play/sudoku/">▶ Play now</a>
+      <a class="play-btn" href="/play/sudoku/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/tower-stack/"><img src="/app-icons/tower-stack.png" alt="Tower Stack"></a>
+    <a class="play-thumb" href="/play/tower-stack/" target="_blank" rel="noopener"><img src="/app-icons/tower-stack.png" alt="Tower Stack"></a>
     <div class="play-body">
       <b>Tower Stack</b>
       <small>One-tap timing stacker — drop blocks cleanly and build as high as you can.</small>
-      <a class="play-btn" href="/play/tower-stack/">▶ Play now</a>
+      <a class="play-btn" href="/play/tower-stack/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/ultimate-ttt/"><img src="/app-icons/ultimate-ttt.png" alt="Ultimate Tic-Tac-Toe"></a>
+    <a class="play-thumb" href="/play/ultimate-ttt/" target="_blank" rel="noopener"><img src="/app-icons/ultimate-ttt.png" alt="Ultimate Tic-Tac-Toe"></a>
     <div class="play-body">
       <b>Ultimate Tic-Tac-Toe</b>
       <small>9x9 strategic tic-tac-toe where every move sends your opponent to the next board.</small>
-      <a class="play-btn" href="/play/ultimate-ttt/">▶ Play now</a>
+      <a class="play-btn" href="/play/ultimate-ttt/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/left-right/"><img src="/app-icons/left-right.png" alt="Left or Right"></a>
+    <a class="play-thumb" href="/play/left-right/" target="_blank" rel="noopener"><img src="/app-icons/left-right.png" alt="Left or Right"></a>
     <div class="play-body">
       <b>Left or Right</b>
       <small>Fast reflex sorting arcade — swipe left or right before time runs out.</small>
-      <a class="play-btn" href="/play/left-right/">▶ Play now</a>
+      <a class="play-btn" href="/play/left-right/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
   <div class="play-card">
-    <a class="play-thumb" href="/play/tarot/"><img src="/app-icons/tarot.png" alt="Tarot Fortune"></a>
+    <a class="play-thumb" href="/play/tarot/" target="_blank" rel="noopener"><img src="/app-icons/tarot.png" alt="Tarot Fortune"></a>
     <div class="play-body">
       <b>Tarot Fortune</b>
       <small>78 Rider-Waite tarot cards — draw daily 1-card or 3-card readings right in your browser.</small>
-      <a class="play-btn" href="/play/tarot/">▶ Play now</a>
+      <a class="play-btn" href="/play/tarot/" target="_blank" rel="noopener">▶ Play now</a>
     </div>
   </div>
 </div>
