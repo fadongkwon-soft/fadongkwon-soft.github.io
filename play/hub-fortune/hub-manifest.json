@@ -1,0 +1,52 @@
+{
+  "hub": "fortune",
+  "builtAt": "2026-12-06T15:26:06.303Z",
+  "bridge": false,
+  "pages": [
+    {
+      "page": "tarot",
+      "game": "tarot",
+      "mode": "production"
+    },
+    {
+      "page": "zodiac-pet",
+      "game": "zodiac-pet",
+      "mode": "production"
+    },
+    {
+      "page": "saju-lotto",
+      "game": "saju-lotto",
+      "mode": "production"
+    },
+    {
+      "page": "car-lotto",
+      "game": "car-lotto",
+      "mode": "production"
+    },
+    {
+      "page": "star-lotto",
+      "game": "star-lotto",
+      "mode": "production"
+    },
+    {
+      "page": "name-lotto",
+      "game": "name-lotto",
+      "mode": "production"
+    },
+    {
+      "page": "lotto-fishing",
+      "game": "lotto-fishing",
+      "mode": "production"
+    },
+    {
+      "page": "lotto-saving",
+      "game": "lotto-saving",
+      "mode": "production"
+    },
+    {
+      "page": "tarot-cute",
+      "game": "tarot",
+      "mode": "cute"
+    }
+  ]
+}

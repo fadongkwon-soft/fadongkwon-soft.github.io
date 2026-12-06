@@ -13,6 +13,9 @@ alt_url: /posts/hub-sports/
 > **FDK Olympics: Golf & Pool** — Mini golf, pool and pixel pong in one app. Play the computer or a friend. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hub-sports/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 파동권 올림픽은 미니골프, 당구, 픽셀 탁구를 한곳에 모은 스포츠 게임 앱이에요. 게임마다 앱을 따로 설치하지 않아도 홈에서 골라 바로 할 수 있어요.
 

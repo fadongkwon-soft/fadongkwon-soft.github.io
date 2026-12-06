@@ -1,0 +1,22 @@
+{
+  "hub": "siege",
+  "builtAt": "2026-12-06T15:26:35.917Z",
+  "bridge": false,
+  "pages": [
+    {
+      "page": "castle-topple",
+      "game": "castle-topple",
+      "mode": "production"
+    },
+    {
+      "page": "billiards-castle",
+      "game": "billiards-castle",
+      "mode": "production"
+    },
+    {
+      "page": "wrecking-siege",
+      "game": "wrecking-siege",
+      "mode": "production"
+    }
+  ]
+}

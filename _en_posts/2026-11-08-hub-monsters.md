@@ -15,6 +15,9 @@ tags: [app, android, education, hangul, math, english, monsters, solo developer]
 > **FDK Monsters** — A kids' app that bundles three learning games: Hangul Monsters, Math Monsters and English Monsters. No ads, no purchases, no rating prompts. Korean and English screens.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-monsters/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > It is available on Google Play and Toss right now. To try it without installing, use the [browser versions](#download) below.
 {: .prompt-tip }
 

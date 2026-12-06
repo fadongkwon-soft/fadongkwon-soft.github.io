@@ -13,6 +13,9 @@ alt_url: /posts/hub-arcade/
 > **FDK Arcade: Classic Games** — Breakout, Snake, Whack-a-Mole and more: 7 quick arcade games, weekly league. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hub-arcade/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 파동권 오락실은 벽돌깨기, 뱀 게임, 두더지 잡기, 탭 버드, 하늘 점프, 타워 쌓기, 가위바위보 7종을 모은 아케이드 앱이에요. 게임마다 앱을 따로 설치하지 않아도 홈에서 골라 바로 할 수 있어요.
 

@@ -15,6 +15,9 @@ tags: [app, android, health, workout, stretching, calories, hub, indiedev]
 > **Health Life: Workouts & Food** — three everyday tools for moving your body and tracking what you eat in a single hub app. Free on Google Play, with ads (banner and optional rewarded ads).
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-health/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## What it is
 Health Life brings three everyday tools together under one roof so you can launch any of them from the home screen, step back to the hub anytime, and finish one daily task each day to build a streak.
 

@@ -15,6 +15,9 @@ tags: [game, android, puzzle, brain training, solo developer]
 > **FDK Puzzle Cafe: 11 Puzzles** — Sudoku, Nonogram, Minesweeper, 2048 and more: 11 puzzles and 3 daily puzzles. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-puzzle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 FDK Puzzle Cafe collects 11 puzzles in one app: Sudoku, Nonogram, Minesweeper, 2048, Number Slide, All Lights Off, Box Push, Make Ten, Block Fill, Merge Pop and Bubble Pop. Pick any of them from the home screen without installing a separate app for each.
 

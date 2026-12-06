@@ -15,6 +15,9 @@ tags: [game, android, sports, minigame, solo developer]
 > **FDK Olympics: Golf & Pool** — Mini golf, pool and pixel pong in one app. Play the computer or a friend. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-sports/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 FDK Olympics brings mini golf, pool and pixel pong together in one sports game app. Pick any of them from the home screen without installing a separate app for each.
 

@@ -15,6 +15,9 @@ tags: [game, android, arcade, classic game, solo developer]
 > **FDK Arcade: Classic Games** — Breakout, Snake, Whack-a-Mole and more: 7 quick arcade games, weekly league. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-arcade/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the Game
 FDK Arcade collects 7 arcade games: Breakout, Snake, Whack-a-Mole, Tap Bird, Sky Jump, Tower Stack and Rock Paper Scissors. Pick any of them from the home screen without installing a separate app for each.
 

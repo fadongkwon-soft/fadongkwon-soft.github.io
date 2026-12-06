@@ -1,0 +1,27 @@
+{
+  "hub": "quiz",
+  "builtAt": "2026-12-06T15:26:30.364Z",
+  "bridge": false,
+  "pages": [
+    {
+      "page": "quiz-battle",
+      "game": "quiz-battle",
+      "mode": "production"
+    },
+    {
+      "page": "chosung-quiz",
+      "game": "chosung-quiz",
+      "mode": "production"
+    },
+    {
+      "page": "twenty-q",
+      "game": "twenty-q",
+      "mode": "production"
+    },
+    {
+      "page": "nonsense-quiz",
+      "game": "nonsense-quiz",
+      "mode": "production"
+    }
+  ]
+}

@@ -15,6 +15,9 @@ tags: [app, android, fortune telling, saju, tarot, lotto, solo developer]
 > **FDK Lucky Lab: Saju & Tarot** — Saju, car number, zodiac and name lotto picks, lotto savings and tarot in one app. For entertainment only. Free to use on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-fortune/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 FDK Lucky Lab brings Saju Lotto, Car Number Lotto, Zodiac Lotto, Name Lotto, Lotto Savings and Tarot together in one app. Enter your birth date, name, car number and zodiac sign once and reuse them in every menu.
 

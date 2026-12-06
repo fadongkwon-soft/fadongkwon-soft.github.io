@@ -15,6 +15,9 @@ tags: [android, travel, museums, home workout, korea, solo developer]
 > **Weekend Life** — Trip timing, museum finding and home workouts in one app. Free on Google Play, with ads. Also available as a Toss mini app.
 {: .prompt-info }
 
+> ▶ **Try it right in your browser**: [Play online now](/play/hub-weekend/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## About the App
 Weekend Life is a **hub app** that puts three tools for planning your weekend in one place. Check which places are best to visit this month, find museums and galleries near you, and work out at home to a voice that counts for you. Open any of the three from the home screen, and pressing back inside one returns you to the home screen.
 

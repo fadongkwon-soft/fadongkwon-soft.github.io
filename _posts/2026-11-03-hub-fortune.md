@@ -13,6 +13,9 @@ alt_url: /posts/hub-fortune/
 > **FDK Lucky Lab: Saju & Tarot** — Saju, car number, zodiac and name lotto picks, lotto savings and tarot in one app. For entertainment only. Free to use on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hub-fortune/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 앱입니다
 파동권 행운연구소는 사주로또, 차번호 로또, 별자리 로또, 이름 로또, 로또 대신 저축, 타로를 한곳에 모은 운세 모음 앱이에요. 생년월일, 이름, 차번호, 별자리를 한 번만 입력해 두면 모든 메뉴에서 다시 쓸 수 있어요.
 

@@ -13,6 +13,9 @@ alt_url: /posts/hub-monsters/
 > **파동권 몬스터즈 · FDK Monsters** — 한글 몬스터, 수학 몬스터, 영어 몬스터 세 가지 학습 게임을 한 앱에 모은 아이용 앱. 광고·결제·별점 요청 없음. 한국어·영어 화면.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hub-monsters/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 > Google Play와 토스에서 지금 바로 쓸 수 있어요. 설치 없이 해 보고 싶다면 아래 [브라우저판](#download)도 있어요.
 {: .prompt-tip }
 

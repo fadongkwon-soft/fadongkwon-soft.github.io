@@ -13,6 +13,9 @@ alt_url: /posts/hub-puzzle/
 > **FDK Puzzle Cafe: 11 Puzzles** — Sudoku, Nonogram, Minesweeper, 2048 and more: 11 puzzles and 3 daily puzzles. Free to play on Google Play, with ads.
 {: .prompt-info }
 
+> ▶ **설치 없이 브라우저에서 바로 해보기**: [웹에서 바로 플레이](/play/hub-puzzle/){: target="_blank" rel="noopener" }
+{: .prompt-tip }
+
 ## 이런 게임입니다
 파동권 퍼즐카페는 스도쿠, 노노그램, 지뢰찾기, 2048, 숫자 퍼즐, 불끄기 퍼즐, 상자 밀기, 10 만들기, 블록 채우기, 머지 팝, 버블 팝 11종을 한곳에 모은 퍼즐 모음이에요. 게임마다 앱을 따로 설치하지 않아도 홈에서 골라 바로 풀 수 있어요.
 
