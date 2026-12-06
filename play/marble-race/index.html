@@ -9,8 +9,8 @@
     />
     <meta name="theme-color" content="#0d1420" />
     <title>구슬 레이스 추첨기</title>
-    <script type="module" crossorigin src="./assets/index-DQAavaBK.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BUux8OJZ.css">
+    <script type="module" crossorigin src="./assets/index-D3ecN0gH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ds-gS0j1.css">
   </head>
   <body>
     <div id="app">
@@ -55,6 +55,14 @@
         </div>
 
         <div id="opts"></div>
+
+        <div class="winner-row">
+          <label for="winner-k" id="t-winner-k">당첨 인원</label>
+          <div class="winner-ctrl">
+            <input id="winner-k" class="fill-n" type="number" inputmode="numeric" min="1" max="49" value="1" aria-label="당첨 인원" />
+            <span class="winner-max" id="winner-max"></span>
+          </div>
+        </div>
 
         <button class="btn cta" id="btn-ready" type="button">레이스 준비</button>
         <div class="promo" id="promo"></div>
