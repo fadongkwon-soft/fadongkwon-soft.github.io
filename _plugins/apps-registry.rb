@@ -78,6 +78,8 @@ Jekyll::Hooks.register :site, :post_read do |site|
     # 출시일. registry/apps.csv 의 released 컬럼이 근거다(비면 정렬 맨 뒤).
     h['released'] = h['released'].to_s.strip
     h['released_key'] = h['released'].empty? ? '0000-00-00' : h['released']
+    # 웹 플레이(/play/<id>/)가 배포돼 있으면 경로를 넘긴다.
+    h['web_play'] = File.directory?(File.join(site.source, 'play', h['id'])) ? "/play/#{h['id']}/" : nil
     # 소개 글 링크. 글이 없거나 아직 예약 상태면 nil 이라 템플릿이 링크를 만들지 않는다.
     slug = APP_POST_SLUG.fetch(h['id'], h['id'])
     h['post_ko'] = ko_posts[slug]

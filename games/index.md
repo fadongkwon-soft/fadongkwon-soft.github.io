@@ -20,11 +20,9 @@ Everything below is generated from the registry every app shares, so it updates 
 > On Apps in Toss, similar apps have been bundled into a single **FDK hub** since October 26, 2026. Toss changed how mini apps are surfaced, and the number of apps one account can list had hit its limit, so the existing standalone apps were turned into hubs. An entry marked "In …" in the Apps in Toss column is available inside that hub, and old links now open the hub. The full story is in [the hub conversion post](/posts/toss-hub-conversion/).
 {: .prompt-info }
 
-| | Game | Released | Google Play | Apps in Toss |
-| --- | --- | --- | --- | --- |
-{% for a in site.data.apps_games -%}
-| {% if a.icon_path != '' %}![{{ a.name_en | default: a.name }}]({{ a.icon_path }}){: width="40" height="40" .normal}{% else %}{{ a.emoji }}{% endif %} | {% if a.post_en %}[**{{ a.name_en | default: a.name }}**]({{ a.post_en }}){% else %}**{{ a.name_en | default: a.name }}**{% endif %} {% include app-badge.html id=a.id %}<br>{{ a.tagline_en | default: a.tagline }} | {{ a.released }} | {% if a.on_play and a.play_landing %}[Install]({{ a.play_landing }}){: data-direct="https://play.google.com/store/apps/details?id={{ a.play_package }}"}{% elsif a.on_play %}[Install](https://play.google.com/store/apps/details?id={{ a.play_package }}){% else %}coming soon{% endif %} | {% if a.on_toss and a.toss_landing %}[Open]({{ a.toss_landing }}){: data-direct="{{ a.toss_scheme }}"}{% elsif a.on_toss %}live{% elsif a.toss_hub and a.toss_hub.landing %}[In {{ a.toss_hub.name_en | default: a.toss_hub.name }}]({{ a.toss_hub.landing }}){: data-direct="{{ a.toss_hub.scheme }}"}{% elsif a.toss_hub %}In {{ a.toss_hub.name_en | default: a.toss_hub.name }}{% else %}not on Toss{% endif %} |
-{% endfor %}
+{::nomarkdown}
+{% include apps-card-grid.html items=site.data.apps_games lang='en' %}
+{:/nomarkdown}
 
 **Tap a game's name to read its introduction post** (games without one are not linked). Learning, exam-prep and fortune apps are on [Apps](/apps/), and the ones that run straight in a browser are on [PLAY](/play/). For the story behind each one, the [dev log](/archives/) has the details.
 

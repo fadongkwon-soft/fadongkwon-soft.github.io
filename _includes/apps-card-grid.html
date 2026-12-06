@@ -1,0 +1,145 @@
+{% assign is_ko = true %}
+{% if include.lang == 'en' %}{% assign is_ko = false %}{% endif %}
+{% assign total_cnt = include.items | size %}
+<div class="apps-controls">
+  <div class="apps-search-box">
+    <span class="apps-search-ico" aria-hidden="true">🔍</span>
+    <input type="search" class="apps-search" placeholder="{% if is_ko %}이름 또는 설명 검색...{% else %}Search by name or keyword...{% endif %}" aria-label="{% if is_ko %}앱 검색{% else %}Search apps{% endif %}">
+  </div>
+  <div class="apps-filter-chips">
+    <button type="button" class="apps-chip active" data-filter="all">{% if is_ko %}전체{% else %}All{% endif %} <span>{{ total_cnt }}</span></button>
+    <button type="button" class="apps-chip" data-filter="web">{% if is_ko %}바로 하기{% else %}Web Play{% endif %}</button>
+    <button type="button" class="apps-chip" data-filter="play">Google Play</button>
+    <button type="button" class="apps-chip" data-filter="toss">{% if is_ko %}앱인토스{% else %}Toss{% endif %}</button>
+  </div>
+  <span class="apps-count">{% if is_ko %}{{ total_cnt }}개{% else %}{{ total_cnt }}{% endif %}</span>
+</div>
+
+<div class="apps-grid">
+{% for a in include.items %}
+  {% if is_ko %}
+    {% assign app_title = a.name %}
+    {% assign app_desc = a.tagline %}
+    {% assign app_post = a.post_ko %}
+  {% else %}
+    {% assign app_title = a.name_en | default: a.name %}
+    {% assign app_desc = a.tagline_en | default: a.tagline %}
+    {% assign app_post = a.post_en %}
+  {% endif %}
+  {% assign has_toss = false %}
+  {% if a.on_toss or a.toss_hub %}{% assign has_toss = true %}{% endif %}
+  <div class="apps-card" data-web="{% if a.web_play %}1{% else %}0{% endif %}" data-play="{% if a.on_play %}1{% else %}0{% endif %}" data-toss="{% if has_toss %}1{% else %}0{% endif %}" data-q="{{ a.id | downcase }} {{ a.name | downcase }} {{ a.name_en | downcase }} {{ app_desc | downcase | escape }}">
+    <div class="apps-head">
+      <div class="apps-thumb">
+        {% if a.icon_path != '' %}
+          {% if app_post %}<a href="{{ app_post }}"><img src="{{ a.icon_path }}" alt="{{ app_title | escape }}"></a>{% else %}<img src="{{ a.icon_path }}" alt="{{ app_title | escape }}">{% endif %}
+        {% else %}
+          <span class="apps-emoji">{{ a.emoji }}</span>
+        {% endif %}
+      </div>
+      <div class="apps-title-col">
+        <div class="apps-title-line">
+          {% if app_post %}<a class="apps-name" href="{{ app_post }}">{{ app_title }}</a>{% else %}<span class="apps-name">{{ app_title }}</span>{% endif %}
+          {% include app-badge.html id=a.id %}
+        </div>
+        {% if a.released != '' %}<span class="apps-date">{{ a.released }}</span>{% endif %}
+      </div>
+    </div>
+    <p class="apps-desc">{{ app_desc }}</p>
+    <div class="apps-actions">
+      {% if a.web_play %}
+      <a class="apps-act act-web" href="{{ a.web_play }}" target="_blank" rel="noopener">▶ {% if is_ko %}바로 하기{% else %}Play{% endif %}</a>
+      {% endif %}
+      {% if a.on_play %}
+      <a class="apps-act act-play" href="{% if a.play_landing %}{{ a.play_landing }}{% else %}https://play.google.com/store/apps/details?id={{ a.play_package }}{% endif %}" data-direct="https://play.google.com/store/apps/details?id={{ a.play_package }}" target="_blank" rel="noopener" title="Google Play">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17c0 .5.2.9.6 1.2l.1.1 9.5-9.5v-.2L3.7 2.2l-.1.1z"/><path fill="#FBBC04" d="m16.4 15.1-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.1c1.1.6 1.1 1.6 0 2.2l-3.8 2.1-.1.1z"/><path fill="#EA4335" d="M16.5 15 13.2 11.8 3.6 21.4c.4.4 1 .4 1.7 0l11.2-6.4"/><path fill="#4285F4" d="M16.5 8.6 5.3 2.2c-.7-.4-1.3-.3-1.7 0l9.6 9.6 3.3-3.2z"/></svg>
+        <span>Play</span>
+      </a>
+      {% endif %}
+      {% if a.on_toss and a.toss_landing %}
+      <a class="apps-act act-toss" href="{{ a.toss_landing }}" data-direct="{{ a.toss_scheme }}" target="_blank" rel="noopener" title="{% if is_ko %}앱인토스{% else %}Apps in Toss{% endif %}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0064FF" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.7 13.4c-1.1 1.1-2.6 1.7-4.2 1.7-2.6 0-4.5-1.5-4.5-3.6 0-1.6 1.1-2.8 2.9-3.3 1.4-.4 2.4-.7 2.4-1.4 0-.6-.6-1-1.5-1-1 0-1.8.4-2.3 1l-1.5-1.4c.9-1 2.2-1.6 3.9-1.6 2.4 0 4.1 1.3 4.1 3.3 0 1.7-1.2 2.7-3 3.2-1.4.4-2.3.7-2.3 1.4 0 .7.7 1.1 1.7 1.1 1.1 0 2-.4 2.7-1.1l1.6 1.5z"/></svg>
+        <span>{% if is_ko %}토스{% else %}Toss{% endif %}</span>
+      </a>
+      {% elsif a.toss_hub and a.toss_hub.landing %}
+      <a class="apps-act act-toss" href="{{ a.toss_hub.landing }}" data-direct="{{ a.toss_hub.scheme }}" target="_blank" rel="noopener" title="{% if is_ko %}{{ a.toss_hub.name }}에서 열기{% else %}In {{ a.toss_hub.name_en | default: a.toss_hub.name }}{% endif %}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0064FF" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.7 13.4c-1.1 1.1-2.6 1.7-4.2 1.7-2.6 0-4.5-1.5-4.5-3.6 0-1.6 1.1-2.8 2.9-3.3 1.4-.4 2.4-.7 2.4-1.4 0-.6-.6-1-1.5-1-1 0-1.8.4-2.3 1l-1.5-1.4c.9-1 2.2-1.6 3.9-1.6 2.4 0 4.1 1.3 4.1 3.3 0 1.7-1.2 2.7-3 3.2-1.4.4-2.3.7-2.3 1.4 0 .7.7 1.1 1.7 1.1 1.1 0 2-.4 2.7-1.1l1.6 1.5z"/></svg>
+        <span>{% if is_ko %}토스·허브{% else %}Toss Hub{% endif %}</span>
+      </a>
+      {% endif %}
+    </div>
+  </div>
+{% endfor %}
+</div>
+
+<style>
+.apps-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:1.1rem 0;padding:12px 14px;border-radius:14px;border:1px solid var(--main-border-color,#e6e8ec);background:var(--card-bg,rgba(127,127,127,.03))}
+.apps-search-box{position:relative;flex:1;min-width:190px;display:flex;align-items:center}
+.apps-search-ico{position:absolute;left:12px;font-size:.86rem;opacity:.55;pointer-events:none}
+.apps-search{width:100%;padding:.46rem .9rem .46rem 2.2rem;border-radius:10px;border:1px solid var(--main-border-color,#dcdcdc);background:var(--main-bg,#fff);color:var(--text-color,inherit);font-size:.86rem;outline:none}
+.apps-search:focus{border-color:#4f8cff;box-shadow:0 0 0 3px rgba(79,140,255,.15)}
+.apps-filter-chips{display:flex;flex-wrap:wrap;gap:6px}
+.apps-chip{padding:.34rem .75rem;border-radius:999px;border:1px solid var(--main-border-color,#e0e2e7);background:transparent;color:var(--text-color,inherit);font-size:.79rem;font-weight:600;cursor:pointer;outline:none;transition:all .15s ease}
+.apps-chip span{opacity:.68;margin-left:2px}
+.apps-chip:hover{border-color:#4f8cff;color:#4f8cff}
+.apps-chip.active{background:#4f8cff;border-color:#4f8cff;color:#fff}
+.apps-count{font-size:.8rem;font-weight:700;color:var(--text-muted-color,#666);font-variant-numeric:tabular-nums}
+.apps-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:13px;margin:.8rem 0 1.6rem}
+.apps-card{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid var(--main-border-color,#e6e8ec);border-radius:15px;background:var(--card-bg,transparent);transition:transform .14s ease,box-shadow .16s ease,border-color .16s ease}
+.apps-card:hover{transform:translateY(-2px);border-color:#4f8cff;box-shadow:0 8px 22px rgba(15,23,42,.08)}
+.apps-card[hidden]{display:none}
+.apps-head{display:flex;align-items:center;gap:11px;min-width:0}
+.apps-thumb{flex:none;line-height:0}
+.apps-thumb img{width:50px;height:50px;border-radius:13px;display:block;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.apps-emoji{display:flex;align-items:center;justify-content:center;width:50px;height:50px;border-radius:13px;background:rgba(127,127,127,.1);font-size:1.5rem}
+.apps-title-col{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.apps-title-line{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0}
+.apps-name{font-size:.96rem;font-weight:700;line-height:1.25;color:var(--heading-color,inherit);text-decoration:none!important;border-bottom:none!important}
+a.apps-name:hover{color:#4f8cff}
+.apps-date{font-size:.72rem;color:var(--text-muted-color,#888)}
+.apps-desc{margin:0;color:var(--text-muted-color,#666);font-size:.82rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+.apps-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:2px}
+.apps-act{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:.38rem .72rem;border-radius:9px;font-size:.78rem;font-weight:700;text-decoration:none!important;border-bottom:none!important;transition:all .14s ease}
+.apps-act svg{width:14px;height:14px;flex:none}
+.act-web{background:#4f8cff;color:#fff!important;flex:1;min-width:86px}
+.act-web:hover{background:#3b78ea}
+.act-play,.act-toss{border:1px solid var(--main-border-color,#dcdcdc);background:var(--main-bg,transparent);color:var(--text-color,inherit)!important}
+.act-play:hover{border-color:#34A853;background:rgba(52,168,83,.08)}
+.act-toss:hover{border-color:#0064FF;background:rgba(0,100,255,.08)}
+@media (prefers-color-scheme:dark){.apps-search{background:rgba(255,255,255,.04)}.act-play,.act-toss{background:rgba(255,255,255,.03)} }
+</style>
+<script>
+(function(){
+  var flt='all', q='';
+  var chips=document.querySelectorAll('.apps-chip');
+  var searchEl=document.querySelector('.apps-search');
+  var countEl=document.querySelector('.apps-count');
+  var cards=document.querySelectorAll('.apps-card');
+  var isKo=document.documentElement.lang==='ko'||location.pathname.indexOf('/ko/')===0;
+  function apply(){
+    var shown=0;
+    cards.forEach(function(c){
+      var okF=(flt==='all'||c.getAttribute('data-'+flt)==='1');
+      var txt=(c.getAttribute('data-q')||'');
+      var okQ=(!q||txt.indexOf(q)!==-1);
+      var vis=okF&&okQ;
+      c.hidden=!vis;
+      if(vis) shown++;
+    });
+    if(countEl) countEl.textContent=isKo?(shown+'개'):String(shown);
+  }
+  chips.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      flt=btn.getAttribute('data-filter');
+      chips.forEach(function(t){t.classList.toggle('active',t===btn);});
+      apply();
+    });
+  });
+  if(searchEl){
+    searchEl.addEventListener('input',function(){
+      q=searchEl.value.trim().toLowerCase();
+      apply();
+    });
+  }
+})();
+</script>
