@@ -5,7 +5,7 @@ image:
   path: /assets/img/20261127_toss-growth-program-mini-go/cover.png
   alt: Apps in Toss growth program selection email — Quick Go has been selected for the growth program
 date: 2026-11-27 20:40:00 +0900
-pin: true
+pin: false
 categories: [Devlog, Platform]
 permalink: /posts/toss-growth-program-mini-go/
 alt_url: /ko/posts/toss-growth-program-mini-go/

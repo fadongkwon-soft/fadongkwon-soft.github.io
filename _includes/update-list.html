@@ -70,6 +70,8 @@
   {% assign update_list = update_list | push: entry %}
 {% endfor %}
 
+{% include awards-panel.html lang=include.lang %}
+
 {% if update_list.size > 0 %}
   <section id="access-lastmod">
     <h2 class="panel-heading">{{- site.data.locales[include.lang].panel.lastmod -}}</h2>

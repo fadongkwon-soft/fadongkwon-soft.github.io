@@ -4,7 +4,7 @@ description: "10월 탭 버드와 오목에 이어, 세 번째로 한판 바둑�
 date: 2026-11-27 20:40:00 +0900
 categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 성장프로그램, 보드게임, 게임개발, 1인개발자, 개발일지]
-pin: true
+pin: false
 image:
   path: /assets/img/20261127_toss-growth-program-mini-go/cover.png
   alt: 앱인토스 성장 프로그램 선정 안내 메일 — '한판 바둑' 앱이 성장 프로그램에 선정됐어요

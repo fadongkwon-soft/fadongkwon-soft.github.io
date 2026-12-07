@@ -1,0 +1,94 @@
+{%- comment -%}
+  선정·수상(Awards & Recognition) 상시 표시 패널.
+  update-list.html(우측 고정 패널 #panel-wrapper) 및 home.html(모바일 d-xl-none)에서 공용으로 호출한다.
+  include_cached 캐시 키 분리를 위해 반드시 include.lang 으로 분기한다.
+{%- endcomment -%}
+{% if include.lang == 'en' %}
+  {% assign awards_heading = 'Awards &amp; Recognition' %}
+  {% assign a1_title = 'Quick Go — Apps in Toss Growth Program' %}
+  {% assign a2_title = 'Gomoku — Apps in Toss Growth Program' %}
+  {% assign a3_title = 'Tap Bird — Apps in Toss Growth Program' %}
+  {% assign a4_title = 'Math Monsters — Google Play Teacher Approved' %}
+  {% assign u1 = '/posts/toss-growth-program-mini-go/' %}
+  {% assign u2 = '/posts/toss-growth-program-gomoku/' %}
+  {% assign u3 = '/posts/toss-growth-program-tap-bird/' %}
+  {% assign u4 = '/posts/math-monsters-teacher-approved/' %}
+{% else %}
+  {% assign awards_heading = '선정 · 수상' %}
+  {% assign a1_title = '한판 바둑 — 앱인토스 성장 프로그램' %}
+  {% assign a2_title = '오목 — 앱인토스 성장 프로그램' %}
+  {% assign a3_title = '탭 버드 — 앱인토스 성장 프로그램' %}
+  {% assign a4_title = '수학 몬스터 — Google Play 교사 추천' %}
+  {% assign u1 = '/ko/posts/toss-growth-program-mini-go/' %}
+  {% assign u2 = '/ko/posts/toss-growth-program-gomoku/' %}
+  {% assign u3 = '/ko/posts/toss-growth-program-tap-bird/' %}
+  {% assign u4 = '/ko/posts/math-monsters-teacher-approved/' %}
+{% endif %}
+
+<section id="access-awards" class="mb-4">
+  <h2 class="panel-heading">{{ awards_heading }}</h2>
+  <ul class="content list-unstyled ps-0 pb-1 ms-1 mt-2 awards-panel-list">
+    <li class="mb-2">
+      <a href="{{ u1 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
+        <span class="awards-badge awards-badge-toss">TOSS</span>
+        <span class="text-truncate">{{ a1_title }}</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a href="{{ u2 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
+        <span class="awards-badge awards-badge-toss">TOSS</span>
+        <span class="text-truncate">{{ a2_title }}</span>
+      </a>
+    </li>
+    <li class="mb-2">
+      <a href="{{ u3 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
+        <span class="awards-badge awards-badge-toss">TOSS</span>
+        <span class="text-truncate">{{ a3_title }}</span>
+      </a>
+    </li>
+    <li class="mb-1">
+      <a href="{{ u4 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
+        <span class="awards-badge awards-badge-play">PLAY</span>
+        <span class="text-truncate">{{ a4_title }}</span>
+      </a>
+    </li>
+  </ul>
+</section>
+
+<style>
+  .awards-panel-item {
+    font-size: 0.85rem;
+    line-height: 1.45;
+    padding: 4px 6px;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+  }
+  .awards-panel-item:hover {
+    background-color: var(--btn-border-color, rgba(128, 128, 128, 0.12));
+  }
+  .awards-badge {
+    flex-shrink: 0;
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    padding: 2px 6px;
+    border-radius: 999px;
+    line-height: 1.2;
+  }
+  .awards-badge-toss {
+    background-color: rgba(0, 100, 255, 0.14);
+    color: #0064ff;
+  }
+  .awards-badge-play {
+    background-color: rgba(16, 185, 129, 0.16);
+    color: #059669;
+  }
+  html[data-mode="dark"] .awards-badge-toss {
+    background-color: rgba(56, 189, 248, 0.18);
+    color: #60a5fa;
+  }
+  html[data-mode="dark"] .awards-badge-play {
+    background-color: rgba(52, 211, 153, 0.18);
+    color: #34d399;
+  }
+</style>

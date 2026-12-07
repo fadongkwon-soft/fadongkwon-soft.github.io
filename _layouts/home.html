@@ -76,6 +76,12 @@ layout: default
   {{ content }}
 </div>
 
+<div class="d-xl-none px-xl-1 mb-3">
+  <div class="p-3 rounded-3 border" style="border-color: var(--btn-border-color, rgba(128,128,128,.2)) !important; background: var(--card-bg);">
+    {% include awards-panel.html lang=page.lang %}
+  </div>
+</div>
+
 <div id="post-list" class="flex-grow-1 px-xl-1">
   {% for post in page_posts %}
     {% unless site.hub_only_categories contains post.categories.first %}
