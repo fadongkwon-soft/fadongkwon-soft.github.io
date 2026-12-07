@@ -1,10 +1,14 @@
 {%- comment -%}
   선정·수상(Awards & Recognition) 상시 표시 패널.
-  update-list.html(우측 고정 패널 #panel-wrapper) 및 home.html(모바일 d-xl-none)에서 공용으로 호출한다.
-  include_cached 캐시 키 분리를 위해 반드시 include.lang 으로 분기한다.
+  - 기본(우측 고정 패널 #panel-wrapper): Chirpy 패널 스타일과 동일한 리스트
+  - mode='compact' (모바일/좁은 화면 home.html d-xl-none): 깔끔한 인라인 칩 바
 {%- endcomment -%}
 {% if include.lang == 'en' %}
-  {% assign awards_heading = 'Awards &amp; Recognition' %}
+  {% assign awards_heading = 'Awards' %}
+  {% assign a1_short = 'Quick Go' %}
+  {% assign a2_short = 'Gomoku' %}
+  {% assign a3_short = 'Tap Bird' %}
+  {% assign a4_short = 'Math Monsters' %}
   {% assign a1_title = 'Quick Go — Apps in Toss Growth Program' %}
   {% assign a2_title = 'Gomoku — Apps in Toss Growth Program' %}
   {% assign a3_title = 'Tap Bird — Apps in Toss Growth Program' %}
@@ -15,6 +19,10 @@
   {% assign u4 = '/posts/math-monsters-teacher-approved/' %}
 {% else %}
   {% assign awards_heading = '선정 · 수상' %}
+  {% assign a1_short = '한판 바둑' %}
+  {% assign a2_short = '오목' %}
+  {% assign a3_short = '탭 버드' %}
+  {% assign a4_short = '수학 몬스터' %}
   {% assign a1_title = '한판 바둑 — 앱인토스 성장 프로그램' %}
   {% assign a2_title = '오목 — 앱인토스 성장 프로그램' %}
   {% assign a3_title = '탭 버드 — 앱인토스 성장 프로그램' %}
@@ -25,70 +33,98 @@
   {% assign u4 = '/ko/posts/math-monsters-teacher-approved/' %}
 {% endif %}
 
-<section id="access-awards" class="mb-4">
-  <h2 class="panel-heading">{{ awards_heading }}</h2>
-  <ul class="content list-unstyled ps-0 pb-1 ms-1 mt-2 awards-panel-list">
-    <li class="mb-2">
-      <a href="{{ u1 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
-        <span class="awards-badge awards-badge-toss">TOSS</span>
-        <span class="text-truncate">{{ a1_title }}</span>
-      </a>
-    </li>
-    <li class="mb-2">
-      <a href="{{ u2 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
-        <span class="awards-badge awards-badge-toss">TOSS</span>
-        <span class="text-truncate">{{ a2_title }}</span>
-      </a>
-    </li>
-    <li class="mb-2">
-      <a href="{{ u3 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
-        <span class="awards-badge awards-badge-toss">TOSS</span>
-        <span class="text-truncate">{{ a3_title }}</span>
-      </a>
-    </li>
-    <li class="mb-1">
-      <a href="{{ u4 | relative_url }}" class="awards-panel-item d-flex align-items-center gap-2 text-decoration-none">
-        <span class="awards-badge awards-badge-play">PLAY</span>
-        <span class="text-truncate">{{ a4_title }}</span>
-      </a>
-    </li>
-  </ul>
-</section>
+{% if include.mode == 'compact' %}
+  <div class="awards-compact-bar d-flex flex-wrap align-items-center gap-2">
+    <span class="awards-compact-label">🏆 {{ awards_heading }}</span>
+    <a href="{{ u1 | relative_url }}" class="awards-chip" title="{{ a1_title }}">
+      <span class="awards-dot awards-dot-toss"></span>{{ a1_short }}
+    </a>
+    <a href="{{ u2 | relative_url }}" class="awards-chip" title="{{ a2_title }}">
+      <span class="awards-dot awards-dot-toss"></span>{{ a2_short }}
+    </a>
+    <a href="{{ u3 | relative_url }}" class="awards-chip" title="{{ a3_title }}">
+      <span class="awards-dot awards-dot-toss"></span>{{ a3_short }}
+    </a>
+    <a href="{{ u4 | relative_url }}" class="awards-chip" title="{{ a4_title }}">
+      <span class="awards-dot awards-dot-play"></span>{{ a4_short }}
+    </a>
+  </div>
+{% else %}
+  <section id="access-awards">
+    <h2 class="panel-heading">{{ awards_heading }}</h2>
+    <ul class="list-unstyled ps-0 pb-1 ms-1 mt-2 awards-panel-list">
+      <li class="text-truncate lh-lg">
+        <a href="{{ u1 | relative_url }}" class="awards-sidebar-link" title="{{ a1_title }}">
+          <span class="awards-dot awards-dot-toss"></span>{{ a1_title }}
+        </a>
+      </li>
+      <li class="text-truncate lh-lg">
+        <a href="{{ u2 | relative_url }}" class="awards-sidebar-link" title="{{ a2_title }}">
+          <span class="awards-dot awards-dot-toss"></span>{{ a2_title }}
+        </a>
+      </li>
+      <li class="text-truncate lh-lg">
+        <a href="{{ u3 | relative_url }}" class="awards-sidebar-link" title="{{ a3_title }}">
+          <span class="awards-dot awards-dot-toss"></span>{{ a3_title }}
+        </a>
+      </li>
+      <li class="text-truncate lh-lg">
+        <a href="{{ u4 | relative_url }}" class="awards-sidebar-link" title="{{ a4_title }}">
+          <span class="awards-dot awards-dot-play"></span>{{ a4_title }}
+        </a>
+      </li>
+    </ul>
+  </section>
+{% endif %}
 
 <style>
-  .awards-panel-item {
-    font-size: 0.85rem;
-    line-height: 1.45;
-    padding: 4px 6px;
-    border-radius: 6px;
-    transition: background-color 0.15s ease;
+  .awards-compact-bar {
+    margin: 0.25rem 0 0.75rem;
+    padding: 0;
   }
-  .awards-panel-item:hover {
-    background-color: var(--btn-border-color, rgba(128, 128, 128, 0.12));
+  .awards-compact-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-muted-color);
+    margin-right: 0.15rem;
   }
-  .awards-badge {
-    flex-shrink: 0;
-    font-size: 0.65rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    padding: 2px 6px;
+  .awards-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.22rem 0.65rem;
     border-radius: 999px;
-    line-height: 1.2;
+    border: 1px solid var(--btn-border-color, rgba(128, 128, 128, 0.25));
+    background: var(--card-bg);
+    color: var(--text-color) !important;
+    text-decoration: none !important;
+    transition: border-color 0.15s ease, transform 0.15s ease;
   }
-  .awards-badge-toss {
-    background-color: rgba(0, 100, 255, 0.14);
-    color: #0064ff;
+  .awards-chip:hover {
+    border-color: var(--link-color, #0064ff);
+    transform: translateY(-1px);
   }
-  .awards-badge-play {
-    background-color: rgba(16, 185, 129, 0.16);
-    color: #059669;
+  .awards-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-right: 0.45rem;
+    vertical-align: middle;
   }
-  html[data-mode="dark"] .awards-badge-toss {
-    background-color: rgba(56, 189, 248, 0.18);
-    color: #60a5fa;
+  .awards-dot-toss { background-color: #0064ff; }
+  .awards-dot-play { background-color: #10b981; }
+
+  .awards-sidebar-link {
+    font-size: 0.85rem;
+    color: inherit !important;
+    border-bottom: none !important;
+    text-decoration: none !important;
   }
-  html[data-mode="dark"] .awards-badge-play {
-    background-color: rgba(52, 211, 153, 0.18);
-    color: #34d399;
+  .awards-sidebar-link:hover {
+    color: var(--link-color, #0064ff) !important;
   }
 </style>
