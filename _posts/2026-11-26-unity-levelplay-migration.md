@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [유니티애즈, 레벨플레이, 광고전환, 안드로이드, 미디에이션, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_unity-levelplay-migration/cover.png
+  path: /assets/img/20261126_unity-levelplay-migration/cover.jpg
 alt_url: /posts/unity-levelplay-migration/
 ---
 

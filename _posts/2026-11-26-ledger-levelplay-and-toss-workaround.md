@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [자동화, API, 파이썬, 앱인토스, 레벨플레이, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_ledger-levelplay-and-toss-workaround/cover.png
+  path: /assets/img/20261126_ledger-levelplay-and-toss-workaround/cover.jpg
 alt_url: /posts/ledger-levelplay-and-toss-workaround/
 ---
 

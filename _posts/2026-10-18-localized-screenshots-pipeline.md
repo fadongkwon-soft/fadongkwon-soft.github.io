@@ -7,7 +7,7 @@ tags: [구글플레이, 스크린샷, 현지화, 자동화, 미니게임, 1인�
 pin: false
 alt_url: /posts/localized-screenshots-pipeline/
 image:
-  path: /assets/img/20261018_localized-screenshots-pipeline/cover.png
+  path: /assets/img/20261018_localized-screenshots-pipeline/cover.jpg
 ---
 
 플레이 등록정보에는 언어마다 스크린샷 칸이 따로 있습니다. 비어 있으면 기본 언어 그림을 그대로 보여 줍니다. 우리 게임은 안에서 한국어·영어·일본어·중국어·스페인어·포르투갈어·독일어·프랑스어·이탈리아어 9개 언어로 돌아가는데, 스크린샷은 영어와 한국어만 있었습니다. 일본 사용자가 스토어에서 보는 그림은 영어 화면이었던 셈입니다.

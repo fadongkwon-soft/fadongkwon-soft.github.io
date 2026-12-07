@@ -2,7 +2,7 @@
 title: Rewriting 45 Japanese Store Listings From Machine Translation to Real Japanese — Genre Words in Titles and Avoiding Trademarks
 description: Our Google Play ja-JP listings were English run through a machine. I rewrote the title, short description and full description for 45 games using the genre words Japanese store users actually search for. The 30-character title formula, trademark-safe terms such as リバーシ instead of オセロ, keeping the in-app name and store title identical, why apps under review were skipped, and a rules typo the translation uncovered
 image:
-  path: /assets/img/20261018_japan-store-listing-rewrite/cover.png
+  path: /assets/img/20261018_japan-store-listing-rewrite/cover.jpg
   alt: Rewriting Japanese Play Store listings for 45 games
 date: 2026-10-18 09:30:00 +0900
 categories: [Devlog, Platform]

@@ -5,7 +5,7 @@ date: 2026-12-04 01:30:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261204_solo-dev-ai-model-tier-and-quota/cover.png
+  path: /assets/img/20261204_solo-dev-ai-model-tier-and-quota/cover.jpg
   alt: Summary cover for solo developer AI model tier and quota management
 permalink: /posts/solo-dev-ai-model-tier-and-quota/
 alt_url: /ko/posts/solo-dev-ai-model-tier-and-quota/

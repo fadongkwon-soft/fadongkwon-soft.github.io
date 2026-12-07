@@ -2,7 +2,7 @@
 title: Applying for the Google Play Games on PC "Playable" Badge — How I Checked 52 Games on the Emulator in One Day
 description: To be discoverable in Google Play Games on PC, a game needs the "Playable" badge. I enabled Hyper-V and the developer emulator, batch-installed 52 debug builds over adb to check for crashes, ANRs and frame rate, and filed the label request for 41 games. Also covered are a blind tap that opened Chrome and misjudged 10 games, and the "Not enrolled" button that was really an opt-out
 image:
-  path: /assets/img/20261017_play-games-on-pc-badge/cover.png
+  path: /assets/img/20261017_play-games-on-pc-badge/cover.jpg
   alt: Applying for the Google Play Games on PC Playable badge
 date: 2026-10-17 00:20:00 +0900
 categories: [Devlog, Platform]

@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [구글플레이, 정책, 판매자상태, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261108_play-trader-status/cover.png
+  path: /assets/img/20261108_play-trader-status/cover.jpg
 alt_url: /posts/play-trader-status/
 ---
 

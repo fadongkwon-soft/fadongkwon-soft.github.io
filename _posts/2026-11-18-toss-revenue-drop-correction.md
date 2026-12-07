@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 광고수익, 노출정책, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_toss-revenue-drop-correction/cover.png
+  path: /assets/img/20261118_toss-revenue-drop-correction/cover.jpg
   alt: 10월 토스 수익 감소 분석 정정 — 줄어든 게 아니라 급증이 끝난 것
 alt_url: /posts/toss-revenue-drop-correction/
 ---

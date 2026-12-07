@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [영어몬스터, 영단어, TTS, ffmpeg, 깃허브페이지, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_english-words-audio-pipeline/cover.png
+  path: /assets/img/20261118_english-words-audio-pipeline/cover.jpg
 alt_url: /posts/english-words-audio-pipeline/
 ---
 

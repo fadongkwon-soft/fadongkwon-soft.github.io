@@ -2,7 +2,7 @@
 title: I Put the Same Logo Badge in the Same Corner of 76 App Icons — The Series Spec Set on the Day a Text-Only Icon Got Rejected
 description: The first icons for seven certification apps were two Korean characters like "care" or "drive," and they were rejected. That day I made the hub icon spec the rule for every app, a dark background with an accent gradient, one shape symbol in the center, and a company logo badge at the bottom right, and added the same badge to 60 existing Play apps. Here are the four rounds the badge went through, why its position never moves even when it covers part of a symbol, why two kids' apps were excluded, how 28 of 60 Play icon uploads failed with server errors, and why launcher icons only change with each app's next update
 image:
-  path: /assets/img/20261026_app-icon-badge/cover.png
+  path: /assets/img/20261026_app-icon-badge/cover.jpg
   alt: Before and after adding the company logo badge to app icons
 date: 2026-10-26 01:44:00 +0900
 categories: [Devlog, Design]

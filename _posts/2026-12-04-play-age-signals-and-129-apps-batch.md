@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [구글플레이, 안드로이드, 앱출시, 자동화, 정책변경, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_play-age-signals-and-129-apps-batch/cover.png
+  path: /assets/img/20261204_play-age-signals-and-129-apps-batch/cover.jpg
   alt: Play Age Signals 선제 반영과 129개 앱 일괄 관리 요약 커버
 alt_url: /posts/play-age-signals-and-129-apps-batch/
 ---

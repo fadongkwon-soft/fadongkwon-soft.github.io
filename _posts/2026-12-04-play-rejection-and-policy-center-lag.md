@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [구글플레이, 앱심사, 정책, 공공데이터, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_play-rejection-and-policy-center-lag/cover.png
+  path: /assets/img/20261204_play-rejection-and-policy-center-lag/cover.jpg
   alt: Google Play 반복 반려와 정책 센터 화면 시차 요약 커버
 alt_url: /posts/play-rejection-and-policy-center-lag/
 ---

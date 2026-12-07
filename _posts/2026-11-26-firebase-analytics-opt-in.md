@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [파이어베이스, 애널리틱스, 개인정보, 안드로이드, 아동앱, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_firebase-analytics-opt-in/cover.png
+  path: /assets/img/20261126_firebase-analytics-opt-in/cover.jpg
 alt_url: /posts/firebase-analytics-opt-in/
 ---
 

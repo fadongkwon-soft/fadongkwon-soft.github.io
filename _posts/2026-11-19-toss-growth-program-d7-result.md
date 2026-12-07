@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 성장프로그램, 탭버드, 오목, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261119_toss-growth-program-d7-result/cover.png
+  path: /assets/img/20261119_toss-growth-program-d7-result/cover.jpg
   alt: 성장 프로그램 결과 — 일주일 뒤 오목 1%, 탭 버드 0.1%
 alt_url: /posts/toss-growth-program-d7-result/
 ---

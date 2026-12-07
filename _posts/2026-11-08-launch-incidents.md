@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [구글플레이, 앱인토스, 출시, 회고, 자동화, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261108_launch-incidents/cover.png
+  path: /assets/img/20261108_launch-incidents/cover.jpg
 alt_url: /posts/launch-incidents/
 ---
 

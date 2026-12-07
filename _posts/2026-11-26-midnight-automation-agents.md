@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [자동화, AI에이전트, 안티그래비티, 스레드, 서치콘솔, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_midnight-automation-agents/cover.png
+  path: /assets/img/20261126_midnight-automation-agents/cover.jpg
 alt_url: /posts/midnight-automation-agents/
 ---
 

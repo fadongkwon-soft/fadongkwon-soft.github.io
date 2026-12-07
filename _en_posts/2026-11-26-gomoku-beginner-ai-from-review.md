@@ -2,7 +2,7 @@
 title: "\"The AI Is Too Good, I Keep Losing\" — Turning One 4-Star Review Into a Beginner Gomoku Mode"
 description: "A single 4-star Toss review collected by our midnight automation prompted us to add a new 'Beginner' tier below Easy in Gomoku—and taught us why simply lowering block probabilities isn't enough when your scoring function still spots 4-in-a-rows."
 image:
-  path: /assets/img/20261126_gomoku-beginner-ai-from-review/cover.png
+  path: /assets/img/20261126_gomoku-beginner-ai-from-review/cover.jpg
   alt: "Gomoku Beginner AI difficulty update"
 date: 2026-11-26 01:32:00 +0900
 categories: [Devlog, Retrospective]

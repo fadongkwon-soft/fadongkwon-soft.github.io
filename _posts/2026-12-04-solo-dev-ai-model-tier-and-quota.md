@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [AI에이전트, 안티그래비티, 워크플로우, 생산성, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_solo-dev-ai-model-tier-and-quota/cover.png
+  path: /assets/img/20261204_solo-dev-ai-model-tier-and-quota/cover.jpg
   alt: 1인 개발자의 AI 모델 선택과 토큰·쿼터 관리 기준 요약 커버
 alt_url: /posts/solo-dev-ai-model-tier-and-quota/
 ---

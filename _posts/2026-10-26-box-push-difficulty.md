@@ -6,7 +6,7 @@ categories: [Devlog, Game]
 tags: [상자밀기, 소코반, 퍼즐, 난이도, 레벨디자인, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_box-push-difficulty/cover.png
+  path: /assets/img/20261026_box-push-difficulty/cover.jpg
 alt_url: /posts/box-push-difficulty/
 ---
 

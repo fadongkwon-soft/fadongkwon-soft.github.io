@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 허브앱, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261103_hub-conversion-week1/cover.png
+  path: /assets/img/20261103_hub-conversion-week1/cover.jpg
 alt_url: /posts/toss-hub-conversion-week1/
 ---
 

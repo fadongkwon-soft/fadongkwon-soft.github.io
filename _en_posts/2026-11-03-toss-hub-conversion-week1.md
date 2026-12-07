@@ -2,7 +2,7 @@
 title: One Week After the Hub Switch — Users Doubled Across the 9 Toss Hubs, but Return Visits Have Not Moved
 description: On October 26 I replaced the app info and bundles of nine existing Apps in Toss mini apps with hubs. Comparing the week before and the week after on the same app identifiers, daily users went from 100 to 179. But the five game hubs stayed flat in total and only shifted where the traffic lands, and the growth of the four non-game hubs belongs to their first-ever benefits-tab missions rather than to the hubs. Next-day return went from 2.1% to 2.0%, ad impressions per user doubled on the game hubs, and there was a three-day gap right after the switch. Also, how many benefits-tab visitors actually finish the mission
 image:
-  path: /assets/img/20261103_hub-conversion-week1/cover.png
+  path: /assets/img/20261103_hub-conversion-week1/cover.jpg
   alt: One week after converting nine Apps in Toss mini apps into hubs
 date: 2026-11-03 21:45:00 +0900
 categories: [Devlog, Platform]

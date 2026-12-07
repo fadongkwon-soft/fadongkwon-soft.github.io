@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [구글플레이, 자동화, 미니게임, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261103_play-fifteen-apps-one-day/cover.png
+  path: /assets/img/20261103_play-fifteen-apps-one-day/cover.jpg
 alt_url: /posts/play-fifteen-apps-one-day/
 ---
 

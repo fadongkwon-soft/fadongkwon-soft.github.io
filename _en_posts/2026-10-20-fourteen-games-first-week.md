@@ -2,7 +2,7 @@
 title: One Week After Launching 14 Games on the Same Day — Closing a Launch With D+1 and D+7 Checks
 description: On October 9 I launched five retro games and nine board games on Toss on the same day. A launch counts as done not when it goes live but when D+1 metrics and push notifications actually register, the first reviews are checked on D+7, and the automated gate passes. Here are the conversion metrics for all 14, impressions per ad placement, how push sends relate to consenting users, zero reviews, and two places where the tooling was wrong along the way
 image:
-  path: /assets/img/20261020_fourteen-games-first-week/cover.png
+  path: /assets/img/20261020_fourteen-games-first-week/cover.jpg
   alt: Closing the launch of 14 games with D+1 and D+7 checks
 date: 2026-10-20 09:30:00 +0900
 categories: [Devlog, Retrospective]

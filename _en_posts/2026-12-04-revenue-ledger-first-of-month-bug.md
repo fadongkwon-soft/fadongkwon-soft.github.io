@@ -5,7 +5,7 @@ date: 2026-12-04 01:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261204_revenue-ledger-first-of-month-bug/cover.png
+  path: /assets/img/20261204_revenue-ledger-first-of-month-bug/cover.jpg
   alt: Summary cover for fixing the first-of-the-month revenue ledger bug
 permalink: /posts/revenue-ledger-first-of-month-bug/
 alt_url: /ko/posts/revenue-ledger-first-of-month-bug/

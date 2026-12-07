@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 인앱리뷰, 게임개발, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_engine-sim-webinar-and-review-gate/cover.png
+  path: /assets/img/20261204_engine-sim-webinar-and-review-gate/cover.jpg
   alt: 엔진 시뮬레이터 웨비나 분석과 리뷰 게이트 완화 요약 커버
 alt_url: /posts/engine-sim-webinar-and-review-gate/
 ---

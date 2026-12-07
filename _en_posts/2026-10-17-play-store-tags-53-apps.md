@@ -2,7 +2,7 @@
 title: Adding Play Console "Tags" to 53 Apps in a Day — Automating a Menu That Has No API
 description: Google Play Console store settings tags feed search, discovery and the peer group an app is compared against, and all of ours were empty. This covers the 160 game tag vocabulary, how thin the non-game vocabulary is, driving the browser directly to tag 53 apps because there is no API, and where synthetic clicks work and where they do not
 image:
-  path: /assets/img/20261017_play-store-tags-53-apps/cover.png
+  path: /assets/img/20261017_play-store-tags-53-apps/cover.jpg
   alt: Adding Play Console tags to 53 apps
 date: 2026-10-17 00:25:00 +0900
 categories: [Devlog, Automation]

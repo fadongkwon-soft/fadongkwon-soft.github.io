@@ -2,7 +2,7 @@
 title: "One Week After AdMob: Migrating 100+ Android Apps to Unity LevelPlay + Unity Ads"
 description: "One week after Google rejected our publisher appeal, we migrated our Android wrapper to Unity LevelPlay mediation and Unity Ads. From 2 pilot apps to 7 new launches and 20 existing apps, here is our checklist covering SDK isolation, R8 verification, app-ads.txt, and Play Data Safety."
 image:
-  path: /assets/img/20261126_unity-levelplay-migration/cover.png
+  path: /assets/img/20261126_unity-levelplay-migration/cover.jpg
   alt: "Unity LevelPlay and Unity Ads migration summary"
 date: 2026-11-26 01:05:00 +0900
 categories: [Devlog, Retrospective]

@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [지킬, 깃허브페이지, 자동화, 디버깅, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_jekyll-bom-fix-and-automation-update/cover.png
+  path: /assets/img/20261204_jekyll-bom-fix-and-automation-update/cover.jpg
   alt: Jekyll 빌드 실패(BOM) 디버깅과 야간 자동화 확장 요약 커버
 alt_url: /posts/jekyll-bom-fix-and-automation-update/
 ---

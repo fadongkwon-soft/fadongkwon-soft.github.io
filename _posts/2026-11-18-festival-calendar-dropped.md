@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [축제달력, 공공데이터, 자연휴양림, 앱기획, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_festival-calendar-dropped/cover.png
+  path: /assets/img/20261118_festival-calendar-dropped/cover.jpg
 alt_url: /posts/festival-calendar-dropped/
 ---
 

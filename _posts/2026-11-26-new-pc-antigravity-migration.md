@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [개발환경, 안티그래비티, 마이그레이션, 안드로이드, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_new-pc-antigravity-migration/cover.png
+  path: /assets/img/20261126_new-pc-antigravity-migration/cover.jpg
 alt_url: /posts/new-pc-antigravity-migration/
 ---
 

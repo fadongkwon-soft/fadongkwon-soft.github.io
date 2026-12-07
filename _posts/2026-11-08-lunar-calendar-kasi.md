@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [음력, 만세력, 사주, 천문, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261108_lunar-calendar-kasi/cover.png
+  path: /assets/img/20261108_lunar-calendar-kasi/cover.jpg
 alt_url: /posts/lunar-calendar-kasi/
 ---
 

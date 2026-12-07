@@ -2,7 +2,7 @@
 title: Re-Measuring All 100 Box Push Levels with a Solver, and Why I Decided Not to Build Level 101
 description: I re-ran all 100 levels through a solver to check that later levels really are harder. The rank correlation between level number and minimum pushes, box count and search nodes came out at 0.95 to 0.98, so "it gets harder" passed, but three weak spots showed up, a flat tutorial stretch, saturation at the search cap in the final levels, and trap-free levels pushed too far back. Here is how I corrected the ordering, why the 101 to 200 expansion is on hold (one to three returning users a day), and the daily puzzle I added instead
 image:
-  path: /assets/img/20261026_box-push-difficulty/cover.png
+  path: /assets/img/20261026_box-push-difficulty/cover.jpg
   alt: Solver-based difficulty check of 100 Box Push levels
 date: 2026-10-26 01:43:00 +0900
 categories: [Devlog, Game]

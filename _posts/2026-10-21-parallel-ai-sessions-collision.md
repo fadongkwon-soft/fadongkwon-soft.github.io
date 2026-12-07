@@ -7,7 +7,7 @@ tags: [클로드코드, AI에이전트, 협업, 자동화, 1인개발자, 개발
 pin: false
 alt_url: /posts/parallel-ai-sessions-collision/
 image:
-  path: /assets/img/20261021_parallel-ai-sessions-collision/cover.png
+  path: /assets/img/20261021_parallel-ai-sessions-collision/cover.jpg
 ---
 
 지난번에 [AI 세션 여러 개가 저장소 하나를 같이 쓰면 git이 꼬인다](/ko/posts/ai-sessions-shared-git/)는 글을 썼습니다. 그때 규칙은 "남이 스테이징 중이면 커밋하지 말고, 공유 파일은 작업 트리만 고치고 넘긴다"였습니다. 이번엔 git이 아니라 **일 자체가 겹친** 이야기입니다.

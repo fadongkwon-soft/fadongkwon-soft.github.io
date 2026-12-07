@@ -2,7 +2,7 @@
 title: How I Built a 7,200-Question Exam Bank with AI Agents — Separate Writers and Reviewers, and the Source Documents I Should Have Read First
 description: I wrote 7,200 original practice questions for five Korean certification exams, care worker, cosmetologist, cook, baker and forklift or excavator operator. This covers the copyright call to avoid past papers, running twenty writer agents and twenty cross-review agents in parallel, the defect types the review actually caught, the gap of designing without the official exam standards at first and then fetching the standards, statutes and textbooks to reconcile, and what is still on hold
 image:
-  path: /assets/img/20261026_cbt-bank-generation/cover.png
+  path: /assets/img/20261026_cbt-bank-generation/cover.jpg
   alt: Building a 7,200-question certification exam bank with AI agents
 date: 2026-10-26 01:41:00 +0900
 categories: [Devlog, Automation]

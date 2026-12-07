@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [수익, 앱인토스, 자동화, MCP, OAuth, 파이썬, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_ledger-without-headless-ai/cover.png
+  path: /assets/img/20261118_ledger-without-headless-ai/cover.jpg
 alt_url: /posts/ledger-without-headless-ai/
 ---
 

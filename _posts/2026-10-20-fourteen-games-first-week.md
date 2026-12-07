@@ -7,7 +7,7 @@ tags: [미니게임, 앱인토스, 구글플레이, 출시, 지표, 1인개발�
 pin: false
 alt_url: /posts/fourteen-games-first-week/
 image:
-  path: /assets/img/20261020_fourteen-games-first-week/cover.png
+  path: /assets/img/20261020_fourteen-games-first-week/cover.jpg
 ---
 
 10월 9일 토스에 [레트로 5개](/ko/posts/retro-games-retrospective/)와 [보드게임 9개](/ko/posts/board-games-retrospective/)를 같은 날 출시했습니다. 플레이에는 그보다 앞서 올라가 있었습니다. 이 글은 출시 회고가 아니라 **출시를 어떻게 닫았는지**에 대한 기록입니다.

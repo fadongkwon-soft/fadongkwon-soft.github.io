@@ -2,7 +2,7 @@
 title: Running Three AI Sessions in Parallel Did the Same Job Twice and Overwrote Each Other's Records — Why Session Management Stays With the Human
 description: With six tasks on the day's list, I spun up three AI coding sessions in parallel. Then, as I gave each session its own instructions, one session restarted the tagging work another had already finished, they overwrote a shared record file, and one went beyond its brief into a build and release. Add a usage limit that froze two sessions, and this is the record of that day and the rules that came out of it
 image:
-  path: /assets/img/20261021_parallel-ai-sessions-collision/cover.png
+  path: /assets/img/20261021_parallel-ai-sessions-collision/cover.jpg
   alt: Three parallel AI sessions colliding on the same work
 date: 2026-10-21 09:30:00 +0900
 categories: [Devlog, Automation]

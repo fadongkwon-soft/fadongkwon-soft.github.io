@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [자격증, 문제은행, AI에이전트, 요양보호사, 미용사, 조리기능사, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_cbt-bank-generation/cover.png
+  path: /assets/img/20261026_cbt-bank-generation/cover.jpg
 alt_url: /posts/cbt-bank-generation/
 ---
 

@@ -5,7 +5,7 @@ date: 2026-12-04 00:40:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261204_mangomarket-cold-email-to-hot-badge/cover.png
+  path: /assets/img/20261204_mangomarket-cold-email-to-hot-badge/cover.jpg
   alt: Summary cover from spam-folder cold email vetting to HOT badge and backlinks
 permalink: /posts/mangomarket-cold-email-to-hot-badge/
 alt_url: /ko/posts/mangomarket-cold-email-to-hot-badge/

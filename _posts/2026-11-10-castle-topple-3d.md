@@ -6,7 +6,7 @@ categories: [Devlog, Game]
 tags: [game, android, 물리퍼즐, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261110_castle-topple-3d/cover.png
+  path: /assets/img/20261110_castle-topple-3d/cover.jpg
 alt_url: /posts/castle-topple-3d/
 ---
 ## Info

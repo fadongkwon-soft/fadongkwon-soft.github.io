@@ -2,7 +2,7 @@
 title: "Moving a 100-App Solo Studio to a New PC and Antigravity: Our Handoff Playbook"
 description: "How we migrated 7 repositories, 120+ app configs, signing keystores, 3 scheduled automations, and operating rules to a new PC running Antigravity without breaking builds or leaking secrets."
 image:
-  path: /assets/img/20261126_new-pc-antigravity-migration/cover.png
+  path: /assets/img/20261126_new-pc-antigravity-migration/cover.jpg
   alt: "Solo studio PC and Antigravity migration handoff"
 date: 2026-11-26 01:24:00 +0900
 categories: [Devlog, Retrospective]

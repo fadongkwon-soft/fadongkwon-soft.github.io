@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [애드센스, 블로그, 지킬, 깃허브페이지, 서치콘솔, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261025_adsense-rejected-again/cover.png
+  path: /assets/img/20261025_adsense-rejected-again/cover.jpg
 alt_url: /posts/adsense-rejected-again/
 ---
 

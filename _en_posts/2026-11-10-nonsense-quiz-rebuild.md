@@ -2,7 +2,7 @@
 title: Why I Threw Out 300 Korean Pun Riddles — From Writing Originals to Collecting the Ones People Actually Tell
 description: "I wrote 300 original Korean nonsense riddles while deliberately avoiding the famous ones, then rebuilt the bank from 410 riddles people actually trade, with my own hints and explanations, cross-review, and a clear sourcing policy"
 image:
-  path: /assets/img/20261110_nonsense-quiz-rebuild/cover.png
+  path: /assets/img/20261110_nonsense-quiz-rebuild/cover.jpg
   alt: Why I threw out 300 Korean pun riddles
 date: 2026-11-10 23:12:00 +0900
 categories: [Devlog, Automation]

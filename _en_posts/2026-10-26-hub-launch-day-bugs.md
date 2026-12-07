@@ -2,7 +2,7 @@
 title: Four Defects on Hub Launch Day — Why Every Hub Turned Sideways and Promo Entries Showed Only a Title
 description: On the day I put the hubs on Apps in Toss, phone testing turned up four defects at once. Every hub forced itself into landscape, the hub home went blank below the title only when opened from a benefits-tab promo card, the hub home had never attached a banner at all, and the non-game hubs had a black band at the top. The causes were a bridge copied from a landscape-only game, a constant used before its declaration ran, where the ad slot ID was read from, and a doubled safe-area inset. Here is why the local browser looked fine and what I check from now on
 image:
-  path: /assets/img/20261026_hub-launch-day-bugs/cover.png
+  path: /assets/img/20261026_hub-launch-day-bugs/cover.jpg
   alt: Four defects found on the day the hub apps launched on Apps in Toss
 date: 2026-10-26 22:30:00 +0900
 categories: [Devlog, Troubleshooting]

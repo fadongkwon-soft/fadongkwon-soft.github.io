@@ -2,7 +2,7 @@
 title: "Hiding Banners in 7 Action Games and Re-Releasing 114 Play Apps in 7 Batches"
 description: "We audited banner placement across all 125 Play ad apps, added a 10dp inert gap, system inset padding, and in-gameplay banner hiding for 7 continuous-touch games, then shipped 114 updated AABs in 7 batches."
 image:
-  path: /assets/img/20261126_banner-hide-and-mass-rerelease/cover.png
+  path: /assets/img/20261126_banner-hide-and-mass-rerelease/cover.jpg
   alt: "Banner audit and 114-app batch re-release summary"
 date: 2026-11-26 01:15:00 +0900
 categories: [Devlog, Retrospective]

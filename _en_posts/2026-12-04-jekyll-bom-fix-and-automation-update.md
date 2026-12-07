@@ -5,7 +5,7 @@ date: 2026-12-04 01:20:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261204_jekyll-bom-fix-and-automation-update/cover.png
+  path: /assets/img/20261204_jekyll-bom-fix-and-automation-update/cover.jpg
   alt: Summary cover for Jekyll UTF-8 BOM debugging and nightly automation expansion
 permalink: /posts/jekyll-bom-fix-and-automation-update/
 alt_url: /ko/posts/jekyll-bom-fix-and-automation-update/

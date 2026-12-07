@@ -5,7 +5,7 @@ date: 2026-12-04 00:30:00 +0900
 categories: [Devlog, Retrospective]
 pin: false
 image:
-  path: /assets/img/20261204_admob-reappeal-data-pipeline/cover.png
+  path: /assets/img/20261204_admob-reappeal-data-pipeline/cover.jpg
   alt: Summary cover for building an AdMob re-appeal evidence pipeline
 permalink: /posts/admob-reappeal-data-pipeline/
 alt_url: /ko/posts/admob-reappeal-data-pipeline/

@@ -2,7 +2,7 @@
 title: How I Bundled 50 Games into 9 Hub Apps Without Touching a Line of Game Code — Multi-Page Bundles and One Global Flag
 description: I grouped about fifty standalone apps into nine hubs, Puzzle Cafe, Brain Check, Arcade, Board Duel, Olympics, Lucky Lab, Daily Quiz, Lucky Pick and Card Games. Here is why I built each hub as a multi-page bundle instead of a single-page app, how one runtime flag turns on hub mode without affecting the 52 live apps, the hub-only features such as daily missions, hub points, area scores and a weekly league, the audit tooling and emulator checks, and the icons that got rejected twice
 image:
-  path: /assets/img/20261026_hub-shell-devlog/cover.png
+  path: /assets/img/20261026_hub-shell-devlog/cover.jpg
   alt: Bundling fifty games into nine hub apps
 date: 2026-10-26 01:40:00 +0900
 categories: [Devlog, Platform]

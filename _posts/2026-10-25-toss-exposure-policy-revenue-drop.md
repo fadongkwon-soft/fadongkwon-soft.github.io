@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 광고수익, 노출정책, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261025_toss-exposure-policy-revenue-drop/cover.png
+  path: /assets/img/20261025_toss-exposure-policy-revenue-drop/cover.jpg
 alt_url: /posts/toss-exposure-policy-revenue-drop/
 ---
 

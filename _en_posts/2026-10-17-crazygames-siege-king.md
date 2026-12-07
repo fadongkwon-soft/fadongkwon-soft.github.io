@@ -2,7 +2,7 @@
 title: Back to CrazyGames — After Three Rejections, One New Game Submitted as "Siege King"
 description: On October 10 all three games I submitted to CrazyGames were rejected the same day, for "too close to existing games" and "quality not yet meeting expectations." Instead of uploading more of the catalog, I decided to go back with a single new game that feels new, and picked the physics-based Castle Topple. Then the portal told me the name "Castle Topple" was already taken, so I submitted it under its Toss English name, Siege King. It is awaiting review now, and the result will be a follow-up post
 image:
-  path: /assets/img/20261017_crazygames-siege-king/cover.png
+  path: /assets/img/20261017_crazygames-siege-king/cover.jpg
   alt: Back to CrazyGames — one new game submitted as Siege King after three rejections
 date: 2026-10-17 01:40:00 +0900
 categories: [Devlog, Platform]

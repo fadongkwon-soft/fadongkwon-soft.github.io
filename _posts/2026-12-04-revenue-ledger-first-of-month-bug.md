@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [자동화, 수익리포트, 레벨플레이, 앱인토스, 디버깅, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_revenue-ledger-first-of-month-bug/cover.png
+  path: /assets/img/20261204_revenue-ledger-first-of-month-bug/cover.jpg
   alt: 매월 1일 수익 장부 버그 수정 및 정합성 검증 요약 커버
 alt_url: /posts/revenue-ledger-first-of-month-bug/
 ---

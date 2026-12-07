@@ -2,7 +2,7 @@
 title: 157 of My 200 Korean Posts Are Not Indexed — The Side Effect of September's URL Switch and What I Am Doing About It
 description: Opening Search Console showed 79 percent of the Korean posts sitting in "Discovered, currently not indexed," while Korean queries surfaced the English root pages and clicked through at nearly zero. The cause is the September URL change that moved English to the root and Korean under /ko/. Here are the measurements, why it happened, why I am not reverting the URL structure, and the language-pair links and indexing requests I put in as a response. Results follow in two to three weeks
 image:
-  path: /assets/img/20261026_search-console-index-gap/cover.png
+  path: /assets/img/20261026_search-console-index-gap/cover.jpg
   alt: Search Console shows most Korean posts discovered but not indexed
 date: 2026-10-26 01:42:00 +0900
 categories: [Devlog, Blogging]

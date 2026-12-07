@@ -2,7 +2,7 @@
 title: AdSense Rejected Again — I Fixed the Sitemap and Wrote 51 More Posts, and the Result Was the Same
 description: After the October 5 "low value content" rejection, I cut the sitemap from 954 URLs to 353, cleaned up the home page, menu and site description, and added 51 posts. The October 12 re-request was rejected again, and this time the email did not even name a reason. What changed in between, why the outcome could be the same anyway, what causes remain, and why I am stopping the two-week resubmission loop
 image:
-  path: /assets/img/20261025_adsense-rejected-again/cover.png
+  path: /assets/img/20261025_adsense-rejected-again/cover.jpg
   alt: Google AdSense rejection email for the third time
 date: 2026-10-25 10:25:00 +0900
 categories: [Devlog, Troubleshooting]

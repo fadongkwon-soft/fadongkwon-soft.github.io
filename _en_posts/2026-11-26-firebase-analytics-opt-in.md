@@ -2,7 +2,7 @@
 title: "Why We Added Firebase Analytics Without AAID—and Excluded Every Kids App"
 description: "When AdMob suspended our account, its reporting API returned 401 the same day, leaving us blind to our own traffic. To avoid repeating that, we integrated Firebase Analytics selectively into LevelPlay builds while disabling AAID/SSAID and excluding kids apps completely."
 image:
-  path: /assets/img/20261126_firebase-analytics-opt-in/cover.png
+  path: /assets/img/20261126_firebase-analytics-opt-in/cover.jpg
   alt: "Firebase Analytics opt-in architecture without AAID"
 date: 2026-11-26 01:10:00 +0900
 categories: [Devlog, Retrospective]

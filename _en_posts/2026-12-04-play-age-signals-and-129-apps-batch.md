@@ -5,7 +5,7 @@ date: 2026-12-04 00:50:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261204_play-age-signals-and-129-apps-batch/cover.png
+  path: /assets/img/20261204_play-age-signals-and-129-apps-batch/cover.jpg
   alt: Summary cover for Play Age Signals integration and 129-app batch management
 permalink: /posts/play-age-signals-and-129-apps-batch/
 alt_url: /ko/posts/play-age-signals-and-129-apps-batch/

@@ -6,7 +6,7 @@ categories: [Devlog, Game]
 tags: [솔리테어, 프리셀, 스파이더, 피라미드, 카드게임, UI, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_card-deck-shared/cover.png
+  path: /assets/img/20261026_card-deck-shared/cover.jpg
 alt_url: /posts/card-deck-shared/
 ---
 

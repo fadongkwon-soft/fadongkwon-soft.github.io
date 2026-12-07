@@ -2,7 +2,7 @@
 title: Three Card Games Almost Shipped Without Card Images — Sorting Out a Shared Deck, a Rotation Module and Landscape Layouts in One Pass
 description: In a pre-release check of FreeCell, Spider and Pyramid, I found the standalone builds of all three contained no card images at all. They had only been borrowing Solitaire's deck inside the hub, so the standalone apps fell back to text-only placeholder cards. Here is how the deck became a shared package of 54 WebP images at 0.5 MB used by all four games, how the rotation button that existed only in Solitaire moved into a shared module with a new landscape layout per game, the problem of the bottom 60 percent of the table sitting empty in portrait, and the trap where an S Pen phone registered as a precise pointer and switched on the desktop stage in landscape, all from an 18-item review
 image:
-  path: /assets/img/20261026_card-deck-shared/cover.png
+  path: /assets/img/20261026_card-deck-shared/cover.jpg
   alt: Shared card deck across four card games
 date: 2026-10-26 01:45:00 +0900
 categories: [Devlog, Game]

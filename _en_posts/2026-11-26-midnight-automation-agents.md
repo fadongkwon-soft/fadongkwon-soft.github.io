@@ -2,7 +2,7 @@
 title: "Three Agents That Work Every Night: Toss Reviews, Google Indexing, and Threads"
 description: "How we automated three daily solo-dev chores—collecting Toss app reviews, submitting Google Search Console indexing requests, and posting app promos to Threads—using Antigravity scheduled sidecars with least-privilege access grants."
 image:
-  path: /assets/img/20261126_midnight-automation-agents/cover.png
+  path: /assets/img/20261126_midnight-automation-agents/cover.jpg
   alt: "Three scheduled Antigravity automation agents"
 date: 2026-11-26 01:20:00 +0900
 categories: [Devlog, Retrospective]

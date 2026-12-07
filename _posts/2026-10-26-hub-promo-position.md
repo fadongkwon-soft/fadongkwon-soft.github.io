@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [앱인토스, 허브앱, 크로스프로모션, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_hub-promo-position/cover.png
+  path: /assets/img/20261026_hub-promo-position/cover.jpg
 alt_url: /posts/hub-promo-position/
 ---
 

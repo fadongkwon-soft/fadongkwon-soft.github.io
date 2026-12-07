@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [오목, AI, 게임밸런스, 사용자후기, 보드게임, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_gomoku-beginner-ai-from-review/cover.png
+  path: /assets/img/20261126_gomoku-beginner-ai-from-review/cover.jpg
 alt_url: /posts/gomoku-beginner-ai-from-review/
 ---
 

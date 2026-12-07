@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [마케팅, SEO, 백링크, 인디개발자, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_mangomarket-cold-email-to-hot-badge/cover.png
+  path: /assets/img/20261204_mangomarket-cold-email-to-hot-badge/cover.jpg
   alt: 검은망고 스팸함 콜드메일 검증부터 HOT 배지·백링크 확보 요약 커버
 alt_url: /posts/mangomarket-cold-email-to-hot-badge/
 ---

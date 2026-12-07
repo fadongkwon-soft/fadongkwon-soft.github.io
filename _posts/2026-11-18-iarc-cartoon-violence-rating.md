@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [구글플레이, IARC, 콘텐츠등급, 말랑야구, 출시, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_iarc-cartoon-violence-rating/cover.png
+  path: /assets/img/20261118_iarc-cartoon-violence-rating/cover.jpg
 alt_url: /posts/iarc-cartoon-violence-rating/
 ---
 

@@ -2,7 +2,7 @@
 title: Moving Hub Apps onto Apps in Toss — Why I Withdrew the Shutdowns and Rewrote Existing Apps Instead
 description: The 50-app workspace cap on Apps in Toss blocked every new hub registration. Shutting apps down did not free a slot because apps pending shutdown still count, so I withdrew ten shutdown requests and converted existing apps into hubs by changing their name, icon and bundle. Four non-game hubs went live first, and the five game hubs followed that same evening. Here is what could be changed, what could not, how ad placements and user data carried over, and how the 1-won promotions were re-created per hub
 image:
-  path: /assets/img/20261026_toss-hub-conversion/cover.png
+  path: /assets/img/20261026_toss-hub-conversion/cover.jpg
   alt: Converting existing Apps in Toss mini apps into hub apps
 date: 2026-10-26 01:12:00 +0900
 categories: [Devlog, Platform]

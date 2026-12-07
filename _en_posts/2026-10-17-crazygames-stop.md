@@ -2,7 +2,7 @@
 title: All Four Rejected by CrazyGames — I Am Stopping Here
 description: I submitted Siege King on October 16 and Yut Nori, Janggi and the Reaction Challenge on the 17th, and all four were rejected within a day. The reason was the same single sentence for every one, "the overall quality of the game does not yet meet the expectations of our platform." Seeing the most polished landscape game fall with the same wording, I concluded this was not about genre or layout, and I am stopping CrazyGames submissions here. What remains and what I learned
 image:
-  path: /assets/img/20261017_crazygames-stop/cover.png
+  path: /assets/img/20261017_crazygames-stop/cover.jpg
   alt: All four games rejected by CrazyGames, stopping here
 date: 2026-10-17 19:20:00 +0900
 categories: [Devlog, Platform]

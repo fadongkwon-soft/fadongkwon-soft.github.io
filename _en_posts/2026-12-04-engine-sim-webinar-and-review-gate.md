@@ -5,7 +5,7 @@ date: 2026-12-04 00:20:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261204_engine-sim-webinar-and-review-gate/cover.png
+  path: /assets/img/20261204_engine-sim-webinar-and-review-gate/cover.jpg
   alt: Summary cover for Engine Simulator webinar analysis and review gate relaxation
 permalink: /posts/engine-sim-webinar-and-review-gate/
 alt_url: /ko/posts/engine-sim-webinar-and-review-gate/

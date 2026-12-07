@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [애드몹, 무효트래픽, 애널리틱스, 수익화, 레벨플레이, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_admob-reappeal-data-pipeline/cover.png
+  path: /assets/img/20261204_admob-reappeal-data-pipeline/cover.jpg
   alt: AdMob 재이의신청 반박 데이터 파이프라인 구축 요약 커버
 alt_url: /posts/admob-reappeal-data-pipeline/
 ---

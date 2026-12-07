@@ -6,7 +6,7 @@ categories: [Devlog, Blogging]
 tags: [SEO, 서치콘솔, 색인, 다국어, 블로그운영, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_search-console-index-gap/cover.png
+  path: /assets/img/20261026_search-console-index-gap/cover.jpg
 alt_url: /posts/search-console-index-gap/
 ---
 

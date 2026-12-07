@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [허브앱, 앱인토스, 토스, 미니앱, 모노레포, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_hub-shell-devlog/cover.png
+  path: /assets/img/20261026_hub-shell-devlog/cover.jpg
 alt_url: /posts/hub-shell-devlog/
 ---
 

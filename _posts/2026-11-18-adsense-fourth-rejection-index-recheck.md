@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [애드센스, 서치콘솔, 색인, SEO, 블로그운영, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_adsense-fourth-rejection-index-recheck/cover.png
+  path: /assets/img/20261118_adsense-fourth-rejection-index-recheck/cover.jpg
 alt_url: /posts/adsense-fourth-rejection-index-recheck/
 ---
 

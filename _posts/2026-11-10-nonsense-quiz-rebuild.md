@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [넌센스퀴즈, 말장난, 문제은행, 퀴즈, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261110_nonsense-quiz-rebuild/cover.png
+  path: /assets/img/20261110_nonsense-quiz-rebuild/cover.jpg
 alt_url: /posts/nonsense-quiz-rebuild/
 ---
 

@@ -2,7 +2,7 @@
 title: Castle Topple 3D Siege Mode — Tap the Castle, the Cannon Fires There
 description: "Castle Topple 1.2.0 adds a 3D Siege mode. Ten brick castles built with three.js and cannon-es, tap-to-fire controls, a separate 3D bundle that keeps the 2D first load fast, and how a planned standalone app became a mode"
 image:
-  path: /assets/img/20261110_castle-topple-3d/cover.png
+  path: /assets/img/20261110_castle-topple-3d/cover.jpg
   alt: Castle Topple 3D Siege mode cover
 date: 2026-11-10 23:16:00 +0900
 categories: [Devlog, Game]

@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 허브앱, 디버깅, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_hub-launch-day-bugs/cover.png
+  path: /assets/img/20261026_hub-launch-day-bugs/cover.jpg
 alt_url: /posts/hub-launch-day-bugs/
 ---
 

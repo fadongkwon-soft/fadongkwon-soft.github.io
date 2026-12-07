@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 푸시알림, 스마트메시지, 허브앱, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_toss-hub-inherited-push/cover.png
+  path: /assets/img/20261118_toss-hub-inherited-push/cover.jpg
   alt: 허브로 바꾼 앱이 옛 앱의 알림 문구를 물려받았다
 alt_url: /posts/toss-hub-inherited-push/
 ---

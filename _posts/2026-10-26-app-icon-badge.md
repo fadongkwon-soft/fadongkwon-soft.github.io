@@ -6,7 +6,7 @@ categories: [Devlog, Design]
 tags: [앱아이콘, 브랜딩, 디자인규격, 구글플레이, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261026_app-icon-badge/cover.png
+  path: /assets/img/20261026_app-icon-badge/cover.jpg
 alt_url: /posts/app-icon-badge/
 ---
 

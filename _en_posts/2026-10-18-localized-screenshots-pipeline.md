@@ -2,7 +2,7 @@
 title: 27 Languages Were Inheriting the English Screenshots — The Pipeline That Shot and Uploaded 43 Japanese Screenshots
 description: Google Play shows the default-language screenshots for any locale without its own. Our games support nine languages in-app, but screenshots existed only in English and Korean. This covers the browser automation that switches locale per shot, automatic checks for leftover Korean text and clipped labels, re-shooting 22 games after a 360px clipping fix, and uploading 43 Japanese sets through the API
 image:
-  path: /assets/img/20261018_localized-screenshots-pipeline/cover.png
+  path: /assets/img/20261018_localized-screenshots-pipeline/cover.jpg
   alt: Localized screenshot pipeline for Google Play
 date: 2026-10-18 10:00:00 +0900
 categories: [Devlog, Automation]

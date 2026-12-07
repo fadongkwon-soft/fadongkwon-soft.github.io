@@ -7,7 +7,7 @@ tags: [구글플레이, ASO, 일본, 현지화, 미니게임, 1인개발자, 개
 pin: false
 alt_url: /posts/japan-store-listing-rewrite/
 image:
-  path: /assets/img/20261018_japan-store-listing-rewrite/cover.png
+  path: /assets/img/20261018_japan-store-listing-rewrite/cover.jpg
 ---
 
 9월에 플레이 등록정보를 29개 언어로 넓혔을 때, 일본어는 영어 설명을 그대로 옮긴 수준이었습니다. 틀린 말은 아니지만 일본 사람이 검색하는 말이 아니었습니다. 일본은 캐주얼 게임 사용자당 매출이 가장 높은 시장인데 등록만 해 두고 손대지 않은 자산이었습니다.

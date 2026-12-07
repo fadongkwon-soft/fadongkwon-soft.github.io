@@ -2,7 +2,7 @@
 title: Fifteen New Apps on Google Play in One Day — the Weekly App-Creation Limit Is a 7-Day Rolling Window, and It Stops You at Number 16
 description: On October 23 the Play Console answered my sixteenth new-app request with "You have reached the weekly limit for creating new apps," and every retry for five days hit the same wall. The guess that it was a 7-day rolling window rather than a calendar week proved right on October 30, when I created fifteen apps and pushed declarations, store listings and AABs through to review in a day. All fifteen were live two days later. Here is how a single hidden frame drove the console, why the AABs had to be rebuilt right before submission, the three days the site stopped deploying, and the recipe that cut AdMob store linking to fifteen seconds per app
 image:
-  path: /assets/img/20261103_play-fifteen-apps-one-day/cover.png
+  path: /assets/img/20261103_play-fifteen-apps-one-day/cover.jpg
   alt: Creating fifteen new Google Play apps in one day
 date: 2026-11-03 22:02:00 +0900
 categories: [Devlog, Platform]

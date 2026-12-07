@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 토스, 분석, 이벤트로그, 자바스크립트, 성장프로그램, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_toss-analytics-params-lost/cover.png
+  path: /assets/img/20261118_toss-analytics-params-lost/cover.jpg
 alt_url: /posts/toss-analytics-params-lost/
 ---
 

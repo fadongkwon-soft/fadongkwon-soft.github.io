@@ -2,7 +2,7 @@
 title: "Wiring Unity LevelPlay Into Our Revenue Ledger and Bypassing Toss Report Timeouts"
 description: "How we added Unity LevelPlay v6 reporting with daily USD-to-KRW FX caching to our local ledger, and switched Toss IAA collection to per-app queries with rate-limit backoff after workspace-wide reports started timing out."
 image:
-  path: /assets/img/20261126_ledger-levelplay-and-toss-workaround/cover.png
+  path: /assets/img/20261126_ledger-levelplay-and-toss-workaround/cover.jpg
   alt: "Revenue ledger LevelPlay API and Toss per-app collector"
 date: 2026-11-26 01:28:00 +0900
 categories: [Devlog, Retrospective]

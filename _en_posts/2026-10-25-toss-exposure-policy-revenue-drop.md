@@ -2,7 +2,7 @@
 title: Ad Revenue Keeps Falling After the Apps in Toss Exposure Overhaul — What Dropped Was One App's "All Tab" New Users
 description: Around October 22, when Apps in Toss split exposure into released, recommended and boosted tiers, my Toss ad revenue fell to about 60 percent of its peak week. Breaking the ledger down across 46 apps, most of the drop came from a single app, and inside it, from new users arriving through the All tab. Here is what fell, what stayed flat, and what I am changing
 image:
-  path: /assets/img/20261025_toss-exposure-policy-revenue-drop/cover.png
+  path: /assets/img/20261025_toss-exposure-policy-revenue-drop/cover.jpg
   alt: Toss ad revenue decline after the exposure policy change
 date: 2026-10-25 10:30:00 +0900
 categories: [Devlog, Platform]

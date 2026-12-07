@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [광고정책, 배너, 무효트래픽, 안드로이드, 대량배포, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261126_banner-hide-and-mass-rerelease/cover.png
+  path: /assets/img/20261126_banner-hide-and-mass-rerelease/cover.jpg
 alt_url: /posts/banner-hide-and-mass-rerelease/
 ---
 

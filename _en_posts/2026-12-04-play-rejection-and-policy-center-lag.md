@@ -5,7 +5,7 @@ date: 2026-12-04 01:10:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261204_play-rejection-and-policy-center-lag/cover.png
+  path: /assets/img/20261204_play-rejection-and-policy-center-lag/cover.jpg
   alt: Summary cover for Google Play repeated rejections and Policy Center lag
 permalink: /posts/play-rejection-and-policy-center-lag/
 alt_url: /ko/posts/play-rejection-and-policy-center-lag/

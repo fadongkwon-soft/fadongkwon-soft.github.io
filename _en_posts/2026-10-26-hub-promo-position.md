@@ -2,7 +2,7 @@
 title: I Moved One Coordinate Instead of Rebuilding 43 Apps — Getting the Hubs into "You Might Also Like"
 description: My apps introduce each other through a "You might also like" list at the bottom of the screen. I wrote a rule that puts the hubs at the top, but the 43 standalone apps already live on Apps in Toss predate it and need a rebuild to pick it up. Instead I moved only the hubs' place on the one-dimensional similarity coordinate every app carries, to the middle of the apps each hub contains. In simulation the number of apps whose own hub lands in the nearest five slots rose from 13 to 19 of 38, and the limit showed too, since one point cannot cover a widely spread group
 image:
-  path: /assets/img/20261026_hub-promo-position/cover.png
+  path: /assets/img/20261026_hub-promo-position/cover.jpg
   alt: Moving hub positions on the similarity coordinate instead of rebuilding apps
 date: 2026-10-26 22:31:00 +0900
 categories: [Devlog, Automation]

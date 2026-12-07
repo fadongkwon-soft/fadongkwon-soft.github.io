@@ -7,7 +7,7 @@ tags: [웹게임, 포털, 미니게임, 1인개발자, 개발일지]
 pin: false
 alt_url: /posts/crazygames-stop/
 image:
-  path: /assets/img/20261017_crazygames-stop/cover.png
+  path: /assets/img/20261017_crazygames-stop/cover.jpg
 ---
 
 [재도전기](/ko/posts/crazygames-siege-king/)를 올린 지 하루도 안 돼 결과가 나왔습니다. **넷 다 반려입니다.** 이 글이 CrazyGames 이야기의 마지막 글입니다.

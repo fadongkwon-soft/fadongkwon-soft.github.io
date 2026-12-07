@@ -2,7 +2,7 @@
 title: Syncing a Local HTML Checklist With a JSON File, No Server — Letting a Human and an AI Write the Same File With the File System Access API
 description: My execution checklist is a single HTML page opened over file://. For an AI agent to read and write the same checks and notes as the browser, I needed shared storage. The local server I started with had to be kept running, so I replaced it with the File System Access API, storing a JSON file handle in IndexedDB and writing changes straight to the file. Also covered are Chrome re-asking for permission on every load and how the first click now requests it
 image:
-  path: /assets/img/20261019_local-checklist-file-sync/cover.png
+  path: /assets/img/20261019_local-checklist-file-sync/cover.jpg
   alt: Syncing a local HTML checklist with a JSON file through the File System Access API
 date: 2026-10-19 09:30:00 +0900
 categories: [Devlog, Automation]

@@ -7,7 +7,7 @@ tags: [구글플레이, ASO, 자동화, 미니게임, 1인개발자, 개발일�
 pin: false
 alt_url: /posts/play-store-tags-53-apps/
 image:
-  path: /assets/img/20261017_play-store-tags-53-apps/cover.png
+  path: /assets/img/20261017_play-store-tags-53-apps/cover.jpg
 ---
 
 10월 3일에 플레이 스토어 페이지를 다른 앱과 나란히 놓고 봤을 때 눈에 띈 게 하나 있었습니다. 유명 스도쿠 앱 페이지에는 "퍼즐·논리·스도쿠·캐주얼·싱글플레이·오프라인" 같은 칩이 줄줄이 붙어 있는데, 우리 스도쿠는 "퍼즐" 하나뿐이었습니다. 확인한 앱 7개가 전부 카테고리 칩만 있었습니다.

@@ -5,7 +5,7 @@ date: 2026-12-04 00:10:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261204_toss-organic-500-and-5won-promo/cover.png
+  path: /assets/img/20261204_toss-organic-500-and-5won-promo/cover.jpg
   alt: Summary cover for Toss 500 organic visitor policy and 5-KRW promotion transition
 permalink: /posts/toss-organic-500-and-5won-promo/
 alt_url: /ko/posts/toss-organic-500-and-5won-promo/

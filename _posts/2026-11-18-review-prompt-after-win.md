@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 토스, 인앱리뷰, 오목, 성장프로그램, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_review-prompt-after-win/cover.png
+  path: /assets/img/20261118_review-prompt-after-win/cover.jpg
   alt: 1점 후기가 갑자기 늘었다 — 별점 창은 이긴 판 뒤에만
 alt_url: /posts/review-prompt-after-win/
 ---

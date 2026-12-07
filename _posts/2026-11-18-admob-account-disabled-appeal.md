@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [애드몹, 무효트래픽, 광고정책, 이의신청, 안드로이드, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_admob-account-disabled-appeal/cover.png
+  path: /assets/img/20261118_admob-account-disabled-appeal/cover.jpg
 alt_url: /posts/admob-account-disabled-appeal/
 ---
 

@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [애드몹, 애드센스, 무효트래픽, 광고정책, 이의신청, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261119_google-ads-appeal-rejected/cover.png
+  path: /assets/img/20261119_google-ads-appeal-rejected/cover.jpg
 alt_url: /posts/google-ads-appeal-rejected/
 ---
 

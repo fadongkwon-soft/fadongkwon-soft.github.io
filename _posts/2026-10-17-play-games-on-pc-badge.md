@@ -7,7 +7,7 @@ tags: [구글플레이, PC게임, 에뮬레이터, 미니게임, 1인개발자, 
 pin: false
 alt_url: /posts/play-games-on-pc-badge/
 image:
-  path: /assets/img/20261017_play-games-on-pc-badge/cover.png
+  path: /assets/img/20261017_play-games-on-pc-badge/cover.jpg
 ---
 
 무료 게임은 따로 신청하지 않아도 **PC용 Google Play 게임**에 올라갑니다. 다만 검토를 받지 않은 게임은 "미검증" 상태라 PC 앱 안에서 검색해야만 나옵니다. 둘러보기 목록과 스토어 페이지에 보이려면 **"플레이 가능" 배지**를 받아야 하고, 그러려면 개발자가 먼저 PC 에뮬레이터에서 요건을 확인한 뒤 신청 양식을 내야 합니다.

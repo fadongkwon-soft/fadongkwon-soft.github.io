@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 미니앱, 인앱광고, 프로모션, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261204_toss-organic-500-and-5won-promo/cover.png
+  path: /assets/img/20261204_toss-organic-500-and-5won-promo/cover.jpg
   alt: 토스 자연 유입 500명 조건과 5원 프로모션 전환기 요약 커버
 alt_url: /posts/toss-organic-500-and-5won-promo/
 ---

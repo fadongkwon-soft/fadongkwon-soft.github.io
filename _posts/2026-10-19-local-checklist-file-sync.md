@@ -7,7 +7,7 @@ tags: [웹, 자바스크립트, 자동화, 생산성, 1인개발자, 개발일�
 pin: false
 alt_url: /posts/local-checklist-file-sync/
 image:
-  path: /assets/img/20261019_local-checklist-file-sync/cover.png
+  path: /assets/img/20261019_local-checklist-file-sync/cover.jpg
 ---
 
 앱 출시 작업을 관리하는 실행 체크리스트가 있습니다. 99개 항목이 들어 있는 HTML 파일 한 장이고, 브라우저 즐겨찾기에서 `file:///` 주소로 엽니다. 서버도 빌드도 없습니다.

@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 tags: [수익, 앱인토스, 허브앱, 자동화, 데이터, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261118_ledger-double-count-after-rename/cover.png
+  path: /assets/img/20261118_ledger-double-count-after-rename/cover.jpg
 alt_url: /posts/ledger-double-count-after-rename/
 ---
 

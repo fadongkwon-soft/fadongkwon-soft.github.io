@@ -7,7 +7,7 @@ tags: [웹게임, 포털, 미니게임, 1인개발자, 개발일지]
 pin: false
 alt_url: /posts/crazygames-siege-king/
 image:
-  path: /assets/img/20261017_crazygames-siege-king/cover.png
+  path: /assets/img/20261017_crazygames-siege-king/cover.jpg
 ---
 
 10월 10일에 웹 게임 포털 CrazyGames에 미니게임 3개를 냈습니다. 하늘 점프, 벽돌깨기, 오목이었습니다. **셋 다 같은 날 반려됐습니다.** 그 경위는 [앞선 글](/ko/posts/crazygames-rejection/)에 적었고, 그 뒤 엿새 동안 무엇을 어떻게 바꿔서 다시 냈는지, 이 글에 적습니다.
