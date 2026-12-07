@@ -2283,6 +2283,13 @@ if(!DATA.questions.length){
 
   window.interstitialReady = function(){ return true; };
   window.adShowAwait = function(){ return showWebDemoGate(); };
+  window.gateAd = function(then){
+    if (typeof window.ticketLeft === "function" && window.ticketLeft() > 0) {
+      then();
+      return;
+    }
+    showWebDemoGate();
+  };
 })();
 </script>
 </body>
