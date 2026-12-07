@@ -194,8 +194,28 @@
       display: none;
     }
     #sidebar .sidebar-bottom .btn-group,
+    #sidebar .sidebar-bottom #mode-toggle,
     #sidebar .sidebar-bottom a {
       margin: 0 !important;
+    }
+    #sidebar .sidebar-bottom #mode-toggle,
+    #sidebar .sidebar-bottom .sidebar-icon-row > a {
+      width: 1.75rem;
+      height: 1.75rem;
+      padding: 0 !important;
+      border: 0;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--sidebar-btn-color) !important;
+      background-color: var(--sidebar-btn-bg);
+      box-shadow: var(--sidebar-border-color) 0 0 0 1px;
+    }
+    #sidebar .sidebar-bottom #mode-toggle:hover,
+    #sidebar .sidebar-bottom .sidebar-icon-row > a:hover {
+      color: var(--sidebar-active-color) !important;
+      background-color: var(--sidebar-hover-bg);
     }
     /* 화면에서만 숨고 낭독기는 읽는 안내 문구.
        user-select: none 은 낭독기에 영향이 없고, 본문을 복사할 때
