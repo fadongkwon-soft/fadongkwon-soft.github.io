@@ -141,126 +141,109 @@
 
   <!-- 한/영 언어 스위처는 topbar.html(우상단)로 이동함(2026-08-30) -->
 
-  <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
-    {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
-      {%- capture icon_system -%}
-        <i class="fa-solid fa-display" data-theme-mode="system"></i>
-      {%- endcapture -%}
+  <div class="sidebar-bottom d-flex flex-column align-items-start w-100">
+    <div class="sidebar-icon-row">
+      {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
+        {%- capture icon_system -%}
+          <i class="fa-solid fa-display" data-theme-mode="system"></i>
+        {%- endcapture -%}
 
-      {%- capture icon_light -%}
-        <i class="fa-regular fa-sun" data-theme-mode="light"></i>
-      {%- endcapture -%}
+        {%- capture icon_light -%}
+          <i class="fa-regular fa-sun" data-theme-mode="light"></i>
+        {%- endcapture -%}
 
-      {%- capture icon_dark -%}
-        <i class="fa-regular fa-moon" data-theme-mode="dark"></i>
-      {%- endcapture -%}
+        {%- capture icon_dark -%}
+          <i class="fa-regular fa-moon" data-theme-mode="dark"></i>
+        {%- endcapture -%}
 
-      <div class="btn-group dropup">
-        <button
-          type="button"
-          class="btn btn-link nav-link"
-          aria-label="Switch Mode"
-          id="mode-toggle"
-          data-bs-toggle="dropdown"
-        >
-          {{- icon_light -}}
-          {{- icon_dark -}}
-          {{- icon_system -}}
-        </button>
-        <ul class="dropdown-menu rounded-3 mb-1 p-1">
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="light">
-              {{- icon_light -}}
-              {{- site.data.locales[lang].theme.light -}}
-            </button>
-          </li>
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="dark">
-              {{- icon_dark -}}
-              {{- site.data.locales[lang].theme.dark -}}
-            </button>
-          </li>
-          <li>
-            <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="system">
-              {{- icon_system -}}
-              {{- site.data.locales[lang].theme.system -}}
-            </button>
-          </li>
-        </ul>
-      </div>
+        <div class="btn-group dropup">
+          <button
+            type="button"
+            class="btn btn-link nav-link"
+            aria-label="Switch Mode"
+            id="mode-toggle"
+            data-bs-toggle="dropdown"
+          >
+            {{- icon_light -}}
+            {{- icon_dark -}}
+            {{- icon_system -}}
+          </button>
+          <ul class="dropdown-menu rounded-3 mb-1 p-1">
+            <li>
+              <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="light">
+                {{- icon_light -}}
+                {{- site.data.locales[lang].theme.light -}}
+              </button>
+            </li>
+            <li>
+              <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="dark">
+                {{- icon_dark -}}
+                {{- site.data.locales[lang].theme.dark -}}
+              </button>
+            </li>
+            <li>
+              <button class="dropdown-item d-flex align-items-center" type="button" data-theme-mode="system">
+                {{- icon_system -}}
+                {{- site.data.locales[lang].theme.system -}}
+              </button>
+            </li>
+          </ul>
+        </div>
+      {% endunless %}
 
-      {% if site.data.contact.size > 0 %}
-        <span class="icon-border"></span>
-      {% endif %}
-    {% endunless %}
+      {% for entry in site.data.contact %}
+        {% unless entry.group == 'util' %}{% continue %}{% endunless %}
+        {%- assign url = null -%}
+        {% case entry.type %}
+          {% when 'github', 'twitter' %}
+            {%- unless site[entry.type].username -%}{%- continue -%}{%- endunless -%}
+            {%- capture url -%}https://{{ entry.type }}.com/{{ site[entry.type].username }}{%- endcapture -%}
+          {% when 'email' %}
+            {%- unless site.social.email -%}{%- continue -%}{%- endunless -%}
+            {%- assign email = site.social.email | split: '@' -%}
+            {%- capture url -%}javascript:void(location.href = 'mailto:' + ['{{ email[0] }}','{{ email[1] }}'].join('@')){%- endcapture -%}
+          {% when 'rss' %}
+            {% assign url = '/feed.xml' | relative_url %}
+          {% else %}
+            {% assign url = entry.url %}
+        {% endcase %}
+        {% if url %}
+          <a
+            href="{{ url }}"
+            aria-label="{{ entry.type }}"
+            title="{{ entry.type | capitalize }}"
+            {% unless entry.noblank %}target="_blank" rel="noopener noreferrer"{% endunless %}
+          >
+            <i class="{{ entry.icon }}"></i>
+          </a>
+        {% endif %}
+      {% endfor %}
 
-    {% for entry in site.data.contact %}
-      {%- assign url = null -%}
+      {%- if cur_lang == 'en' -%}
+        {%- assign privacy_label = 'Privacy policy' -%}
+      {%- else -%}
+        {%- assign privacy_label = '개인정보처리방침' -%}
+      {%- endif -%}
+      <a href="{{ privacy_url | relative_url }}" aria-label="{{ privacy_label }}" title="{{ privacy_label }}">
+        <i class="fas fa-user-shield"></i>
+      </a>
+    </div>
 
-      {% case entry.type %}
-        {% when 'github', 'twitter' %}
-          {%- unless site[entry.type].username -%}
-            {%- continue -%}
-          {%- endunless -%}
-          {%- capture url -%}
-            https://{{ entry.type }}.com/{{ site[entry.type].username }}
-          {%- endcapture -%}
-        {% when 'email' %}
-          {%- unless site.social.email -%}
-            {%- continue -%}
-          {%- endunless -%}
-          {%- assign email = site.social.email | split: '@' -%}
-          {%- capture url -%}
-            javascript:void(location.href = 'mailto:' + ['{{ email[0] }}','{{ email[1] }}'].join('@'))
-          {%- endcapture -%}
-        {% when 'rss' %}
-          {% assign url = '/feed.xml' | relative_url %}
-        {% else %}
-          {% assign url = entry.url %}
-      {% endcase %}
-
-      {% if url %}
-        <a
-          href="{{ url }}"
-          aria-label="{{ entry.type }}"
-          {% assign link_types = '' %}
-
-          {% unless entry.noblank %}
-            target="_blank"
-            {% assign link_types = 'noopener noreferrer' %}
-          {% endunless %}
-
-          {% if entry.type == 'mastodon' %}
-            {% assign link_types = link_types | append: ' me' | strip %}
-          {% endif %}
-
-          {% unless link_types == empty %}
-            rel="{{ link_types }}"
-          {% endunless %}
-        >
-          <i class="{{ entry.icon }}"></i>
-        </a>
-      {% endif %}
-    {% endfor %}
-
-    {%- comment -%}
-      개인정보처리방침은 하단 아이콘 줄에 둔다(사용자 결정, 2026-09-11).
-      메뉴에 두면 상용구가 한 줄을 차지하고, 하단에 작은 글자 링크로 떼면 혼자
-      떨어져 나와 어색했다. 이 줄은 이미 유틸리티 아이콘 줄이라 겉돌지 않는다.
-      _data/contact.yml 이 아니라 여기 직접 적는다 — 연락 수단이 아니기 때문이다.
-      ⚠️ 목적지는 언어별로 갈라야 한다. 영문 privacy 페이지가 없던 동안 영어
-         방문자가 한국어 페이지로 넘어가면서 사이드바 전체가 한국어 URL 로 바뀌고,
-         그 페이지엔 alt_url 이 없어 스위처도 안 떠서 되돌아올 길이 없었다(2026-09-11).
-      같은 탭에서 열어야 하므로 target 을 붙이지 않는다.
-    {%- endcomment -%}
-    {%- if cur_lang == 'en' -%}
-      {%- assign privacy_label = 'Privacy policy' -%}
-    {%- else -%}
-      {%- assign privacy_label = '개인정보처리방침' -%}
-    {%- endif -%}
-    <a href="{{ privacy_url | relative_url }}" aria-label="{{ privacy_label }}" title="{{ privacy_label }}">
-      <i class="fas fa-user-shield"></i>
-    </a>
+    <div class="sidebar-icon-row">
+      {% for entry in site.data.contact %}
+        {% unless entry.group == 'sns' %}{% continue %}{% endunless %}
+        {% if entry.url %}
+          <a
+            href="{{ entry.url }}"
+            aria-label="{{ entry.type }}"
+            title="{{ entry.type | capitalize }}"
+            {% unless entry.noblank %}target="_blank" rel="noopener noreferrer"{% endunless %}
+          >
+            <i class="{{ entry.icon }}"></i>
+          </a>
+        {% endif %}
+      {% endfor %}
+    </div>
   </div>
   <!-- .sidebar-bottom -->
 </aside>

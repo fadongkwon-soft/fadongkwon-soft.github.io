@@ -1,34 +1,40 @@
 #  The contact options.
 
+# 윗줄: 사이트·유틸리티 (테마 토글 + GitHub + Email + RSS + 개인정보처리방침)
 - type: github
+  group: util
   icon: "fab fa-github"
 
-# - type: twitter
-#  icon: "fa-brands fa-x-twitter"
-
 - type: email
+  group: util
   icon: "fas fa-envelope"
   noblank: true # open link in current tab
 
+- type: rss
+  group: util
+  icon: "fas fa-rss"
+  noblank: true
+
+# 아랫줄: SNS 채널
 - type: instagram
+  group: sns
   icon: "fab fa-instagram" # icons powered by <https://fontawesome.com/>
-  url: "https://www.instagram.com/fadongkwon.soft/" # Fill with your Instagram homepage
+  url: "https://www.instagram.com/fadongkwon.soft/"
 
 - type: threads
+  group: sns
   icon: "fa-brands fa-threads"
   url: "https://www.threads.com/@fadongkwon.soft"
 
 - type: x
+  group: sns
   icon: "fa-brands fa-x-twitter"
   url: "https://x.com/FadongkwonSoft"
 
 - type: tiktok
+  group: sns
   icon: "fa-brands fa-tiktok"
   url: "https://www.tiktok.com/@fadongkwon.com"
-
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: linkedin

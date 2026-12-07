@@ -176,25 +176,26 @@
       border-top: 1px solid var(--text-muted-color);
       opacity: 0.22;
     }
-    /* 하단 아이콘 줄에 privacy 를 넣으면 6개(테마 토글 + 링크 5개)가 되어
-       260px 폭에서 두 줄로 넘어간다. 데스크톱 실사용 폭은 200px(패딩 44+16)인데
-       기존 배치 합계가 이미 241px 이었다. 버튼 크기(1.75rem)는 그대로 두고 폭을 만든다.
-         ① 오른쪽 패딩 제거 → 실사용 216px (왼쪽 44px 는 그대로 — 위 메뉴와 시작선 유지)
-         ② 토글과 링크 사이 장식 구분선 제거 (약 22px 회수)
-         ③ 아이콘 간격 1rem -> 0.5rem, 토글 뒤에도 같은 간격
-       합계 208px / 216px — 8px 여유. 선택자는 테마와 동일하게 쓰고 뒤에 와서 이긴다.
-       ⚠️ 여유 없이 딱 맞추면(200/200) 폰트·확대 배율에 따라 다시 줄바꿈된다. */
+    /* 하단 아이콘 영역을 윗줄(유틸리티 5개: 테마·GitHub·Email·RSS·Privacy)과
+       아랫줄(SNS 4개: Instagram·Threads·X·TikTok) 두 줄로 분리하고,
+       열 간격을 동일(0.55rem)하게 맞춰 세로 열이 칼같이 정렬되도록 한다. */
     #sidebar .sidebar-bottom {
       padding-right: 0;
+      flex-direction: column;
+      align-items: flex-start !important;
+      gap: 0.55rem;
+    }
+    #sidebar .sidebar-bottom .sidebar-icon-row {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
     }
     #sidebar .sidebar-bottom .icon-border {
       display: none;
     }
-    #sidebar .sidebar-bottom .btn-group {
-      margin-right: 0.5rem;
-    }
-    #sidebar .sidebar-bottom > a:not(:last-child) {
-      margin-right: 0.5rem;
+    #sidebar .sidebar-bottom .btn-group,
+    #sidebar .sidebar-bottom a {
+      margin: 0 !important;
     }
     /* 화면에서만 숨고 낭독기는 읽는 안내 문구.
        user-select: none 은 낭독기에 영향이 없고, 본문을 복사할 때
