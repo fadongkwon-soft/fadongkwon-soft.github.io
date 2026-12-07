@@ -14,6 +14,18 @@
   icon: "fab fa-instagram" # icons powered by <https://fontawesome.com/>
   url: "https://www.instagram.com/fadongkwon.soft/" # Fill with your Instagram homepage
 
+- type: threads
+  icon: "fa-brands fa-threads"
+  url: "https://www.threads.com/@fadongkwon.soft"
+
+- type: x
+  icon: "fa-brands fa-x-twitter"
+  url: "https://x.com/FadongkwonSoft"
+
+- type: tiktok
+  icon: "fa-brands fa-tiktok"
+  url: "https://www.tiktok.com/@fadongkwon.com"
+
 - type: rss
   icon: "fas fa-rss"
   noblank: true
