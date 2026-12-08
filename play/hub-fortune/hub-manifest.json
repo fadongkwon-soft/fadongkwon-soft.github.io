@@ -1,8 +1,13 @@
 {
   "hub": "fortune",
-  "builtAt": "2026-12-06T15:26:06.303Z",
+  "builtAt": "2026-12-08T14:51:06.472Z",
   "bridge": false,
   "pages": [
+    {
+      "page": "face-fortune",
+      "game": "face-fortune",
+      "mode": "production"
+    },
     {
       "page": "tarot",
       "game": "tarot",

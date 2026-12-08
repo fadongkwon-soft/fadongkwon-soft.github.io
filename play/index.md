@@ -806,6 +806,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Your daily flow in a single card</p>
     <a class="play-btn" href="/play/tarot/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="fortune" data-q="face-fortune ai 관상 손금 ai face palm reading on-device face and palm fortune fortune">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/face-fortune/" target="_blank" rel="noopener"><img src="/app-icons/face-fortune.png" alt="AI Face & Palm Reading"></a>
+      <div class="play-title-wrap">
+        <b>AI Face & Palm Reading</b>
+        <span class="play-badge badge-topic">Fortune</span>
+      </div>
+    </div>
+    <p class="play-desc">On-device face and palm fortune from a single photo</p>
+    <a class="play-btn" href="/play/face-fortune/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card" data-topic="fortune" data-q="zodiac-pet 띠 운세 펫 zodiac pet your zodiac pet shows a daily fortune card fortune">
     <div class="play-head">
       <a class="play-thumb" href="/play/zodiac-pet/" target="_blank" rel="noopener"><img src="/app-icons/zodiac-pet.png" alt="Zodiac Pet"></a>

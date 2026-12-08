@@ -804,6 +804,17 @@ alt_url: /play/
     <p class="play-desc">카드 한 장으로 보는 오늘의 흐름</p>
     <a class="play-btn" href="/play/tarot/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="fortune" data-q="face-fortune ai 관상 손금 ai face palm reading 사진 한 장으로 보는 전통 관상과 손금 이야기 운세·로또">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/face-fortune/" target="_blank" rel="noopener"><img src="/app-icons/face-fortune.png" alt="AI 관상 · 손금"></a>
+      <div class="play-title-wrap">
+        <b>AI 관상 · 손금</b>
+        <span class="play-badge badge-topic">운세·로또</span>
+      </div>
+    </div>
+    <p class="play-desc">사진 한 장으로 보는 전통 관상과 손금 이야기</p>
+    <a class="play-btn" href="/play/face-fortune/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card" data-topic="fortune" data-q="zodiac-pet 띠 운세 펫 zodiac pet 내 띠 펫이 매일 운세 카드를 보여 줘요 운세·로또">
     <div class="play-head">
       <a class="play-thumb" href="/play/zodiac-pet/" target="_blank" rel="noopener"><img src="/app-icons/zodiac-pet.png" alt="띠 운세 펫"></a>
