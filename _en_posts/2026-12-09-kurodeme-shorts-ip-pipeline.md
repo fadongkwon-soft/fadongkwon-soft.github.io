@@ -1,7 +1,7 @@
 ---
 title: "Building the Kurodeme 4-Goldfish Shorts Pipeline: Character IP to Bilingual Episode 1"
 description: "How I defined a consistent 4-character Black Moor goldfish IP with a style bible, built an automated bilingual assembly pipeline, and published Episode 1 across Korean and English YouTube Shorts and social channels."
-date: 2026-12-09 09:00:00 +0900
+date: 2026-12-09 23:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
