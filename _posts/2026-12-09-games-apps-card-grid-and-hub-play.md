@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [웹플레이, UI, SEO, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_games-apps-card-grid-and-hub-play/cover.png
+  path: /assets/img/20261209_games-apps-card-grid-and-hub-play/cover.jpg
   alt: 게임·앱 카드 그리드 개편 및 14개 허브 중심 웹 플레이 정리 요약 커버
 alt_url: /posts/games-apps-card-grid-and-hub-play/
 ---

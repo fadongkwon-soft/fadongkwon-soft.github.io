@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [웹플레이, UI, 게임개발, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_web-play-desktop-keyboard-and-scroll/cover.png
+  path: /assets/img/20261209_web-play-desktop-keyboard-and-scroll/cover.jpg
   alt: 웹 플레이 데스크톱 키보드 조작 및 중첩 스크롤 제거 요약 커버
 alt_url: /posts/web-play-desktop-keyboard-and-scroll/
 ---

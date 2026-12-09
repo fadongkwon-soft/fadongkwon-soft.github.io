@@ -5,7 +5,7 @@ date: 2026-12-09 11:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_blog-57-covers-and-ui-renewal/cover.png
+  path: /assets/img/20261209_blog-57-covers-and-ui-renewal/cover.jpg
   alt: Summary cover for 57 blog cover renewals and sidebar UI redesign
 permalink: /posts/blog-57-covers-and-ui-renewal/
 alt_url: /ko/posts/blog-57-covers-and-ui-renewal/

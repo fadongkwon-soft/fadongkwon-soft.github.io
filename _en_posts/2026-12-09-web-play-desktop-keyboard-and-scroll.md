@@ -5,7 +5,7 @@ date: 2026-12-09 16:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_web-play-desktop-keyboard-and-scroll/cover.png
+  path: /assets/img/20261209_web-play-desktop-keyboard-and-scroll/cover.jpg
   alt: Summary cover for desktop keyboard controls and nested scroll fixes in web play
 permalink: /posts/web-play-desktop-keyboard-and-scroll/
 alt_url: /ko/posts/web-play-desktop-keyboard-and-scroll/

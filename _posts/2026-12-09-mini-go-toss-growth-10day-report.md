@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 tags: [앱인토스, 토스, 프로모션, 애널리틱스, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_mini-go-toss-growth-10day-report/cover.png
+  path: /assets/img/20261209_mini-go-toss-growth-10day-report/cover.jpg
   alt: 미니 바둑 토스 그로스 5원 프로모션 10일 실전 데이터 리포트 요약 커버
 alt_url: /posts/mini-go-toss-growth-10day-report/
 ---

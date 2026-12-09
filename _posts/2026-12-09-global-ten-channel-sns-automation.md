@@ -6,7 +6,7 @@ categories: [Automation, Engineering]
 tags: [자동화, 마케팅, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_global-ten-channel-sns-automation/cover.png
+  path: /assets/img/20261209_global-ten-channel-sns-automation/cover.jpg
   alt: 한/영 10개 SNS 채널 동시 운영 및 6개국어 자막 자동 업로드 요약 커버
 alt_url: /posts/global-ten-channel-sns-automation/
 ---

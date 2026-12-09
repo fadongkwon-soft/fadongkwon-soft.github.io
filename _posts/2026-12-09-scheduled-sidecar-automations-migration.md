@@ -6,7 +6,7 @@ categories: [Automation, Engineering]
 tags: [자동화, AI에이전트, 안티그래비티, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_scheduled-sidecar-automations-migration/cover.png
+  path: /assets/img/20261209_scheduled-sidecar-automations-migration/cover.jpg
   alt: 자정 운영 루틴 예약 자동화(Sidecar) 전환 및 코드 관리 요약 커버
 alt_url: /posts/scheduled-sidecar-automations-migration/
 ---

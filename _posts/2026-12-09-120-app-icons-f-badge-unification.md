@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [UI, 자동화, 앱출시, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_120-app-icons-f-badge-unification/cover.png
+  path: /assets/img/20261209_120-app-icons-f-badge-unification/cover.jpg
   alt: 120개 앱 아이콘 표준 F 로고 배지 통일 요약 커버
 alt_url: /posts/120-app-icons-f-badge-unification/
 ---

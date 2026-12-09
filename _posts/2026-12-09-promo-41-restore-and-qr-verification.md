@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 tags: [앱인토스, 토스, 프로모션, 자동화, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_promo-41-restore-and-qr-verification/cover.png
+  path: /assets/img/20261209_promo-41-restore-and-qr-verification/cover.jpg
   alt: 1원 프로모션 41종 복구 및 폰 테스트 QR 일괄 검증 요약 커버
 alt_url: /posts/promo-41-restore-and-qr-verification/
 ---

@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [구글플레이, 안드로이드, 디버깅, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_pgs-v2-sdk-upgrade-and-init/cover.png
+  path: /assets/img/20261209_pgs-v2-sdk-upgrade-and-init/cover.jpg
   alt: Play 게임즈 서비스 v2 SDK 22.1.0 업그레이드 및 초기화 구조 개선 요약 커버
 alt_url: /posts/pgs-v2-sdk-upgrade-and-init/
 ---

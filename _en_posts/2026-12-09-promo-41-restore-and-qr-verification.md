@@ -5,7 +5,7 @@ date: 2026-12-09 18:00:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261209_promo-41-restore-and-qr-verification/cover.png
+  path: /assets/img/20261209_promo-41-restore-and-qr-verification/cover.jpg
   alt: Summary cover for restoring 41 micro-promotions with QR verification grid
 permalink: /posts/promo-41-restore-and-qr-verification/
 alt_url: /ko/posts/promo-41-restore-and-qr-verification/

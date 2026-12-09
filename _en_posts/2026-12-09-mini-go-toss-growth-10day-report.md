@@ -5,7 +5,7 @@ date: 2026-12-09 17:00:00 +0900
 categories: [Devlog, Retrospective]
 pin: false
 image:
-  path: /assets/img/20261209_mini-go-toss-growth-10day-report/cover.png
+  path: /assets/img/20261209_mini-go-toss-growth-10day-report/cover.jpg
   alt: Summary cover for Mini Go Toss Growth 10-day field report
 permalink: /posts/mini-go-toss-growth-10day-report/
 alt_url: /ko/posts/mini-go-toss-growth-10day-report/

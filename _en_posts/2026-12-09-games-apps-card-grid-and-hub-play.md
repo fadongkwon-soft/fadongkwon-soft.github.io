@@ -5,7 +5,7 @@ date: 2026-12-09 12:00:00 +0900
 categories: [Devlog, Platform]
 pin: false
 image:
-  path: /assets/img/20261209_games-apps-card-grid-and-hub-play/cover.png
+  path: /assets/img/20261209_games-apps-card-grid-and-hub-play/cover.jpg
   alt: Summary cover for Games & Apps card grid redesign and hub-first Web Play
 permalink: /posts/games-apps-card-grid-and-hub-play/
 alt_url: /ko/posts/games-apps-card-grid-and-hub-play/

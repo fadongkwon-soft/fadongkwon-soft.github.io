@@ -5,7 +5,7 @@ date: 2026-12-09 09:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_kurodeme-shorts-ip-pipeline/cover.png
+  path: /assets/img/20261209_kurodeme-shorts-ip-pipeline/cover.jpg
   alt: Summary cover for Kurodeme 4-goldfish shorts production pipeline
 permalink: /posts/kurodeme-shorts-ip-pipeline/
 alt_url: /ko/posts/kurodeme-shorts-ip-pipeline/

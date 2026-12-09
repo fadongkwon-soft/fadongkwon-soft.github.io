@@ -6,7 +6,7 @@ categories: [Devlog, Game]
 tags: [UI, 게임개발, 웹플레이, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_fortune-hub-and-unused-ui-cleanup/cover.png
+  path: /assets/img/20261209_fortune-hub-and-unused-ui-cleanup/cover.jpg
   alt: 운세 허브 인라인 편집·관상 화면 개선·미사용 포인트 UI 정리 요약 커버
 alt_url: /posts/fortune-hub-and-unused-ui-cleanup/
 ---

@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [UI, 지킬, 깃허브페이지, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_blog-57-covers-and-ui-renewal/cover.png
+  path: /assets/img/20261209_blog-57-covers-and-ui-renewal/cover.jpg
   alt: 블로그 커버 57종 리뉴얼 및 사이드바·수상 패널 UI 개편 요약 커버
 alt_url: /posts/blog-57-covers-and-ui-renewal/
 ---

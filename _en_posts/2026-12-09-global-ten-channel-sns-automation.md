@@ -5,7 +5,7 @@ date: 2026-12-09 10:00:00 +0900
 categories: [Automation, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_global-ten-channel-sns-automation/cover.png
+  path: /assets/img/20261209_global-ten-channel-sns-automation/cover.jpg
   alt: Summary cover for 10 bilingual SNS channels and 6-language subtitle automation
 permalink: /posts/global-ten-channel-sns-automation/
 alt_url: /ko/posts/global-ten-channel-sns-automation/

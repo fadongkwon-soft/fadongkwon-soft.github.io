@@ -6,7 +6,7 @@ categories: [Devlog, Engineering]
 tags: [마케팅, 자동화, AI에이전트, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261209_kurodeme-shorts-ip-pipeline/cover.png
+  path: /assets/img/20261209_kurodeme-shorts-ip-pipeline/cover.jpg
   alt: 구로데미 4마리 숏폼 제작 파이프라인 요약 커버
 alt_url: /posts/kurodeme-shorts-ip-pipeline/
 ---

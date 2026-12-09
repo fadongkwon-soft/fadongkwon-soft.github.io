@@ -5,7 +5,7 @@ date: 2026-12-09 15:00:00 +0900
 categories: [Devlog, Game]
 pin: false
 image:
-  path: /assets/img/20261209_fortune-hub-and-unused-ui-cleanup/cover.png
+  path: /assets/img/20261209_fortune-hub-and-unused-ui-cleanup/cover.jpg
   alt: Summary cover for Fortune Hub UX improvements and unused UI cleanup
 permalink: /posts/fortune-hub-and-unused-ui-cleanup/
 alt_url: /ko/posts/fortune-hub-and-unused-ui-cleanup/

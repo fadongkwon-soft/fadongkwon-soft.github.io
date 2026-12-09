@@ -5,7 +5,7 @@ date: 2026-12-09 14:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_pgs-v2-sdk-upgrade-and-init/cover.png
+  path: /assets/img/20261209_pgs-v2-sdk-upgrade-and-init/cover.jpg
   alt: Summary cover for Play Games Services v2 SDK 22.1.0 upgrade
 permalink: /posts/pgs-v2-sdk-upgrade-and-init/
 alt_url: /ko/posts/pgs-v2-sdk-upgrade-and-init/

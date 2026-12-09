@@ -5,7 +5,7 @@ date: 2026-12-09 19:00:00 +0900
 categories: [Automation, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_scheduled-sidecar-automations-migration/cover.png
+  path: /assets/img/20261209_scheduled-sidecar-automations-migration/cover.jpg
   alt: Summary cover for migrating midnight operations to scheduled sidecar automations
 permalink: /posts/scheduled-sidecar-automations-migration/
 alt_url: /ko/posts/scheduled-sidecar-automations-migration/

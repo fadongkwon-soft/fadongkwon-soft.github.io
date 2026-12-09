@@ -5,7 +5,7 @@ date: 2026-12-09 13:00:00 +0900
 categories: [Devlog, Engineering]
 pin: false
 image:
-  path: /assets/img/20261209_120-app-icons-f-badge-unification/cover.png
+  path: /assets/img/20261209_120-app-icons-f-badge-unification/cover.jpg
   alt: Summary cover for unifying 120 app icons with standard F-logo badge
 permalink: /posts/120-app-icons-f-badge-unification/
 alt_url: /ko/posts/120-app-icons-f-badge-unification/
