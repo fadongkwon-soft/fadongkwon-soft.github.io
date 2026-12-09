@@ -5,7 +5,7 @@ date: 2026-09-05 17:00:00 +0900
 categories: [Devlog, Retrospective]
 tags: [한글몬스터, 수학몬스터, 유아교육, 무료앱, 인앱결제, 1인개발자, 개발일지, education]
 image:
-  path: /assets/img/20260905_monsters-free/cover.png
+  path: /assets/img/20260905_monsters-free/cover.jpg
 alt_url: /posts/monsters-go-free/
 ---
 

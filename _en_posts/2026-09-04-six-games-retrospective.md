@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 permalink: /posts/six-games-retrospective/
 alt_url: /ko/posts/six-games-retrospective/
 image:
-  path: /assets/img/20260904_six-games/cover.png
+  path: /assets/img/20260904_six-games/cover.jpg
   alt: Six game icons
 tags: [minigame, apps in toss, solo developer, dev log, typescript]
 ---

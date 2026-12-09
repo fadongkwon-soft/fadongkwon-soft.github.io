@@ -2,7 +2,7 @@
 title: Hangul Monsters and Math Monsters Are Now Completely Free
 description: We removed every in-app purchase from our two kids' learning apps. After a week with zero sales, we decided that an educational app for young children should simply be open to everyone.
 image:
-  path: /assets/img/20260905_monsters-free/cover.png
+  path: /assets/img/20260905_monsters-free/cover.jpg
   alt: Hangul Monsters and Math Monsters are now free
 date: 2026-09-05 17:00:00 +0900
 categories: [Devlog, Retrospective]

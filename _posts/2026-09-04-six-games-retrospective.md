@@ -5,7 +5,7 @@ date: 2026-09-04 23:50:00 +0900
 categories: [Devlog, Retrospective]
 tags: [미니게임, 앱인토스, 구글플레이, 1인개발자, 개발일지, 회고, 퍼즐게임, TypeScript]
 image:
-  path: /assets/img/20260904_six-games/cover.png
+  path: /assets/img/20260904_six-games/cover.jpg
 alt_url: /posts/six-games-retrospective/
 ---
 
