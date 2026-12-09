@@ -23,7 +23,10 @@ Even a tiny drift in badge size or padding stands out in a grid, so I automated 
 
 ## 2. Finishing the last 41 apps and syncing all 120 web icons
 
-After finishing the remaining 41 unbadged titles—including party apps like Juice Spinner and Spin the Bottle—all **120 icons across our website and repo** now share one cohesive identity.
+![Sample grid of app icons unified with the standard F-logo badge](/assets/img/20261209_120-app-icons-f-badge-unification/f-badge-grid.jpg)
+_24 live app icons unified under the standard navy F-logo badge_
+
+After finishing the remaining 41 unbadged titles—including party apps like Juice Spinner and Spin the Bottle—all **120 icons across [Web Play](/play/), [Games](https://fadongkwon.com/games/), and [Apps](https://fadongkwon.com/apps/)** now share one cohesive identity.
 
 - Existing Play Store apps already have their updated launcher mipmaps staged in the Android project, so each app automatically picks up the new icon on its next release build.
 - Every future release now includes the badge step in our launch checklist by default.

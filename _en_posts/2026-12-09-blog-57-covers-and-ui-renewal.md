@@ -16,7 +16,10 @@ As the devlog grew, two visual rough edges stood out on the homepage: dozens of 
 
 ## 1. Renewing 57 blog covers with topic-specific art
 
-I audited 57 existing posts and replaced their covers with distinct illustrations tailored to each article's topic—game physics, platform policy, automation pipelines, and retrospectives.
+![Gallery of renewed topic-specific blog post cover illustrations](/assets/img/20261209_blog-57-covers-and-ui-renewal/cover-gallery.jpg)
+_Examples of renewed topic-specific illustrations across the blog_
+
+I audited 57 existing posts and replaced their covers with distinct illustrations tailored to each article's topic—game physics, platform policy, automation pipelines, and retrospectives. You can browse the refreshed layout live on the [homepage feed](https://fadongkwon.com/).
 
 - Scanning the home feed or archive pages now gives instant visual variety.
 - Social link previews (Open Graph cards) also look sharper when shared across X, Threads, and messaging apps.

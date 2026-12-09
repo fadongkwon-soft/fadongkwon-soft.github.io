@@ -25,7 +25,7 @@ The PGS v2 documentation recommends calling `PlayGamesSdk.initialize(this)` once
 
 Alongside the SDK bump, I simplified the native-to-WebView Play Games bridge so sign-in and leaderboard calls stay clean and predictable.
 
-- **Canary rollout:** Rather than pushing every app blindly, I built and shipped **Sky Jump (1.2.3)** and **Breakout (1.2.4)** to Google Play first to verify sign-in and leaderboard stability in production.
+- **Canary rollout:** Rather than pushing every app blindly, I built and shipped **[Sky Jump](https://fadongkwon.com/play/sky-jump/) (1.2.3)** and **[Breakout](https://fadongkwon.com/play/breakout/) (1.2.4)** to Google Play first to verify sign-in and leaderboard stability in production.
 - Every subsequent Android release from the monorepo now gets PGS v2 22.1.0 out of the box with zero per-app changes.
 
 > One of the biggest payoffs of a shared-shell monorepo is that a single afternoon of SDK hygiene immediately upgrades stability across the entire catalog.

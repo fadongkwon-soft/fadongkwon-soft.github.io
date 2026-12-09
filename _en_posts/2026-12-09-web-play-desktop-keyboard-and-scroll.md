@@ -18,9 +18,9 @@ Opening 120 playable web builds on `/play/` naturally brought in far more deskto
 
 I started with the games where clicking back and forth with a mouse felt slowest:
 
-- **Left-Right:** Arrow keys (`←` / `→`) now sort items cleanly without dragging the cursor across the screen.
-- **Tower Stack:** Spacebar and Enter drop blocks with crisp timing.
-- **Sudoku:** Arrow keys move between cells while number keys (`1`–`9`) and Backspace/Delete enter or clear digits directly—making desktop play feel genuinely fast.
+- **[Left-Right](https://fadongkwon.com/play/left-right/):** Arrow keys (`←` / `→`) now sort items cleanly without dragging the cursor across the screen.
+- **[Tower Stack](https://fadongkwon.com/play/tower-stack/):** Spacebar and Enter drop blocks with crisp timing.
+- **[Sudoku](https://fadongkwon.com/play/sudoku/):** Arrow keys move between cells while number keys (`1`–`9`) and Backspace/Delete enter or clear digits directly—making desktop play feel genuinely fast.
 
 ## 2. Eliminating nested scrolling in Marble Race
 

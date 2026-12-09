@@ -29,7 +29,7 @@ On narrow viewports, [Face Fortune](https://fadongkwon.com/play/face-fortune/) h
 An early hub points badge and toast notification had been sitting in all 14 hubs with no real redemption loop—leaving players wondering what the points were for.
 
 - **Cleaner hub chrome:** I removed the unused points badge and toast across every hub app and redeployed the web builds so the home screen stays focused on the games.
-- **Small gameplay upgrades:** Updated Pixel Pong's score labels for clarity, and added a gentler **Beginner** AI difficulty to Gomoku for first-time players.
+- **Small gameplay upgrades:** Updated [Pixel Pong](https://fadongkwon.com/play/pixel-pong/)'s score labels for clarity, and added a gentler **Beginner** AI difficulty to [Gomoku](https://fadongkwon.com/play/gomoku/) for first-time players.
 
 > Cutting dead UI is often a bigger UX win than adding a new widget. Every hub screen now feels lighter and easier to scan.
 {: .prompt-info }
