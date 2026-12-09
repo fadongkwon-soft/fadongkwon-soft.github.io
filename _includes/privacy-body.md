@@ -49,6 +49,16 @@ The location is used only on your device to calculate distances. It stays in mem
 
 If you do not grant the permission, or location is turned off on your device, you can still find museums and natural recreation forests by browsing by region. You can withdraw the permission at any time in your device's Settings > Apps > Permissions.
 
+## Online Leaderboard (Rankings)
+
+Selected games, hub applications, and our official web play pages (`fadongkwon.com/play/`) provide a cross-platform online leaderboard without requiring account login.
+
+When you use this feature, a randomly generated anonymous identifier (UUID), a randomly assigned or user-edited nickname, and game scores (along with timestamps) are stored on Cloudflare (Workers and D1 database) servers.
+
+This data does not directly identify any individual and is used solely for displaying rankings and preventing abuse (such as rate limiting). You can change your nickname at any time from the ranking sheet, and you may request deletion of your leaderboard records by contacting admin@fadongkwon.com.
+
+The online leaderboard and nickname input features are disabled in child-directed applications (such as the Monsters series).
+
 ## Third Party Access
 
 Only aggregated, anonymized data is periodically transmitted to external services to aid the Service Provider in improving the Application and their service. The Service Provider may share your information with third parties in the ways that are described in this privacy statement.
@@ -61,6 +71,7 @@ Please note that the Application utilizes third-party services that have their o
 Google Play Services
 AdMob
 [Unity Ads / Unity LevelPlay (Unity Privacy Policy)](https://unity.com/legal/privacy-policy)
+[Cloudflare (Cloudflare Privacy Policy)](https://www.cloudflare.com/privacypolicy/)
 
 
  
@@ -106,7 +117,7 @@ This Privacy Policy may be updated from time to time for any reason. The Service
 
  
 
-This privacy policy is effective as of 2024-12-25. The Location Information section was added on 2026-11-08, and "Korea Forest Map" and "Weekend Life" were added to it on 2026-11-14. On the same day, the general location-related statements were tidied up. On 2026-11-23, Unity Ads / Unity LevelPlay and the link to Unity's Privacy Policy were added.
+This privacy policy is effective as of 2024-12-25. The Location Information section was added on 2026-11-08, and "Korea Forest Map" and "Weekend Life" were added to it on 2026-11-14. On the same day, the general location-related statements were tidied up. On 2026-11-23, Unity Ads / Unity LevelPlay and the link to Unity's Privacy Policy were added. On 2026-12-10, the Online Leaderboard section and the link to Cloudflare's Privacy Policy were added.
 
 
 ## Your Consent
