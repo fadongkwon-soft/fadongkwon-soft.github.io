@@ -1841,11 +1841,40 @@
   }
 
   .ts-meta {
-    font-size: 0.72rem;
+    font-size: 0.70rem;
     font-weight: 600;
     color: var(--muted);
     white-space: nowrap;
     flex-shrink: 0;
+  }
+
+  .room-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+    margin-top: 2px;
+  }
+
+  .room-chip {
+    background: var(--card-soft);
+    border: 1px solid #E5DCCD;
+    border-radius: 7px;
+    padding: 5px 7px;
+    font-size: 0.74rem;
+    line-height: 1.32;
+  }
+
+  .room-chip strong {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--teal-dark);
+    white-space: nowrap;
+  }
+
+  .room-chip span {
+    color: var(--muted);
+    font-size: 0.69rem;
+    white-space: nowrap;
   }
 
   .opt-list {
@@ -1935,7 +1964,7 @@
   }
 
   .sub-step-t {
-    width: 72px;
+    width: 82px;
     flex-shrink: 0;
     font-weight: 800;
     font-size: 0.74rem;
@@ -2309,6 +2338,18 @@ window.__imgFb = function (img) {
           <span class="kv-v">공항 차로 <span class="nw">10~15분</span> · 유람선 선착장 <span class="nw">도보 2분</span> · 한시장·핑크성당 <span class="nw">차로 5분</span></span>
         </div>
         <div class="kv-row">
+          <span class="kv-k">객실 배정</span>
+          <div class="kv-v">
+            <strong class="nw">총 4개 객실</strong> <span style="font-size:0.75rem;color:var(--muted);">(인접 배정 요청)</span>
+            <div class="room-grid">
+              <div class="room-chip"><strong>1팀 · 부모님방</strong><span>성인 2명</span></div>
+              <div class="room-chip"><strong>1팀 · 첫째네방</strong><span>성인 2 · 아이 2</span></div>
+              <div class="room-chip"><strong>2팀 · 둘째네방</strong><span>성인 2명</span></div>
+              <div class="room-chip"><strong>3팀 · 셋째방</strong><span>성인 1 (1/15~17)</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="kv-row">
           <span class="kv-k">체크인·아웃</span>
           <span class="kv-v">체크인 <strong class="nw">15:00</strong> / 체크아웃 <strong class="nw">12:00</strong></span>
         </div>
@@ -2332,7 +2373,7 @@ window.__imgFb = function (img) {
         <span class="callout-head">★ 필수 확인 · 새벽 체크인 &amp; 숙박일</span>
         <ul class="blist compact">
           <li><strong>1·2팀 (8명):</strong> <span class="nw">1/14(목)</span> <strong class="nw">02:55·03:00</strong> 도착(약 04:00 입실) → <strong class="nw">1/13(수) 숙박 포함</strong> 확인 및 <strong class="nw">「VN433·VJ875 새벽 체크인」</strong> 사전 통보 필수!</li>
-          <li><strong>3팀 (셋째, 1명):</strong> 노보텔 <strong class="nw">1/15(금)~1/17(일) 2박</strong> 발권 완료 → <span class="nw">1/15</span> 새벽 <strong class="nw">02:55</strong> 도착 후 휴식·합류 동선은 <a href="#t3-plan" style="color:var(--terra);font-weight:800;">DAY 2 맞춤 플랜</a> 참고.</li>
+          <li><strong>3팀 (셋째, 1명):</strong> 노보텔 <strong class="nw">1/15(금)~1/17(일) 2박</strong> 발권 완료 → <span class="nw">1/15</span> 새벽 <strong class="nw">02:55</strong> 도착 후 <strong>노보텔 직행 · 1팀 부모님 객실 임시 휴식(B안 확정)</strong>. <a href="#t3-plan" style="color:var(--terra);font-weight:800;">DAY 2 상세 동선 →</a></li>
         </ul>
       </div>
     </div>
@@ -2365,15 +2406,15 @@ window.__imgFb = function (img) {
     <!-- 팀 호칭 안내 -->
     <div class="team-strip" aria-label="항공 팀 구성 안내">
       <div class="ts-row">
-        <div class="ts-left"><span class="ts-badge">1팀</span><span class="ts-who">부모님 · 첫째네 (6명)</span></div>
+        <div class="ts-left"><span class="ts-badge">1팀</span><span class="ts-who">부모님·첫째네 <span style="font-weight:600;color:var(--muted);font-size:0.72rem;">6명·2객실</span></span></div>
         <span class="ts-meta">1/13 밤 → 1/17 23:40</span>
       </div>
       <div class="ts-row">
-        <div class="ts-left"><span class="ts-badge t2">2팀</span><span class="ts-who">둘째네 (2명)</span></div>
+        <div class="ts-left"><span class="ts-badge t2">2팀</span><span class="ts-who">둘째네 <span style="font-weight:600;color:var(--muted);font-size:0.72rem;">2명·1객실</span></span></div>
         <span class="ts-meta">1/13 밤 → 1/17 16:20</span>
       </div>
       <div class="ts-row">
-        <div class="ts-left"><span class="ts-badge t3">3팀</span><span class="ts-who">셋째 (1명)</span></div>
+        <div class="ts-left"><span class="ts-badge t3">3팀</span><span class="ts-who">셋째 <span style="font-weight:600;color:var(--muted);font-size:0.72rem;">1명·1객실</span></span></div>
         <span class="ts-meta">1/14 밤 → 1/17 23:15</span>
       </div>
     </div>
@@ -2383,7 +2424,7 @@ window.__imgFb = function (img) {
       <div class="flight-head">
         <div>
           <span class="flight-who">1팀 · 6명</span>
-          <span class="flight-desc">(부모님 · 첫째네)</span>
+          <span class="flight-desc">(부모님·첫째네 · 2객실)</span>
         </div>
         <span class="status-badge">확정</span>
       </div>
@@ -2443,7 +2484,7 @@ window.__imgFb = function (img) {
             <span class="mini-pill">3팀과 함께 20:00 공항 이동</span>
           </div>
         </div>
-        <p class="flight-foot">※ 귀국편(VJ878)은 기내식·생수가 미포함이므로 탑승 전 저녁 식사와 면세구역 생수 구매가 필요합니다.</p>
+        <p class="flight-foot">※ <strong>숙소 (2객실):</strong> 부모님 객실(성인 2) · 첫째네 객실(성인 2·아이 2).<br>※ 귀국편(VJ878)은 기내식·생수가 미포함이므로 탑승 전 저녁 식사와 면세구역 생수 구매가 필요합니다.</p>
       </div>
     </div>
 
@@ -2452,7 +2493,7 @@ window.__imgFb = function (img) {
       <div class="flight-head mid">
         <div>
           <span class="flight-who">2팀 · 2명</span>
-          <span class="flight-desc">(둘째네)</span>
+          <span class="flight-desc">(둘째네 · 1객실)</span>
         </div>
         <span class="status-badge">확정</span>
       </div>
@@ -2519,7 +2560,7 @@ window.__imgFb = function (img) {
       <div class="flight-head terra">
         <div>
           <span class="flight-who">3팀 · 1명</span>
-          <span class="flight-desc">(셋째 · 1/15 합류)</span>
+          <span class="flight-desc">(셋째 · 1객실 · 1/15 합류)</span>
         </div>
         <span class="status-badge">확정</span>
       </div>
@@ -2554,7 +2595,7 @@ window.__imgFb = function (img) {
         <div class="leg">
           <div class="leg-top">
             <span class="leg-dir ret">✈ 오는편 · 다낭 → 서울</span>
-            <span class="leg-no">편명 확인 필요 (앱 ⌄)</span>
+            <span class="leg-no" style="color:var(--terra);">썬푸꾸옥 9G420 추정*</span>
           </div>
           <div class="leg-route">
             <div class="leg-pt">
@@ -2573,11 +2614,12 @@ window.__imgFb = function (img) {
             </div>
           </div>
           <div class="leg-meta">
+            <span class="mini-pill warn">⚠ 비엣젯 외 타 항공사 가능성</span>
             <span class="mini-pill warn">1팀보다 25분 먼저 출발</span>
             <span class="mini-pill ok">7명 함께 20:00 샌딩</span>
           </div>
         </div>
-        <p class="flight-foot">※ <strong>숙소:</strong> 노보텔 <span class="nw">1/15(금)~1/17(일) 2박 · 객실 1개</span> (발권 완료). 새벽 02:55 도착 후 숙소·합류 계획은 <a href="#t3-plan" style="color:var(--terra);font-weight:800;">DAY 2 맞춤 플랜</a> 참고. (<span class="nw">오는편 편명·수하물은 예약 앱 ⌄ 펼쳐 확인</span>)</p>
+        <p class="flight-foot">※ <strong>*편명 확인:</strong> 2026–27 동계 스케줄 기준 <span class="nw">다낭→인천 23:15</span> <strong>비엣젯 편은 없으며</strong>(VJ878은 23:40 · VJ874는 16:20), <strong class="nw">2027.01.15 취항 썬푸꾸옥항공 9G420</strong>(트립닷컴 일부 ‘월드 티켓’ 표기)과 시각이 일치합니다. 예약 앱 <strong>⌄</strong>를 펼쳐 실제 항공사·수하물·기내식 규정을 꼭 확인하세요.<br>※ <strong>숙소 (1객실):</strong> 노보텔 <span class="nw">1/15(금)~1/17(일) 2박</span> (발권 완료). 새벽 02:55 도착 후 <strong>1팀 부모님 객실 임시 휴식(B안) 확정</strong> → <a href="#t3-plan" style="color:var(--terra);font-weight:800;">DAY 2 상세 동선</a> 참고.</p>
       </div>
     </div>
 
@@ -2648,7 +2690,7 @@ window.__imgFb = function (img) {
           <text x="112" y="145" font-size="6.4" font-weight="700" fill="#B85A3A">1/14 23:50</text>
           <line x1="138" y1="142" x2="152" y2="142" stroke="#B85A3A" stroke-width="1.8" stroke-dasharray="3,2"/>
           <rect x="152" y="131" width="206" height="22" rx="7" fill="#B85A3A"/>
-          <text x="255" y="145" font-size="7.2" font-weight="700" fill="#FFFFFF">VJ875 02:55  ·  완전체  ·  23:15 출발</text>
+          <text x="255" y="145" font-size="6.8" font-weight="700" fill="#FFFFFF">VJ875 02:55 · 완전체 · 9G420* 23:15</text>
         </g>
 
         <!-- Bottom Total Headcount Row -->
@@ -2669,8 +2711,9 @@ window.__imgFb = function (img) {
         </g>
       </svg>
       <p class="svg-cap">
+        • * 3팀 귀국편(23:15)은 <strong>썬푸꾸옥항공 9G420 추정</strong>이며, 예약 앱(⌄) 최종 확인이 필요합니다.<br>
         • 출발 <span class="nw">3~7일 전</span> 항공사 공식 홈페이지에서 전원 여권번호·영문명 반영 여부를 꼭 재확인하세요.<br>
-        • 분할 예약 객실도 예약번호를 호텔에 함께 전달하면 인접 객실 요청이 가능합니다.
+        • 총 4객실(분할 예약 포함) 예약번호를 호텔에 함께 전달하면 인접 객실 요청이 가능합니다.
       </p>
     </div>
   </section>
@@ -2962,7 +3005,7 @@ window.__imgFb = function (img) {
         <div class="fseg solo">
           <div class="fseg-l">
             <span class="fseg-mode">개별 그랩 4인승 1대 (<span class="nw">3팀 · 셋째</span> 1명)</span>
-            <span class="fseg-route">03:30경 다낭공항 T2 → 0.5박 숙소 (또는 노보텔 · 10~15분)</span>
+            <span class="fseg-route">03:30경 다낭공항 T2 → 노보텔 직행 (10~15분 · 1팀 부모님 객실 임시 휴식)</span>
           </div>
           <span class="fseg-cost">0.5~0.8만</span>
         </div>
@@ -2976,7 +3019,7 @@ window.__imgFb = function (img) {
         </div>
       </div>
       <div class="flow-alt">
-        💡 <strong><span class="nw">3팀(셋째)</span> 추천 합류(A안):</strong> <span class="nw">1·2팀(8명)</span> 먼저 오행산 → <span class="nw">3팀</span>은 0.5박 숙면 후 노보텔 짐 보관(<span class="nw">+0.3~0.4만</span>) → 12:00 호이안 점심 식당으로 그랩 직행(<strong class="nw">+1.8~2.3만</strong>, 약 40분).
+        💡 <strong><span class="nw">3팀(셋째)</span> 부모님방 임시 휴식(B안) 확정:</strong> <span class="nw">09:30</span> 오행산 함께 출발 시 <strong>추가 0원</strong> / <span class="nw">11:00</span>까지 더 숙면 후 <span class="nw">12:00</span> 호이안 점심 직행 시 그랩 4인승 1대 <strong class="nw">+1.8~2.3만 원</strong> (약 40분).
       </div>
     </div>
 
@@ -3082,7 +3125,7 @@ window.__imgFb = function (img) {
           <tr><td><span class="ct-day">DAY 1 오전 (8명) <span class="tbadge grab" style="margin-left:3px;">그랩 7인승×2</span></span><span class="ct-desc">시내·점심·복귀 (3구간)</span></td><td class="ct-price">1.5~2.5만</td></tr>
           <tr><td><span class="ct-day">DAY 1 오후 (8명) <span class="tbadge van" style="margin-left:3px;">16인승 6시간</span></span><span class="ct-desc">영응사 → 씨푸드 → 마사지샵</span></td><td class="ct-price">6.5~10.0만</td></tr>
           <tr><td><span class="ct-day">DAY 1 밤 (8명) <span class="tbadge free" style="margin-left:3px;">무료 픽드랍</span></span><span class="ct-desc">마사지샵 → 노보텔 복귀</span></td><td class="ct-price">0원</td></tr>
-          <tr><td><span class="ct-day">DAY 2 새벽 (3팀·셋째) <span class="tbadge solo" style="margin-left:3px;">그랩 4인승×1</span></span><span class="ct-desc">공항 T2 → 숙소 (1명)</span></td><td class="ct-price">0.5~0.8만</td></tr>
+          <tr><td><span class="ct-day">DAY 2 새벽 (3팀·셋째) <span class="tbadge solo" style="margin-left:3px;">그랩 4인승×1</span></span><span class="ct-desc">공항 T2 → 노보텔 (1명)</span></td><td class="ct-price">0.5~0.8만</td></tr>
           <tr><td><span class="ct-day">DAY 2 종일 (9명) <span class="tbadge van" style="margin-left:3px;">16인승 종일</span></span><span class="ct-desc">오행산·코코넛·호이안 (10~12h)</span></td><td class="ct-price">10.0~12.0만</td></tr>
           <tr><td><span class="ct-day">DAY 3 주간 (9명) <span class="tbadge van" style="margin-left:3px;">16인승 왕복</span></span><span class="ct-desc">노보텔 ↔ 바나힐 대기 왕복</span></td><td class="ct-price">8.5~11.0만</td></tr>
           <tr><td><span class="ct-day">DAY 3 저녁 (9명) <span class="tbadge free" style="margin-left:3px;">픽드랍·도보</span></span><span class="ct-desc">마사지③ · 노보텔 만찬 · 유람선</span></td><td class="ct-price">0원</td></tr>
@@ -3115,8 +3158,7 @@ window.__imgFb = function (img) {
       <div class="callout gold">
         <span class="callout-head">상황별 추가 · 절감 항목 (참고)</span>
         <ul class="blist compact">
-          <li><strong><span class="nw">3팀(셋째)</span> 1/15 호이안 점심 직행 그랩:</strong> <span class="nw">+1.8 ~ 2.3만 원</span></li>
-          <li><strong><span class="nw">3팀(셋째)</span> A안(0.5박 숙소) 선택 시:</strong> 숙소 <span class="nw">약 3~5만</span> + 노보텔 짐 보관 그랩 <span class="nw">+0.3~0.4만</span></li>
+          <li><strong><span class="nw">3팀(셋째)</span> 1/15 호이안 점심 직행 그랩</strong> (오전 숙면 선택 시): <span class="nw">+1.8 ~ 2.3만 원</span></li>
           <li><strong><span class="nw">3팀(셋째)</span> 새벽 단독픽업 예약 시:</strong> 그랩 대비 <span class="nw">+0.5 ~ 0.7만 원</span></li>
           <li><strong>3일차 칠순 만찬 외부 식당 왕복 그랩:</strong> <span class="nw">+1.0 ~ 1.8만 원</span></li>
           <li><strong>4일차 마사지샵 무료 샌딩 조건 충족 시:</strong> <span class="nw">-2.5 ~ 3.5만 원</span></li>
@@ -3278,8 +3320,8 @@ window.__imgFb = function (img) {
           <span class="t-time">02:55</span>
           <span class="mini-pill warn">VJ875 · +1명</span>
         </div>
-        <div class="t-title">★ <span class="nw">3팀(셋째)</span> 다낭공항 T2 도착 · 0.5박 이동</div>
-        <p class="t-desc"><span class="nw">1/14(목) 23:50</span> 인천 T1 출발 · 위탁수하물 불포함(기내 짐만 있으면 약 <span class="nw">03:25</span> 빠르게 통과). <strong>그랩 4인승 1대</strong>로 숙소 이동 후 숙면! <a href="#t3-plan" style="color:var(--terra);font-weight:800;">아래 상세 플랜 ↓</a></p>
+        <div class="t-title">★ <span class="nw">3팀(셋째)</span> 다낭공항 T2 도착 · 노보텔 직행</div>
+        <p class="t-desc"><span class="nw">1/14(목) 23:50</span> 인천 T1 출발 · 위탁수하물 불포함(기내 짐만 있으면 약 <span class="nw">03:25</span> 빠르게 통과). <strong>그랩 4인승 1대</strong>로 노보텔 직행 → <strong>1팀 부모님 객실 임시 휴식 (B안 확정)</strong>! <a href="#t3-plan" style="color:var(--terra);font-weight:800;">아래 상세 동선 ↓</a></p>
         <div class="t-trans">
           <span class="tbadge solo">개별 그랩 4인승 1대 · 10~15분</span>
           <span class="t-fare">약 0.5~0.8만 원</span>
@@ -3298,7 +3340,7 @@ window.__imgFb = function (img) {
         <div class="t-head"><span class="t-time">09:30 ~ 11:15</span></div>
         <div class="t-title">오행산 (마블마운틴)</div>
         <figure class="spot-media" role="button" tabindex="0" aria-label="다낭 오행산 후옌콩 동굴 내부 채광 사진 크게 보기"><img src="https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunParadiseLandDaNang/_default_upload_bucket/danh-thang-ngu-hanh-son-da-nang_1776247736.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMEawNzb1FT06RrsPVx5wTG9zflQZNDiTn49BC4boR0JuVUeL8SCIugtM&amp;s=10" alt="다낭 오행산 후옌콩 동굴 내부 채광" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 46%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind tour">관광</span><span class="spot-cap-txt">오행산 후옌콩 동굴 · 천장 채광 명소</span></span><span class="spot-zoom">확대</span></figcaption></figure>
-        <p class="t-desc">입장료 4만 동 + <strong>엘리베이터 왕복 필수</strong>(편도 1.5만 동). 속성 코스: 린응사 → 후옌콩 동굴 → 전망대 → 하산. <em>(※ 암푸동굴 '천국의 계단'은 가팔라 생략!)</em></p>
+        <p class="t-desc">입장료 4만 동 + <strong>엘리베이터 왕복 필수</strong>(편도 1.5만 동). 속성 코스: 린응사 → 후옌콩 동굴 → 전망대 → 하산. <em>(※ 암푸동굴 '천국의 계단'은 가팔라 생략 · 3팀은 컨디션에 따라 동행 또는 오전 숙면 선택)</em></p>
         <div class="t-trans">
           <span class="tbadge van">16인승 종일 대절 · 20분</span>
           <span class="t-fare">대절 포함</span>
@@ -3309,7 +3351,7 @@ window.__imgFb = function (img) {
         <div class="t-head"><span class="t-time">12:00 ~ 13:30</span></div>
         <div class="t-title">점심 · 호이안 / 안방비치</div>
         <figure class="spot-media" role="button" tabindex="0" aria-label="호이안 전통 음식 반쎄오와 신선한 채소 사진 크게 보기"><img src="https://images.vietnam.travel/inline-images/shutterstock_1957216678.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf4VSXPeP2y741sP1VZOSho-wDDvkkDdmBcC2kNm6zM8hh4lV-lYs3gR4&amp;s=10" alt="호이안 전통 음식 반쎄오와 신선한 채소" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 55%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind meal">점심</span><span class="spot-cap-txt">호이안 전통식 · 반쎄오 &amp; 쌈채소 (예시)</span></span><span class="spot-zoom">확대</span></figcaption></figure>
-        <p class="t-desc">쾌적한 대형 식당(까오러우·화이트로즈·반쎄오·볶음밥). <strong>★ <span class="nw">3팀(셋째)</span> 그랩 직행 합류 지점 → 여기서부터 9명 완전체!</strong></p>
+        <p class="t-desc">쾌적한 대형 식당(까오러우·화이트로즈·반쎄오·볶음밥). <strong><span class="nw">3팀(셋째)</span> 오전 숙면 선택 시 그랩 직행 합류 지점!</strong> (이후 9명 완전체 진행)</p>
         <div class="t-trans">
           <span class="tbadge van">16인승 종일 대절 · 30분</span>
           <span class="t-fare">대절 포함</span>
@@ -3361,57 +3403,40 @@ window.__imgFb = function (img) {
       </div>
     </div>
 
-    <!-- 3팀(셋째) 1/15 새벽 도착~합류 전용 맞춤 플랜 -->
+    <!-- 3팀(셋째) 1/15 새벽 도착~합류 확정 플랜 (B안) -->
     <div class="card" id="t3-plan" style="margin-top:12px; border:1.5px solid var(--teal); scroll-margin-top:56px;">
       <div class="card-title-row" style="margin-bottom:6px;">
-        <span class="card-title">★ 3팀(셋째) 1/15 새벽 숙소 · 합류 플랜</span>
-        <span class="mini-pill ok">노보텔 1/15~17 (2박)</span>
+        <span class="card-title">★ 3팀(셋째) 1/15 새벽 도착 · 합류 플랜</span>
+        <span class="mini-pill ok">부모님방 확정</span>
       </div>
       <p class="t-desc" style="margin-bottom:8px;">
-        <strong>새벽 <span class="nw">02:55</span> 도착 ↔ 정규 체크인 <span class="nw">15:00</span></strong> (약 11시간 공백).<br>
-        공항 이동은 1인 기준 <strong>그랩(Grab) 4인승 1대</strong>가 최적입니다 (<span class="nw">약 10~15분</span> · 심야 <strong class="nw">4,000~7,000원</strong>, 공항 통행료 약 1~1.5만 동 별도 / 사설 픽업 대비 절반 가격).<br>
+        <strong>새벽 <span class="nw">02:55</span> 도착 → 노보텔 직행 · 1팀 부모님 객실 임시 휴식</strong>으로 확정되었습니다. <span style="color:var(--muted);">(<span class="nw">본인 객실: 1/15~17 2박 · 정규 체크인 15:00</span>)</span><br>
+        공항 이동은 1인 기준 <strong>그랩(Grab) 4인승 1대</strong> (<span class="nw">약 10~15분</span> · 심야 <strong class="nw">4,000~7,000원</strong>, 공항 통행료 약 1~1.5만 동 별도).<br>
         <span style="font-size:0.75rem; color:var(--muted);">※ 한국에서 앱 설치·해외카드 등록·eSIM 사전 세팅 후 지정 <strong>Grab 픽업존</strong> 이용. 비엣젯 지연 대비·첫 방문이 부담되면 카톡 한인 픽업(1~1.5만 원)도 대안.</span>
       </p>
 
       <div class="opt-list">
         <div class="opt-box rec">
           <div class="opt-top">
-            <span class="opt-name">★ A안 (추천) · 가성비 0.5박 숙소 + 점심 합류</span>
-            <span class="opt-cost">추가 약 5.1~7.7만</span>
-          </div>
-          <p class="opt-desc">
-            공항~노보텔 사이 깔끔한 3성급(<strong>약 3~5만 원</strong>)에서 혼자 편히 샤워·숙면 후 노보텔에 짐만 맡기고 합류! 노보텔 1박 추가 대비 <strong>10만 원 이상 절약</strong>됩니다.
-          </p>
-          <div class="sub-step-list">
-            <div class="sub-step"><span class="sub-step-t">02:55</span><span class="sub-step-b">다낭공항 T2 도착 (VJ875 · 기내 수하물만 이용 시 약 <span class="nw">03:25</span> 통과)</span></div>
-            <div class="sub-step"><span class="sub-step-t">03:30</span><span class="sub-step-b">공항 → 0.5박 숙소 이동 <strong>(그랩 4인승 · 10분 · 0.5~0.8만 · 기본표 포함)</strong></span></div>
-            <div class="sub-step"><span class="sub-step-t">03:45~10:15</span><span class="sub-step-b">체크인 · 샤워 · 꿀잠 <strong>(약 6시간 반 숙면)</strong></span></div>
-            <div class="sub-step"><span class="sub-step-t">10:30</span><span class="sub-step-b">체크아웃 → 노보텔 이동 <strong>(그랩 4인승 · 5분 · +0.3~0.4만)</strong></span></div>
-            <div class="sub-step"><span class="sub-step-t">10:45</span><span class="sub-step-b">노보텔 컨시어지 <strong>짐 보관 + 사전 체크인 등록</strong> <em>(빈 방 있으면 조기 입실)</em></span></div>
-            <div class="sub-step"><span class="sub-step-t">11:15</span><span class="sub-step-b">노보텔 → 호이안 점심 식당 직행 <strong>(그랩 4인승 · 40분 · +1.8~2.3만)</strong></span></div>
-            <div class="sub-step"><span class="sub-step-t">12:00</span><span class="sub-step-b"><strong>1·2팀(8명)과 합류 → 9명 완전체 투어 시작!</strong></span></div>
-            <div class="sub-step"><span class="sub-step-t">20:50</span><span class="sub-step-b">투어 후 노보텔 복귀 시 <strong>본인 객실 카드키 &amp; 짐 수령</strong></span></div>
-          </div>
-          <p style="font-size:0.71rem; color:var(--muted); margin-top:4px;">※ 0.5박 숙소 예약 시에도 <strong>‘1/14 체크인 → 1/15 체크아웃 (새벽 03:45 도착)’</strong>으로 걸어두고 레이트 체크인을 꼭 알리세요.</p>
-        </div>
-
-        <div class="opt-box">
-          <div class="opt-top">
-            <span class="opt-name">B안 (최저 비용) · 가족 객실 임시 휴식</span>
+            <span class="opt-name">✓ 확정 · 1팀 부모님 객실 임시 휴식 (B안)</span>
             <span class="opt-cost">추가 0~2.3만</span>
           </div>
           <p class="opt-desc">
-            03:40 노보텔 직행 → 1/14 미리 받아둔 보조키로 1·2팀 중 여유 있는 방에서 쪽잠. 09:30 오행산 동행 시 추가 <strong>0원</strong>, 11:00까지 더 자고 점심 합류 시 그랩 <strong>+1.8~2.3만 원</strong>. <em>(단, 새벽 출입 시 가족 수면 방해 가능)</em>
+            별도 숙박 추가 없이 <strong>1팀 부모님 객실(성인 2)</strong>에서 임시 휴식 후, 오전 컨디션에 맞춰 <strong>오행산 동행(추가 0원)</strong> 또는 <strong>점심 직행 합류(+1.8~2.3만 원)</strong>를 선택합니다.
           </p>
-        </div>
-
-        <div class="opt-box">
-          <div class="opt-top">
-            <span class="opt-name">C안 (최고 편의) · 노보텔 1/14 1박 추가</span>
-            <span class="opt-cost">추가 약 16.8~27.3만</span>
+          <div class="sub-step-list">
+            <div class="sub-step"><span class="sub-step-t">1/14(목) 사전</span><span class="sub-step-b">노보텔 체크인 시 <strong>부모님 객실 보조키(여분 카드키)</strong> 발급 및 <strong>3팀 1/15~17 투숙 예약</strong>(영문명·여권 사본) 사전 등록 · 프론트 보관 여부 확인</span></div>
+            <div class="sub-step"><span class="sub-step-t">02:55</span><span class="sub-step-b">다낭공항 T2 도착 (VJ875 · 기내 수하물만 이용 시 약 <span class="nw">03:25</span> 빠르게 통과)</span></div>
+            <div class="sub-step"><span class="sub-step-t">03:30</span><span class="sub-step-b">공항 → <strong>노보텔 다낭 직행</strong> <strong>(그랩 4인승 · 10~15분 · 0.5~0.8만 · 기본표 포함)</strong></span></div>
+            <div class="sub-step"><span class="sub-step-t">03:45</span><span class="sub-step-b">노보텔 도착 → <strong>부모님 객실</strong> 조용히 입실 · <strong>샤워 및 임시 휴식</strong> <span class="nw">(약 4.5~6.5시간)</span></span></div>
+            <div class="sub-step"><span class="sub-step-t">선택① 09:30</span><span class="sub-step-b"><strong>오행산 함께 출발 (추가 0원):</strong> 출발 전 컨시어지 <strong>짐 보관 + 사전 체크인</strong> 등록 → 9명 전원 16인승 탑승</span></div>
+            <div class="sub-step"><span class="sub-step-t">선택② 12:00</span><span class="sub-step-b"><strong>11:00까지 숙면 후 호이안 점심 합류 (+1.8~2.3만):</strong> 컨시어지 짐 보관 + 사전 체크인 후 <strong>11:15 그랩 4인승</strong> 직행 <em>(약 40분)</em></span></div>
+            <div class="sub-step"><span class="sub-step-t">20:50</span><span class="sub-step-b">투어 후 노보텔 복귀 시 프론트에서 <strong>1/15~17 본인 객실 카드키 &amp; 보관 짐 수령 후 입실</strong></span></div>
           </div>
-          <p class="opt-desc">
-            03:40 본인 방 즉시 입실 · 방·짐 이동 제로 (1/14에 1팀이 카드키 사전 수령). 단, 약 7시간 이용에 노보텔 1박 요금(약 15~25만 원)이 발생합니다. <em>(점심 그랩 +1.8~2.3만 포함)</em>
+          <p style="font-size:0.72rem; color:var(--muted); margin-top:6px; line-height:1.45;">
+            • <strong>엘리베이터 보안:</strong> 노보텔은 카드키 태그 후 객실 층 이동이 가능합니다. 1/14 부모님 객실 보조키의 프론트 보관이 어려우면, <span class="nw">03:45</span> 로비 도착 연락 시 가족 1명이 내려가 맞아주세요.<br>
+            • <strong>1/15 아침 조식:</strong> 3팀 숙박(<span class="nw">1/15~17</span> 2박)은 통상 <span class="nw">1/16·17</span> 조식 기준입니다. <span class="nw">09:30</span> 동행 시 조식 현장 추가 또는 근처 커피·간편식으로 해결하세요.<br>
+            • <strong>부모님 수면 배려:</strong> 전날 새벽 입국 피로가 남아 있는 시간대이니, 세면도구·잠옷은 미리 가방 위쪽에 챙기고 무음·간접등으로 조용히 입실하세요.
           </p>
         </div>
       </div>
@@ -3600,7 +3625,7 @@ window.__imgFb = function (img) {
         <div class="mini-tl">
           <div class="mini-tl-row">
             <span class="mini-tl-time">12:00</span>
-            <div class="mini-tl-txt">체크아웃 &amp; 짐 보관<br><em>※ 어르신 휴식·샤워용 <strong>1객실 레이트 체크아웃</strong> 강력 권장</em></div>
+            <div class="mini-tl-txt">체크아웃 &amp; 짐 보관<br><em>※ 어르신 휴식·샤워용 <strong>부모님 객실(1객실) 레이트 체크아웃</strong> 강력 권장</em></div>
           </div>
           <div class="mini-tl-row has-photo">
             <span class="mini-tl-time">12:15~13:30</span>
@@ -3637,13 +3662,13 @@ window.__imgFb = function (img) {
           <div class="mini-tl-row">
             <span class="mini-tl-time">20:00~20:20</span>
             <div class="mini-tl-txt">
-              <strong>다낭공항 T2 도착 &amp; 수속</strong> <em>(3팀 23:15 카운터 먼저 → 1팀 비엣젯 수속)</em><br>
+              <strong>다낭공항 T2 도착 &amp; 수속</strong> <em>(※ 3팀이 9G420이면 <strong>별도 카운터</strong>! 3팀 먼저 → 1팀 비엣젯 수속)</em><br>
               <span class="tbadge van" style="margin-top:4px;">16인승 공항 샌딩 ★필수 · 약 2.5~3.5만 원</span>
             </div>
           </div>
           <div class="mini-tl-row">
             <span class="mini-tl-time">23:15</span>
-            <div class="mini-tl-txt"><strong>3팀 (셋째) 출발</strong> <span class="mini-pill warn">편명 확인 필요</span> → <span class="nw">1/18(월) 05:30</span> 인천공항 T1 도착</div>
+            <div class="mini-tl-txt"><strong>3팀 (셋째) 출발</strong> <span class="mini-pill warn">썬푸꾸옥 9G420 추정*</span> → <span class="nw">1/18(월) 05:30</span> 인천공항 T1 도착</div>
           </div>
           <div class="mini-tl-row">
             <span class="mini-tl-time">23:40</span>
@@ -3833,7 +3858,7 @@ window.__imgFb = function (img) {
           <div class="chk-body">
             <div class="chk-top"><span class="dday urgent">D-3주</span><span class="chk-who">전 객실</span></div>
             <span class="chk-main">노보텔 레이트 체크인 &amp; 1/13박 확인</span>
-            <span class="chk-sub">1·2팀 1/14 02:55·03:00(VN433·VJ875) 통보 · 분할 예약 인접 객실 요청</span>
+            <span class="chk-sub">1·2팀(3객실) 1/14 02:55·03:00 통보 · 1팀 부모님 객실 보조키 요청 · 총 4객실 인접 배정 요청</span>
           </div>
         </label>
         <label class="chk-item">
@@ -3881,7 +3906,7 @@ window.__imgFb = function (img) {
           <div class="chk-body">
             <div class="chk-top"><span class="dday urgent">D-1주</span><span class="chk-who">전원 9명</span></div>
             <span class="chk-main">항공권 여권정보 이중 확인</span>
-            <span class="chk-sub">VN433·VJ878·VJ875·VJ874 + 3팀 23:15편 실제 여권번호·영문명 확인</span>
+            <span class="chk-sub">VN433·VJ878·VJ875·VJ874 + 3팀 23:15(9G420 추정) 실제 여권번호·영문명 확인</span>
           </div>
         </label>
         <label class="chk-item">
@@ -3900,11 +3925,11 @@ window.__imgFb = function (img) {
         <span class="card-title terra">출발 전 최종 확인할 6가지</span>
       </div>
       <ul class="blist">
-        <li><strong><span class="nw">3팀(셋째)</span> 귀국 편명 &amp; 수하물:</strong> <span class="nw">1/17 23:15</span> 예약 앱 ⌄ 펼쳐 항공사·편명 확인 + 가는편(VJ875) <strong>위탁 수하물</strong> 추가 여부 결정</li>
+        <li><strong><span class="nw">3팀(셋째)</span> 귀국 항공사 &amp; 수하물:</strong> <span class="nw">1/17 23:15</span>은 <strong>썬푸꾸옥항공 9G420 추정</strong>(비엣젯 동계 스케줄 없음)! 예약 앱 ⌄ 펼쳐 실제 항공사·카운터 확인 + 가는편(VJ875) <strong>위탁 수하물</strong> 추가 여부 결정</li>
         <li><strong><span class="nw">2·3팀</span> e-티켓 발권 완료:</strong> 예약 화면 ‘빠른 발권 요청’ → 최종 항공권 발권 완료 알림 수신 확인</li>
-        <li><strong><span class="nw">3팀(셋째)</span> 1/15 새벽 숙소:</strong> <a href="#t3-plan" style="color:var(--terra);font-weight:800;">A안(가성비 0.5박 추천)</a> · B안(가족방) · C안(노보텔 1박 추가) 중 선택</li>
+        <li><strong><span class="nw">3팀(셋째)</span> 1/15 오전 합류 시각:</strong> <span class="nw">부모님 객실(B안) 확정</span> → 당일 컨디션에 맞춰 <span class="nw">09:30</span> 오행산 동행 vs <span class="nw">12:00</span> 호이안 점심 합류 선택 (<a href="#t3-plan" style="color:var(--terra);font-weight:800;">상세</a>)</li>
         <li><strong>여권 번호 업데이트:</strong> 임시(더미) 입력 탑승객 실제 여권번호 반영 여부 (D-7 전)</li>
-        <li><strong>칠순 만찬 &amp; 레이트 체크아웃:</strong> 1/16 만찬 식당 선택 + 1/17 어르신 휴식용 1객실 연장 여부</li>
+        <li><strong>칠순 만찬 &amp; 레이트 체크아웃:</strong> 1/16 만찬 식당 선택 + 1/17 <strong>부모님 객실(1객실)</strong> 연장 여부</li>
         <li><strong>아이 신장 측정:</strong> 바나힐 티켓용 — 신발 신은 키 <span class="nw">140cm</span> 초과 여부</li>
       </ul>
     </div>
@@ -3917,7 +3942,7 @@ window.__imgFb = function (img) {
       <button type="button" class="btn-chip primary" onclick="window.print()">인쇄 / PDF 저장</button>
     </div>
     <p>
-      2027 다낭 가족여행 모바일 가이드 (v3 · 전 팀 항공편 반영) · 2026.12<br>
+      2027 다낭 가족여행 모바일 가이드 (v5 · 객실 4개 · 부모님방 · 9G420 추정 반영) · 2026.12<br>
       ※ 모든 교통비·입장료는 2026년 참고 시세이며 환율·예약 시점에 따라 달라질 수 있습니다.<br>
       ※ 각 대표 사진은 이해를 돕기 위한 참고 이미지이며, <strong>사진을 누르면 크게 확대</strong>됩니다 (인터넷 연결 필요).<br>
       ※ 체크리스트 기록은 현재 사용 중인 기기 브라우저에 자동 저장됩니다.
@@ -4013,7 +4038,7 @@ window.__imgFb = function (img) {
         { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
         { day: 'DAY 1 오후 (8명)', badge: 'van', btxt: '16인승 6시간', desc: '영응사 → 씨푸드 → 마사지샵', price: '6.5~10.0만', chg: false },
         { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
-        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 숙소 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
         { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
         { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
         { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
@@ -4033,7 +4058,7 @@ window.__imgFb = function (img) {
         { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
         { day: 'DAY 1 오후 (8명) · 변경', badge: 'grab', btxt: '그랩 7인승×2', desc: '영응사·미케비치·마사지샵 분승', price: '2.5~4.0만', chg: true },
         { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
-        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 숙소 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
         { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
         { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
         { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
@@ -4053,7 +4078,7 @@ window.__imgFb = function (img) {
         { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
         { day: 'DAY 1 오후 (8명)', badge: 'van', btxt: '16인승 6시간', desc: '영응사 → 씨푸드 → 마사지샵', price: '6.5~10.0만', chg: false },
         { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
-        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 숙소 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 새벽 (3팀·셋째)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
         { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
         { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
         { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
