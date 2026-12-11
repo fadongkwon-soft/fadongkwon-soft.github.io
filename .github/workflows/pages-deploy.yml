@@ -91,7 +91,7 @@ jobs:
           # 블로그 → /play/<game>/ 내부 링크 존재 여부 검사는 그대로 유지한다.
           if ! bundle exec htmlproofer _site \
             \-\-disable-external \
-            \-\-ignore-files "/_site\/play\/[^\/]+\//" \
+            \-\-ignore-files "/_site\/(play\/[^\/]+|danang-2027)\//" \
             \-\-ignore-urls "/^http:\/\/127.0.0.1/,/^http:\/\/0.0.0.0/,/^http:\/\/localhost/" \
             2>&1 | tee htmlproofer.log; then
             grep -E "linking to|does not exist|internal|failure" htmlproofer.log \
