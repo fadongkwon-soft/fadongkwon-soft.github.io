@@ -2418,8 +2418,8 @@
 
   .main-tabs {
     display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
-    gap: 4px;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 3px;
     margin-bottom: 6px;
   }
 
@@ -2429,8 +2429,8 @@
     align-items: center;
     justify-content: center;
     gap: 1.5px;
-    padding: 6px 2px 5px;
-    border-radius: 10px;
+    padding: 5.5px 1px 4.5px;
+    border-radius: 9px;
     border: 1px solid var(--border);
     background: var(--card);
     color: var(--teal-dark);
@@ -2446,21 +2446,21 @@
   }
 
   .mt-ico {
-    font-size: 14px;
+    font-size: 13.5px;
     line-height: 1.1;
     display: block;
   }
 
   .mt-lbl {
-    font-size: 11px;
+    font-size: 10px;
     font-weight: 800;
     line-height: 1.15;
     white-space: nowrap;
-    letter-spacing: -0.02em;
+    letter-spacing: -0.04em;
   }
 
   html.large-text .mt-lbl {
-    font-size: 11.5px;
+    font-size: 10.2px;
   }
 
   .main-tab.active {
@@ -2906,9 +2906,9 @@
   }
 
   @media (max-width: 350px) {
-    .main-tabs { gap: 3px; }
-    .mt-lbl { font-size: 10px; }
-    .mt-ico { font-size: 13px; }
+    .main-tabs { gap: 2px; }
+    .mt-lbl { font-size: 9px; }
+    .mt-ico { font-size: 12px; }
     .quick-tabs-wrap, .tab-pager { padding-left: 12px; padding-right: 12px; }
   }
 
@@ -2927,6 +2927,208 @@
     }
     .quick-tabs-wrap, .tab-pager, .filter-bar, .tmpl-box + .spa-actions { display: none !important; }
     .din-grp-hdr.hidden-by-flt, .spa-card.hidden-by-flt { display: block !important; }
+  }
+
+
+  /* ===== V12 SOUVENIR SHOPPING TAB ===== */
+  .qtab-btn.wide {
+    grid-column: 1 / -1;
+    background: linear-gradient(90deg, #FBF3E0 0%, #FDF8EE 100%);
+    border-color: var(--gold-bd);
+  }
+
+  .qtab-btn.wide .qtab-txt strong {
+    color: var(--gold);
+  }
+
+  .souv-pair {
+    margin: 0 0 8px !important;
+  }
+
+  .souv-grp-note {
+    font-size: 0.71rem;
+    color: var(--muted);
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-bd);
+    border-radius: 8px;
+    padding: 6px 9px;
+    margin: -2px 0 8px;
+    line-height: 1.4;
+  }
+
+  .souv-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 11px 12px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 7px rgba(15, 82, 87, 0.04);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+  }
+
+  .souv-item.done {
+    background: #EFF6F5;
+    border-color: var(--teal-bd);
+    opacity: 0.72;
+  }
+
+  .souv-item.done .souv-name {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  .souv-item input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    margin-top: 2px;
+    accent-color: var(--teal);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .souv-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .souv-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 3px;
+  }
+
+  .souv-name {
+    font-size: 0.87rem;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .souv-price {
+    text-align: right;
+    flex-shrink: 0;
+    white-space: nowrap;
+    line-height: 1.2;
+  }
+
+  .souv-price strong {
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: var(--teal);
+  }
+
+  .souv-price small {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 600;
+    color: var(--muted);
+    margin-top: 1px;
+  }
+
+  .souv-desc {
+    font-size: 0.77rem;
+    color: #364444;
+    line-height: 1.44;
+    margin-bottom: 6px;
+  }
+
+  .souv-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+
+  .sp-tag {
+    display: inline-block;
+    font-size: 0.63rem;
+    font-weight: 800;
+    padding: 1.5px 6px;
+    border-radius: 5px;
+    white-space: nowrap;
+    line-height: 1.3;
+  }
+  .sp-tag.hot      { background: #FBEBE5; color: #B85A3A; border: 0.5px solid #E6B3A0; }
+  .sp-tag.women    { background: #FCEBF2; color: #A63667; border: 0.5px solid #EBB7CE; }
+  .sp-tag.must     { background: #FBF3E0; color: #9A6B16; border: 0.5px solid #E5C98B; }
+  .sp-tag.bag-ok   { background: var(--teal-bg); color: var(--teal); border: 0.5px solid var(--teal-bd); }
+  .sp-tag.bag-warn { background: #FFF1E6; color: var(--grab); border: 0.5px solid var(--grab-bd); }
+  .sp-tag.bag-info { background: var(--solo-bg); color: var(--solo); border: 0.5px solid var(--solo-bd); }
+
+  .souv-where {
+    display: block;
+    font-size: 0.69rem;
+    font-weight: 600;
+    color: var(--muted);
+    line-height: 1.35;
+  }
+
+  .souv-item.hidden-by-flt,
+  .souv-pair.hidden-by-flt,
+  .souv-grp-note.hidden-by-flt {
+    display: none !important;
+  }
+
+  .spot-route-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .sr-item {
+    background: var(--card-soft);
+    border: 1px solid #E5DCCD;
+    border-radius: 10px;
+    padding: 9px 11px;
+  }
+
+  .sr-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 3px;
+  }
+
+  .sr-top strong {
+    font-size: 0.82rem;
+    font-weight: 800;
+    color: var(--teal-dark);
+  }
+
+  .sr-txt {
+    font-size: 0.75rem;
+    color: #364444;
+    line-height: 1.44;
+  }
+
+  .main-tab.souv-tab .mt-dot {
+    position: absolute;
+    top: 3.5px;
+    right: 3.5px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--gold-line);
+  }
+
+  @media print {
+    .souv-item { break-inside: avoid; box-shadow: none; }
+    .souv-item.hidden-by-flt,
+    .souv-pair.hidden-by-flt,
+    .souv-grp-note.hidden-by-flt { display: flex !important; }
+    .souv-pair.hidden-by-flt { display: grid !important; }
+    .souv-grp-note.hidden-by-flt { display: block !important; }
   }
 
   /* ===== REPRESENTATIVE SPOT / MEAL PHOTOS ===== */
@@ -3257,7 +3459,7 @@ window.__imgFb = function (img) {
     <div class="hero-bar"></div>
     <p class="hero-sub">
       <strong>노보텔 다낭 프리미어 한리버</strong> 전 일정 투숙<br>
-      일정 · 칠순 만찬 · 마사지 · 환전 · 교통 · 준비<br><span class="nw">아래 6개 탭</span>을 눌러 원하는 정보만 편하게 보세요
+      일정 · 만찬 · 마사지 · 기념품 · 환전 · 교통 · 준비<br><span class="nw">아래 7개 탭</span>을 눌러 원하는 정보만 편하게 보세요
     </p>
 
     <div class="kpi-grid">
@@ -3288,7 +3490,7 @@ window.__imgFb = function (img) {
     </p>
   </header>
 
-  <!-- ===== STICKY 6-TAB NAVIGATION ===== -->
+  <!-- ===== STICKY 7-TAB NAVIGATION ===== -->
   <nav class="sticky-nav" id="stickyNav" aria-label="메인 탭 메뉴">
     <div class="main-tabs" role="tablist" aria-label="가이드 주요 탭">
       <button type="button" class="main-tab active" data-tab="plan" role="tab" aria-selected="true" aria-controls="panel-plan">
@@ -3303,6 +3505,11 @@ window.__imgFb = function (img) {
       <button type="button" class="main-tab" data-tab="spa" role="tab" aria-selected="false" aria-controls="panel-spa">
         <span class="mt-ico" aria-hidden="true">💆</span>
         <span class="mt-lbl">마사지</span>
+      </button>
+      <button type="button" class="main-tab souv-tab" data-tab="souvenirs" role="tab" aria-selected="false" aria-controls="panel-souvenirs">
+        <span class="mt-dot" aria-hidden="true"></span>
+        <span class="mt-ico" aria-hidden="true">🎁</span>
+        <span class="mt-lbl">기념품</span>
       </button>
       <button type="button" class="main-tab" data-tab="cash" role="tab" aria-selected="false" aria-controls="panel-cash">
         <span class="mt-ico" aria-hidden="true">💵</span>
@@ -3341,6 +3548,16 @@ window.__imgFb = function (img) {
       <a href="#spa-d2" class="nav-pill">DAY 2 오키드</a>
       <a href="#spa-d3" class="nav-pill">DAY 3 로터스</a>
       <a href="#spa-d4" class="nav-pill accent-pill">DAY 4 아지트</a>
+    </div>
+    <div class="sub-nav" data-sub="souvenirs" aria-label="기념품 빠른 이동">
+      <a href="#souv-beauty" class="nav-pill accent-pill active">뷰티</a>
+      <a href="#souv-choco" class="nav-pill">초콜릿</a>
+      <a href="#souv-coffee" class="nav-pill">커피·차</a>
+      <a href="#souv-snack" class="nav-pill">과자·소스</a>
+      <a href="#souv-pharm" class="nav-pill">약국템</a>
+      <a href="#souv-craft" class="nav-pill">라탄·소품</a>
+      <a href="#souv-spots" class="nav-pill">쇼핑스팟</a>
+      <a href="#souv-customs" class="nav-pill accent-pill">반입주의</a>
     </div>
     <div class="sub-nav" data-sub="cash" aria-label="환전 빠른 이동">
       <a href="#cash-calc" class="nav-pill active">환전 계산표</a>
@@ -3387,6 +3604,11 @@ window.__imgFb = function (img) {
         <button type="button" class="qtab-btn" data-go-tab="transport">
           <span class="qtab-ico" aria-hidden="true">🚗</span>
           <span class="qtab-txt"><strong>교통 · 비용표</strong><span>그랩↔16인승 전환</span></span>
+          <span class="qtab-arr">›</span>
+        </button>
+        <button type="button" class="qtab-btn wide" data-go-tab="souvenirs">
+          <span class="qtab-ico" aria-hidden="true">🎁</span>
+          <span class="qtab-txt"><strong>베트남 기념품 쇼핑 · 22선 (NEW)</strong><span>인스타·숏츠 핫템 · 여자 인기 · 3팀 기내 OK 필터 · 체크리스트</span></span>
           <span class="qtab-arr">›</span>
         </button>
       </div>
@@ -4057,7 +4279,7 @@ window.__imgFb = function (img) {
         <div class="t-head"><span class="t-time">10:30 ~ 12:00</span></div>
         <div class="t-title">한시장 · 핑크성당 · 콩카페</div>
         <figure class="spot-media" role="button" tabindex="0" aria-label="다낭 대성당 핑크성당 전경 사진 크게 보기"><img src="https://statics.vinpearl.com/da-nang-cathedral-01_1673943358.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQn_Yg9Ox4qiIWYt5f6c35tYvvZchbF5MkFNIx8uuqtktGVO02qTR6FFM&amp;s=10" alt="다낭 대성당 핑크성당 전경" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 26%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind tour">관광</span><span class="spot-cap-txt">다낭 대성당 (핑크성당) · 시내 핵심 코스</span></span><span class="spot-zoom">확대</span></figcaption></figure>
-        <p class="t-desc">한시장(환전·아오자이·기념품) → 다낭 대성당(핑크성당) → 더우면 근처 콩카페 휴식</p>
+        <p class="t-desc">한시장(환전·아오자이·<a href="#souvenirs" style="color:var(--terra);font-weight:800;">기념품 22선 →</a>) → 다낭 대성당(핑크성당) → 더우면 근처 콩카페 휴식</p>
         <div class="t-trans">
           <span class="tbadge grab">그랩 7인승 2대 · 5분</span>
           <span class="t-fare">약 0.5~0.8만 원</span>
@@ -4422,7 +4644,7 @@ window.__imgFb = function (img) {
         <div class="mini-tl-row has-photo">
           <span class="mini-tl-time">09:15~11:15</span>
           <div class="mini-tl-txt">
-            <strong>롯데마트 다낭점 쇼핑 (9명 전원)</strong><br>
+            <strong>롯데마트 다낭점 쇼핑 (9명 전원)</strong> <a href="#souvenirs" class="day-spa-link terra" style="margin-left:3px;">쇼핑 22선 체크 ›</a><br>
             <span style="font-size:0.75rem;color:#364444;">오픈 초반이라 매장·계산대가 한산! 커피·망고젤리·캐슈넛·건망고·소스류 일괄 구매 <em>(중간에 어르신은 마트 내 카페 휴식)</em></span><br>
             <span style="font-size:0.72rem;color:var(--muted);">※ 분승 팁: 1호차 1팀 6명(짐 X·3열 아이) / 2호차 2·3팀 3명 + 2팀 캐리어</span><br>
             <span class="tbadge grab" style="margin-top:4px;">그랩 7인승 2대 · 10분 · 약 0.5~0.8만 원</span>
@@ -5187,13 +5409,192 @@ Thank you!</div>
 
     <div class="tab-pager">
       <button type="button" class="pager-btn" data-go-tab="dinner">← 🎂 칠순 만찬</button>
+      <button type="button" class="pager-btn next" data-go-tab="souvenirs">다음 · 🎁 기념품 →</button>
+    </div>
+  </div>
+
+  <!-- ==================== PANEL 4: 기념품 ==================== -->
+  <div class="tab-panel" id="panel-souvenirs" data-tab="souvenirs" role="tabpanel">
+    <div class="print-tab-banner">TAB 4 · 베트남 · 다낭 기념품 쇼핑 22선 (인스타·숏츠 핫템)</div>
+  <section class="sec" id="souvenirs">
+    <div class="sec-head terra">
+      <div>
+        <div class="sec-kicker">TAB · SOUVENIR &amp; SHOPPING</div>
+        <h2 class="sec-title">베트남 기념품 쇼핑 22선</h2>
+      </div>
+      <span class="sec-tag terra">1천~1만 원대</span>
+    </div>
+
+    <div class="callout teal" style="margin-top:0; margin-bottom:12px;">
+      <span class="callout-head">🔥 인스타 · 숏츠 핫템 선정 기준 (과하지 않은 가성비)</span>
+      대부분 <strong>1,000원 ~ 1만 원대</strong> 실속 품목으로, <strong>꼭 사야 할 정석 · 여자들이 좋아하는 뷰티/소품 · 회사/지인 뿌림템</strong>을 추렸습니다. <em>(2026 참고가 · 환율 <span class="nw">100동 ≈ 5.08원</span> 기준)</em>
+    </div>
+
+    <!-- 받는 사람별 추천 조합 -->
+    <div class="card tight">
+      <div class="card-title-row" style="margin-bottom:6px;">
+        <span class="card-title terra" style="font-size:0.9rem;">받는 사람별 찰떡 조합</span>
+        <span class="mini-pill">예산별 팁</span>
+      </div>
+      <div class="pick-grid">
+        <a href="#souv-beauty" class="pick-box top">
+          <span class="pick-tag">👩 여자친구 · 여사친</span>
+          <strong class="pick-name">코쿤 듀오 + 페바 12구</strong>
+          <span class="pick-why">립밤·립스크럽(≈5.5천) + 초콜릿</span>
+        </a>
+        <a href="#souv-snack" class="pick-box">
+          <span class="pick-tag">🏢 회사 · 단체 뿌림</span>
+          <strong class="pick-name">아치카페 · 망고젤리 · 과자</strong>
+          <span class="pick-why">안 쌀과자·코코넛 크래커 ≈1천원대</span>
+        </a>
+        <a href="#souv-choco" class="pick-box">
+          <span class="pick-tag">✨ 감성 · 감사 선물</span>
+          <strong class="pick-name">메종 마루 · 자수 파우치</strong>
+          <span class="pick-why">패키지 고급 · 약 5천~1만 원대</span>
+        </a>
+        <a href="#souv-pharm" class="pick-box">
+          <span class="pick-tag">👨‍👩‍👧 부모님 · 어르신</span>
+          <strong class="pick-name">캐슈넛 · 파스 · 타이거밤</strong>
+          <span class="pick-why">마카다미아 · 연꽃차 · 비판텐</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- 체크리스트 진행률 + 필터 -->
+    <div class="card tight" style="margin-bottom:10px;">
+      <div class="card-title-row" style="margin-bottom:6px;">
+        <span class="card-title" style="font-size:0.9rem;">🛒 장바구니 체크리스트</span>
+        <button type="button" class="reset-btn" data-reset="souv">초기화</button>
+      </div>
+      <div class="prog-wrap" style="margin-bottom:8px;">
+        <div class="prog-bar"><div class="prog-fill" id="souvFill"></div></div>
+        <span class="prog-txt" id="souvTxt">0 / 22</span>
+      </div>
+      <p style="font-size:0.71rem;color:var(--muted);line-height:1.38;">사고 싶은 항목을 미리 터치해 체크해 두세요! <strong>3팀(셋째)</strong>은 아래 <strong>‘✈ 기내 OK’</strong> 버튼을 누르면 위탁 없이 7kg 기내 반입 가능한 품목만 골라볼 수 있습니다.</p>
+    </div>
+
+    <div class="filter-bar" role="toolbar" aria-label="기념품 조건 필터" id="souvFilter">
+      <button type="button" class="flt-btn active" data-sflt="all">전체 22</button>
+      <button type="button" class="flt-btn" data-sflt="hot">🔥 숏츠 핫템 (14)</button>
+      <button type="button" class="flt-btn" data-sflt="women">💖 여자 인기 (14)</button>
+      <button type="button" class="flt-btn" data-sflt="must">⭐ 필수템 (11)</button>
+      <button type="button" class="flt-btn" data-sflt="cheap">💰 5천 원↓ (17)</button>
+      <button type="button" class="flt-btn" data-sflt="mart">🛒 롯데마트 (17)</button>
+      <button type="button" class="flt-btn" data-sflt="cabin">✈ 기내 OK (18)</button>
+    </div>
+
+    <div id="souvList">
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-beauty" data-sgrp="beauty">💄 뷰티 · 여심저격 비건 핫템 <span>인스타·숏츠 최다 등장</span></div>
+    <div class="spot-pair souv-pair" data-sgrp="beauty">
+      <figure class="spot-media" role="button" tabindex="0" aria-label="코쿤 닥락 커피 바디스크럽 200ml와 원두 사진 크게 보기"><img src="https://www.uniquebunny.com/cdn/shop/files/The_Cocoon_Dak_Lak_Coffee_Body_Polish_1200x.webp?v=1753979164" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpAAj3dEdZRYj_TRbr_at7QsDUXF39YfP4m9nEE-qebREyyN-D5Tj6hb8&amp;s=10" alt="코쿤 닥락 커피 바디스크럽 200ml와 원두" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 58%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">뷰티</span><span class="spot-cap-txt">코쿤 커피 바디스크럽</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+      <figure class="spot-media" role="button" tabindex="0" aria-label="생코코넛 위의 코쿤 벤쩨 코코넛 립밤 5g 사진 크게 보기"><img src="https://img.watsonsvn.com/ecommerce/ecom/Cocoon/Cocoon-Coconut-Lip-Balm-5g-1.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1i-P2vSwCE2tVwz80H_1s9sD2bBZFj5B64PS6jvVcc4Upe9DczE_KB9Q&amp;s=10" alt="생코코넛 위의 코쿤 벤쩨 코코넛 립밤 5g" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 50%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">뷰티</span><span class="spot-cap-txt">코쿤 코코넛 립밤 (5g)</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+    </div>
+    <label class="souv-item" data-stags="beauty hot women must cheap mart cabin"><input type="checkbox" data-key="s1"><div class="souv-body"><div class="souv-top"><span class="souv-name">코쿤 벤쩨 코코넛 립밤 (5g)</span><span class="souv-price"><strong>약 3.2~3.5만 동</strong><small>약 1,600~1,800원</small></span></div><p class="souv-desc">베트남 국민 비건 브랜드 ‘코쿤(Cocoon)’ 입문 1위! 촉촉하고 1천원대라 여자 지인 여러 명에게 가볍게 돌리기 최고.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK (고체 5g)</span></div><span class="souv-where">📍 롯데마트 2층 · 하사키 · 왓슨스 · 가디언</span></div></label>
+    <label class="souv-item" data-stags="beauty hot women must mart"><input type="checkbox" data-key="s2"><div class="souv-body"><div class="souv-top"><span class="souv-name">코쿤 닥락 커피 바디스크럽 (200ml)</span><span class="souv-price"><strong>약 12.5만 동</strong><small>약 6,300원</small></span></div><p class="souv-desc">인스타 릴스·숏츠 대표 바이럴템! 곱게 간 닥락 원두와 코코아버터로 각질 제거 후 부들부들하고 향이 고급스러움.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-warn">🧳 위탁 필수 (200ml)</span></div><span class="souv-where">📍 롯데마트 2층 · 하사키 · 왓슨스 · 가디언</span></div></label>
+    <label class="souv-item" data-stags="beauty hot women cheap mart cabin"><input type="checkbox" data-key="s3"><div class="souv-body"><div class="souv-top"><span class="souv-name">코쿤 커피 립 스크럽 (5g)</span><span class="souv-price"><strong>약 7.5만 동</strong><small>약 3,800원</small></span></div><p class="souv-desc">커피 파우더+흑설탕 스틱형 입술 각질 케어. 위 <strong>코코넛 립밤과 2종 듀오</strong>(합 약 5,500원)로 선물하면 센스 만점!</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (스틱 5g)</span></div><span class="souv-where">📍 롯데마트 2층 · 하사키 · 왓슨스 · 가디언</span></div></label>
+    <label class="souv-item" data-stags="beauty hot women mart"><input type="checkbox" data-key="s4"><div class="souv-body"><div class="souv-top"><span class="souv-name">코쿤 포멜로(자몽) 헤어토닉 (140ml)</span><span class="souv-price"><strong>약 16.5만 동</strong><small>약 8,400원</small></span></div><p class="souv-desc">두피·모발 케어용 2층상 미스트 에센스. 상큼한 자몽 껍질 오일 향이 산뜻해 2040 여성들 재구매율 최상위.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-warn">🧳 위탁 필수 (140ml)</span></div><span class="souv-where">📍 롯데마트 2층 · 하사키 · 왓슨스 · 가디언</span></div></label>
+
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-choco" data-sgrp="choco">🍫 감성 수제 초콜릿 · 달달 선물 <span>포장이 예뻐 그대로 선물</span></div>
+    <div class="spot-pair souv-pair" data-sgrp="choco">
+      <figure class="spot-media" role="button" tabindex="0" aria-label="페바 초콜릿 다낭 민트블루 선물 상자와 쇼핑백 사진 크게 보기"><img src="https://phevaworld.com/wp-content/uploads/2024/11/03-40m-B4.png" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTruo-flpI0sNVIOI2PMRAZ4pRlJuSXyeEfWEoYkBAnxl_JRtNS5jPaBfA&amp;s=10" alt="페바 초콜릿 다낭 민트블루 선물 상자와 쇼핑백" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 50%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">선물</span><span class="spot-cap-txt">페바 초콜릿 (Pheva)</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+      <figure class="spot-media" role="button" tabindex="0" aria-label="화려한 베트남 패턴 패키지의 메종 마루 수제 초콜릿 바 세트 사진 크게 보기"><img src="https://maisonmarou.com/cdn/shop/files/set-6-flavors-of-vietnam-chocolate-bars-christmas.jpg?v=1792663497" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEvbYoMgq830s_d6jdUnqJueLg4UL3WLBv7YIAt_G0Mnv7lFMSSCOGkbrR&amp;s=10" alt="화려한 베트남 패턴 패키지의 메종 마루 수제 초콜릿 바 세트" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 52%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">수제</span><span class="spot-cap-txt">메종 마루 (Maison Marou)</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+    </div>
+    <label class="souv-item" data-stags="choco hot women must cabin"><input type="checkbox" data-key="s5"><div class="souv-body"><div class="souv-top"><span class="souv-name">페바(Pheva) 초콜릿 (12·24·40구)</span><span class="souv-price"><strong>24구 약 20만 동</strong><small>약 1.0만 원</small></span></div><p class="souv-desc">다낭 로컬 명물! 민트·레드 등 <strong>원하는 상자 색과 맛(피스타치오·후추·오렌지·참깨 등)을 직접 골라</strong> 담는 재미. 쇼핑백이 예뻐 여자 동료 선물 1순위.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK (직사광선↓)</span></div><span class="souv-where">📍 페바 매장 (239 Trần Phú · 골든로터스 옆)</span></div></label>
+    <label class="souv-item" data-stags="choco hot women cabin"><input type="checkbox" data-key="s6"><div class="souv-body"><div class="souv-top"><span class="souv-name">메종 마루(Maison Marou) 빈투바</span><span class="souv-price"><strong>바 약 10~17만 동</strong><small>약 5,100~8,600원</small></span></div><p class="souv-desc">베트남 카카오 산지별 프랑스식 프리미엄 빈투바(선물세트 25~55만 동). 감각적인 금박 패키지로 ‘특별히 챙긴 선물’ 느낌!</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (고체)</span></div><span class="souv-where">📍 메종 마루 다낭 (197 Trần Phú · 골든로터스 옆)</span></div></label>
+    <label class="souv-item" data-stags="choco cheap mart cabin"><input type="checkbox" data-key="s7"><div class="souv-body"><div class="souv-top"><span class="souv-name">코코넛 캔디 · 알루비아 미니 초콜릿</span><span class="souv-price"><strong>캔디 약 2~5만 동</strong><small>약 1,000~2,500원</small></span></div><p class="souv-desc">고소·쫀득한 벤쩨 코코넛 캔디는 부담 없는 사무실 간식, 알루비아(Alluvia)는 메콩델타 감성 초콜릿(편집샵).</p><div class="souv-meta"><span class="sp-tag bag-ok">✈ 기내 OK</span></div><span class="souv-where">📍 롯데마트 · 다낭 시내 편집샵</span></div></label>
+
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-coffee" data-sgrp="coffee">☕ 커피 · 차 (실패 제로) <span>가볍고 취향 저격</span></div>
+    <div class="spot-pair souv-pair" data-sgrp="coffee">
+      <figure class="spot-media" role="button" tabindex="0" aria-label="아치카페 코코넛 카푸치노 커피 박스와 스틱 사진 크게 보기"><img src="https://i.ebayimg.com/images/g/5TIAAOSwcV5jEukt/s-l1200.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8fcP6eKRQIl0Gu93rXgtbTtzQ7qfPl9rKc8iieBQh0UHx7o8CtaWOnSY&amp;s=10" alt="아치카페 코코넛 카푸치노 커피 박스와 스틱" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 50%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">커피</span><span class="spot-cap-txt">아치카페 코코넛 카푸치노</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+      <figure class="spot-media" role="button" tabindex="0" aria-label="베트남 스테인리스 핀 드리퍼와 쭝웬 커피잔 사진 크게 보기"><img src="https://www.cremashop.eu/content/galleries/trung-nguyen/creative-2/trung-nguyen-creative-2-5609.jpeg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmJYhezURQ6e-cfERFUWH3wxZrGywK_hTO9FxLYqCFJr-y7TNfA4wB1wRY&amp;s=10" alt="베트남 스테인리스 핀 드리퍼와 쭝웬 커피잔" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 48%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">드립</span><span class="spot-cap-txt">베트남 핀(Phin) 드리퍼</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+    </div>
+    <label class="souv-item" data-stags="coffee hot women must cheap mart cabin"><input type="checkbox" data-key="s8"><div class="souv-body"><div class="souv-top"><span class="souv-name">아치카페 코코넛 카푸치노 (12T)</span><span class="souv-price"><strong>약 6.5만 동</strong><small>약 3,300원</small></span></div><p class="souv-desc">집에서 즐기는 콩카페 코코넛커피! 당도를 낮춘 <strong>라이트 버전</strong>도 큰 인기. 얼음·우유 살짝 넣으면 카페 퀄리티.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK (분말)</span></div><span class="souv-where">📍 롯데마트 다낭점</span></div></label>
+    <label class="souv-item" data-stags="coffee hot women mart cabin"><input type="checkbox" data-key="s9"><div class="souv-body"><div class="souv-top"><span class="souv-name">소금커피 · 콩카페 코코넛/연유 믹스</span><span class="souv-price"><strong>약 6~10만 동</strong><small>약 3,000~5,100원</small></span></div><p class="souv-desc">숏츠 트렌드 <strong>단짠 소금커피(Cà phê muối)</strong>와 콩카페 코코넛·박씨우·연유라떼 스틱 박스. 커피 좋아하는 여성 지인 픽!</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (분말)</span></div><span class="souv-where">📍 롯데마트 · 콩카페 · 쭝웬 매장</span></div></label>
+    <label class="souv-item" data-stags="coffee must cheap mart cabin"><input type="checkbox" data-key="s10"><div class="souv-body"><div class="souv-top"><span class="souv-name">G7 3in1 · 쭝웬 원두 (+핀 드리퍼)</span><span class="souv-price"><strong>G7 약 6~12만 동</strong><small>약 3,000~6,100원</small></span></div><p class="souv-desc">호불호 없는 국민 커피. <strong>스테인리스 핀(Phin) 필터</strong>(약 3~6만 동)를 원두와 세트로 묶으면 이국적이고 실용적인 선물!</p><div class="souv-meta"><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK</span></div><span class="souv-where">📍 롯데마트 · 쭝웬 레전드</span></div></label>
+    <label class="souv-item" data-stags="coffee women cheap mart cabin"><input type="checkbox" data-key="s11"><div class="souv-body"><div class="souv-top"><span class="souv-name">푹롱(Phúc Long) 복숭아차 · 연꽃차</span><span class="souv-price"><strong>약 4~9만 동</strong><small>약 2,000~4,600원</small></span></div><p class="souv-desc">커피 못 마시는 친구·어르신용 구원템! 향긋한 복숭아·우롱 아이스티 티백 또는 은은한 베트남 연꽃차.</p><div class="souv-meta"><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (티백)</span></div><span class="souv-where">📍 롯데마트 · 푹롱 매장</span></div></label>
+
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-snack" data-sgrp="snack">🥭 과자 · 견과 · 마법 소스 <span>롯데마트 한 번에 싹쓸이</span></div>
+    <label class="souv-item" data-stags="snack must cheap mart"><input type="checkbox" data-key="s12"><div class="souv-body"><div class="souv-top"><span class="souv-name">망고젤리 (탑젤리 / 체리쉬 10+1)</span><span class="souv-price"><strong>1봉 약 4.35만 동</strong><small>약 2,200원 (10+1≈2.2만)</small></span></div><p class="souv-desc">과육감 쫀득한 다낭 1등 간식! 한시장은 저가 유사품 이슈가 있어 <strong>롯데마트 정품 10+1 묶음</strong> 추천.</p><div class="souv-meta"><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-warn">🧳 위탁 권장 (젤·푸딩류)</span></div><span class="souv-where">📍 롯데마트 다낭점</span></div></label>
+    <label class="souv-item" data-stags="snack must cheap mart cabin"><input type="checkbox" data-key="s13"><div class="souv-body"><div class="souv-top"><span class="souv-name">껍질 캐슈넛 · 로스팅 마카다미아</span><span class="souv-price"><strong>200g 약 7.3~9.9만 동</strong><small>약 3,700~5,000원</small></span></div><p class="souv-desc">고소함 끝판왕! 부모님·어르신 효도 &amp; 맥주 안주 최고. <strong>마카다미아(약 17.8만 동/≈9,000원)</strong>는 껍질 까는 오프너 동봉 확인.</p><div class="souv-meta"><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK</span></div><span class="souv-where">📍 롯데마트 · 한시장 1층 (진공 확인)</span></div></label>
+    <label class="souv-item" data-stags="snack hot women cheap mart cabin"><input type="checkbox" data-key="s14"><div class="souv-body"><div class="souv-top"><span class="souv-name">‘깟쭈(Cat Chu)’ 소프트 건망고</span><span class="souv-price"><strong>1봉 약 7.3만 동</strong><small>약 3,700원</small></span></div><p class="souv-desc">설탕 범벅이 아닌 쫀득·새콤달콤 고급 품종 깟쭈가 2026 인기 트렌드! <strong>저당/무가당(No Sugar)</strong> 표기 확인 추천.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (건과일)</span></div><span class="souv-where">📍 롯데마트 · 한시장 1층 (시식 후 구매)</span></div></label>
+    <label class="souv-item" data-stags="snack must cheap mart cabin"><input type="checkbox" data-key="s15"><div class="souv-body"><div class="souv-top"><span class="souv-name">코코넛 크래커 · 안(An) 쌀과자 · 게리</span><span class="souv-price"><strong>약 2.3~3.0만 동</strong><small>약 1,200~1,500원</small></span></div><p class="souv-desc">바삭 고소 코코넛 크래커·짭조름 안 쌀과자·단짠 게리 치즈크래커! 천원대라 <strong>회사·아이 친구 대량 나눔템</strong> 1티어.</p><div class="souv-meta"><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK (가벼움)</span></div><span class="souv-where">📍 롯데마트 다낭점 (부서짐 주의)</span></div></label>
+    <label class="souv-item" data-stags="snack hot cheap mart"><input type="checkbox" data-key="s16"><div class="souv-body"><div class="souv-top"><span class="souv-name">친수 칠리소스 · 하오하오 새우소금</span><span class="souv-price"><strong>친수 1kg 약 5.0만 동</strong><small>약 2,500원 (소금≈500~1,000원)</small></span></div><p class="souv-desc">자취·요리러 숏츠 필수템! 마늘향 감칠맛 친수(Chinsu) 칠리소스와 과일·새우·삼겹살에 찍어 먹는 하오하오 분홍 소금.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag bag-warn">🧳 소스 위탁 / 소금 기내 OK</span></div><span class="souv-where">📍 롯데마트 다낭점</span></div></label>
+
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-pharm" data-sgrp="pharm">💊 약국 · 생활 반값템 <span>한국 대비 체감 할인 최고</span></div>
+    <p class="souv-grp-note" data-sgrp="pharm">※ 베트남 약국 제품은 국내 유통 제품과 세부 성분·분류가 다를 수 있습니다. 구매 시 영문 성분표·봉인·사용기한을 꼭 확인하세요.</p>
+    <label class="souv-item" data-stags="pharm hot women must cheap mart cabin"><input type="checkbox" data-key="s17"><div class="souv-body"><div class="souv-top"><span class="souv-name">비판텐 밤 (30g) · 더마틱스 울트라 (15g)</span><span class="souv-price"><strong>7.2만 / 31만 동</strong><small>약 3,700원 / 약 1.6만 원</small></span></div><p class="souv-desc">한국 약국보다 크게 저렴해 인스타 약국 하울 1·2위 단골! 비판텐은 보습·진정 멀티 밤, 더마틱스 울트라는 실리콘 겔 흉터 케어.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-info">✈ 100ml↓ (1L 지퍼백)</span></div><span class="souv-where">📍 롯데마트 내 약국 · 파마시티 · 롱쩌우</span></div></label>
+    <label class="souv-item" data-stags="pharm hot must cheap mart cabin"><input type="checkbox" data-key="s18"><div class="souv-body"><div class="souv-top"><span class="souv-name">스트렙실 (24정) · 시스테인 울트라 (10ml)</span><span class="souv-price"><strong>3.75만 / 11만 동</strong><small>약 1,900원 / 약 5,600원</small></span></div><p class="souv-desc">목 따가울 때 스트렙실은 24정 한 박스가 약 1,900원대! 비행기·사무실 건조한 눈용 인공눈물 시스테인 울트라도 인기.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-ok">✈ 기내 OK (점안액 지퍼백)</span></div><span class="souv-where">📍 롯데마트 내 약국 · 파마시티 · 롱쩌우</span></div></label>
+    <label class="souv-item" data-stags="pharm must cheap mart cabin"><input type="checkbox" data-key="s19"><div class="souv-body"><div class="souv-top"><span class="souv-name">샤론파스 (5매) · 타이거밤 · 센소다인</span><span class="souv-price"><strong>파스 약 4.5만 동</strong><small>약 2,300원 (밤≈1,300~4,100원)</small></span></div><p class="souv-desc">여행 중 부모님 어깨·다리에 바로 붙일 샤론파스 &amp; 시원한 호랑이연고, 한국보다 저렴한 센소다인 치약 묶음.</p><div class="souv-meta"><span class="sp-tag must">⭐ 필수</span><span class="sp-tag bag-info">✈ 파스 OK / 치약 100ml↑ 위탁</span></div><span class="souv-where">📍 롯데마트 · 파마시티 · 롱쩌우</span></div></label>
+
+    <div class="din-grp-hdr souv-grp-hdr" id="souv-craft" data-sgrp="craft">🧺 라탄 · 자수 · 감성 소품 <span>여자 지인·인테리어 취향저격</span></div>
+    <div class="spot-pair souv-pair" data-sgrp="craft">
+      <figure class="spot-media" role="button" tabindex="0" aria-label="호이안·다낭 시장에 걸린 원형 수제 라탄백들 사진 크게 보기"><img src="https://dailytravelpill.com/wp-content/uploads/2018/05/hoi-an-shopping.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzKG2YkmCaCzN7IHfI4o0C10Wg4p_PRWEUw-UBV-8rn_lCSUbi9x6HL2w&amp;s=10" alt="호이안·다낭 시장에 걸린 원형 수제 라탄백들" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 50%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">라탄</span><span class="spot-cap-txt">수제 라탄백 · 코스터</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+      <figure class="spot-media" role="button" tabindex="0" aria-label="화려한 색감의 베트남 전통 핸드메이드 자수 파우치와 가방 사진 크게 보기"><img src="https://d2e5ushqwiltxm.cloudfront.net/wp-content/uploads/sites/86/2026/07/16031532/%C4%91a%CC%A3%CC%86t-te%CC%82n-a%CC%89nh-8.jpg" data-fb="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4y4E3Bfk5hTPuI0nqMgvYVm_KJSYJ8WJ2gmlLAVQQm34rFdFheiCp9k8X&amp;s=10" alt="화려한 색감의 베트남 전통 핸드메이드 자수 파우치와 가방" referrerpolicy="no-referrer" loading="lazy" decoding="async" style="object-position:center 48%;" onerror="window.__imgFb(this)"><figcaption class="spot-cap"><span class="spot-cap-left"><span class="spot-cap-kind">자수</span><span class="spot-cap-txt">전통 자수 파우치·백</span></span><span class="spot-zoom">확대</span></figcaption></figure>
+    </div>
+    <label class="souv-item" data-stags="craft hot women cheap cabin"><input type="checkbox" data-key="s20"><div class="souv-body"><div class="souv-top"><span class="souv-name">미니 라탄백 · 라탄 컵받침(코스터)</span><span class="souv-price"><strong>코스터 2~5만 동</strong><small>약 1~2,500원 (백≈0.8~1.5만)</small></span></div><p class="souv-desc">휴양지 감성 라탄백과 집들이·홈카페용 라탄 코스터·티트레이. 시장에서는 부르는 값의 <strong>50~60%선부터 웃으며 흥정</strong>!</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (가벼움)</span></div><span class="souv-where">📍 한시장 2층 · 호이안 야시장 (현금)</span></div></label>
+    <label class="souv-item" data-stags="craft hot women cheap cabin"><input type="checkbox" data-key="s21"><div class="souv-body"><div class="souv-top"><span class="souv-name">핸드메이드 자수 파우치 · 실크 스카프</span><span class="souv-price"><strong>파우치 5~12만 동</strong><small>약 2,500~6,100원</small></span></div><p class="souv-desc">부피·무게 거의 제로! 화장품·에어팟·생리대 파우치로 예뻐 여사친 선물 만족도 높고, 실크 스카프(10~25만 동)는 어머니 지인용.</p><div class="souv-meta"><span class="sp-tag hot">🔥 핫템</span><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK (초경량)</span></div><span class="souv-where">📍 호이안 올드타운 · 야시장 · 한시장</span></div></label>
+    <label class="souv-item" data-stags="craft women cheap cabin"><input type="checkbox" data-key="s22"><div class="souv-body"><div class="souv-top"><span class="souv-name">다낭 일러스트 마그넷 · 키링 · 에코백</span><span class="souv-price"><strong>약 3~15만 동</strong><small>약 1,500~7,600원</small></span></div><p class="souv-desc">흥정 스트레스 없는 정찰제 감성 굿즈! <strong>노보텔(36번지) 바로 옆집(34번지)</strong>이라 오가며 가볍게 들러 보기 좋음.</p><div class="souv-meta"><span class="sp-tag women">💖 여자인기</span><span class="sp-tag bag-ok">✈ 기내 OK</span></div><span class="souv-where">📍 다낭 수베니어 (34 Bạch Đằng · 영업 확인)</span></div></label>
+    </div>
+
+    <!-- 우리 일정 동선별 쇼핑 스팟 4곳 -->
+    <div class="card anchor-target" id="souv-spots" style="margin-top:14px;">
+      <div class="card-title-row" style="margin-bottom:8px;">
+        <span class="card-title">📍 동선별 핵심 쇼핑 스팟 4곳</span>
+        <span class="mini-pill ok">주소 복사</span>
+      </div>
+      <div class="spot-route-list">
+        <div class="sr-item">
+          <div class="sr-top"><strong>① 롯데마트 다낭점</strong><span class="mini-pill ok">DAY 4 오전 · 카드 OK</span></div>
+          <p class="sr-txt">06 Nại Nam, Hòa Cường · <span class="nw">08:00~22:00</span> · 정찰제!<br>마트(커피·망고젤리 10+1·과자·견과·소스·치약) + <strong>2층 화장품 존(코쿤)</strong> + <strong>내부 약국</strong>까지 9명이 한 번에 해결.</p>
+          <div class="spa-actions" style="margin-top:5px;">
+            <button type="button" class="copy-chip" data-copy="Lotte Mart Danang, 06 Nai Nam, Hoa Cuong, Da Nang" data-label="롯데마트 주소">주소 복사</button>
+            <a href="#day4" class="copy-chip gold">DAY 4 일정 ›</a>
+          </div>
+        </div>
+        <div class="sr-item">
+          <div class="sr-top"><strong>② 쩐푸 거리 초콜릿 골목</strong><span class="mini-pill">DAY 1 · DAY 3 · 카드 OK</span></div>
+          <p class="sr-txt"><strong>메종 마루(197 Trần Phú)</strong> &amp; <strong>페바(239 Trần Phú · <span class="nw">+84 236 3566 030</span>)</strong> — DAY 3 마사지③ <strong>골든로터스 1호점(209번지) 바로 양옆 도보 1~2분!</strong> 마사지 전후 15분이면 구매 완료.</p>
+          <div class="spa-actions" style="margin-top:5px;">
+            <button type="button" class="copy-chip" data-copy="239 Tran Phu, Hai Chau, Da Nang" data-label="페바 초콜릿 주소">페바 복사</button>
+            <button type="button" class="copy-chip" data-copy="197 Tran Phu, Hai Chau, Da Nang" data-label="메종 마루 주소">메종마루 복사</button>
+          </div>
+        </div>
+        <div class="sr-item">
+          <div class="sr-top"><strong>③ 한시장 &amp; 노보텔 옆 수베니어</strong><span class="mini-pill warn">DAY 1 오전 · 흥정/현금</span></div>
+          <p class="sr-txt"><strong>한시장(119 Trần Phú):</strong> 1층 건망고·캐슈넛 시식 / 2층 아오자이·라탄백·원피스 <em>(오전 추천 · 현금 결제)</em>.<br><strong>다낭 수베니어(34 Bạch Đằng):</strong> 노보텔(36번지) 바로 옆 정찰제 감성 소품 <em>(영업 현황 방문 시 확인)</em>.</p>
+          <div class="spa-actions" style="margin-top:5px;">
+            <button type="button" class="copy-chip" data-copy="119 Tran Phu, Hai Chau, Da Nang" data-label="한시장 주소">한시장 복사</button>
+            <a href="#cash" class="copy-chip">환전표 ›</a>
+          </div>
+        </div>
+        <div class="sr-item">
+          <div class="sr-top"><strong>④ 호이안 올드타운 · 야시장</strong><span class="mini-pill warn">DAY 2 저녁 · 흥정/현금</span></div>
+          <p class="sr-txt">자수 파우치·라탄백·코스터·실크 스카프 종류가 가장 다양! 같은 가게에서 2~3개 묶어 <strong>50~60%선부터 정중하게 흥정</strong>하세요.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 수하물 & 한국 세관 반입 주의 -->
+    <div class="callout terra anchor-target" id="souv-customs">
+      <span class="callout-head">⚠ 수하물 · 한국 세관 반입 주의사항</span>
+      <ul class="blist compact">
+        <li><strong>망고젤리 vs 컵형 곤약젤리:</strong> 탑젤리 등 일반 망고젤리는 반입 가능하지만, <strong>미니 컵형 곤약젤리</strong>는 한국 세관 반입 금지(위탁 포함)입니다. 젤리·푸딩은 기내 100ml 액체·젤류 제한에 걸릴 수 있어 <strong>위탁 캐리어 이중 포장</strong>을 권장합니다.</li>
+        <li><strong>느억맘(피쉬소스) 비추천:</strong> 특유의 냄새·누수 때문에 항공사별로 기내 반입이 제한·금지되며 위탁 기준도 까다롭습니다. 요리 선물은 <strong>파우더형 새우·라임소금</strong>이나 밀봉 칠리소스(위탁)가 안전합니다.</li>
+        <li><strong>육포 · 소시지 · 생과일 금지:</strong> 반미 속 햄·육포 등 <strong>가공육과 생망고(신선 과일)</strong>는 한국 반입 절대 금지! <em>(건망고·볶은 견과류만 OK)</em></li>
+        <li><strong>3팀(셋째) 기내 7kg 합산:</strong> 코쿤 바디스크럽(200ml)·헤어토닉(140ml)·칠리소스·망고젤리는 <strong><span class="nw">DAY 4 13:15</span> 노보텔에서 1팀 위탁 캐리어에 합산</strong>하세요!</li>
+      </ul>
+    </div>
+  </section>
+
+    <div class="tab-pager">
+      <button type="button" class="pager-btn" data-go-tab="spa">← 💆 마사지</button>
       <button type="button" class="pager-btn next" data-go-tab="cash">다음 · 💵 환전 →</button>
     </div>
   </div>
 
-  <!-- ==================== PANEL 4: 환전 ==================== -->
+  <!-- ==================== PANEL 5: 환전 ==================== -->
   <div class="tab-panel" id="panel-cash" data-tab="cash" role="tabpanel">
-    <div class="print-tab-banner">TAB 4 · 날짜별 현금 환전 예상 가이드</div>
+    <div class="print-tab-banner">TAB 5 · 날짜별 현금 환전 예상 가이드</div>
   <!-- ===== 06. CASH EXCHANGE BUDGET ===== -->
   <section class="sec" id="cash">
     <div class="sec-head">
@@ -5355,6 +5756,7 @@ Thank you!</div>
           <li><strong>소액권 필수 요청:</strong> 50만 동 고액권만 받으면 팁 줄 때 곤란합니다. 환전 시 <strong>10만 동 · 5만 동 · 2만 동</strong>을 꼭 섞어 받으세요! <em>(50만 동과 2만 동은 파란색이라 결제 전 0 개수 확인 주의!)</em></li>
           <li><strong>호이안 로컬 식사 대비:</strong> 2일차 점심·저녁을 현금 전용 식당에서 드실 경우 <strong>+350~400만 동(약 18~20만 원)</strong>을 추가 환전하거나, <strong>트래블월렛·트래블로그 카드</strong>로 현지 ATM 출금하세요.</li>
           <li><strong>칠순 만찬 비용:</strong> 3일차 <a href="#dinner" style="color:var(--teal);font-weight:800;">칠순 가족 만찬</a> 후보 9곳은 모두 <strong>신용카드 결제 기준</strong>이므로 위 현금 환전표에는 포함되어 있지 않습니다.</li>
+          <li><strong>기념품 결제 구분:</strong> <a href="#souvenirs" style="color:var(--teal);font-weight:800;">기념품 탭</a> 품목 중 롯데마트·코쿤·약국·페바·메종마루는 <strong>카드 결제</strong> 가능하며, 한시장·호이안 라탄·자수 소품은 <strong>현금</strong>이 유리합니다.</li>
           <li><strong>바구니배 현장 결제 시:</strong> 사전 바우처 대신 현장 매표 시 인당 약 15~20만 동(9명 약 150만 동)이 추가됩니다.</li>
         </ul>
       </div>
@@ -5362,14 +5764,14 @@ Thank you!</div>
   </section>
 
     <div class="tab-pager">
-      <button type="button" class="pager-btn" data-go-tab="spa">← 💆 마사지</button>
+      <button type="button" class="pager-btn" data-go-tab="souvenirs">← 🎁 기념품</button>
       <button type="button" class="pager-btn next" data-go-tab="transport">다음 · 🚗 교통 →</button>
     </div>
   </div>
 
-  <!-- ==================== PANEL 5: 교통 ==================== -->
+  <!-- ==================== PANEL 6: 교통 ==================== -->
   <div class="tab-panel" id="panel-transport" data-tab="transport" role="tabpanel">
-    <div class="print-tab-banner">TAB 5 · 그랩·대절 전환 &amp; 예상 교통비</div>
+    <div class="print-tab-banner">TAB 6 · 그랩·대절 전환 &amp; 예상 교통비</div>
   <!-- ===== 04. TRANSPORT CHANGEOVER & COSTS ===== -->
   <section class="sec" id="transport">
     <div class="sec-head terra">
@@ -5631,9 +6033,9 @@ Thank you!</div>
     </div>
   </div>
 
-  <!-- ==================== PANEL 6: 준비 ==================== -->
+  <!-- ==================== PANEL 7: 준비 ==================== -->
   <div class="tab-panel" id="panel-prep" data-tab="prep" role="tabpanel">
-    <div class="print-tab-banner">TAB 6 · 날씨 · 우천 대책 · 준비물 · 사전 예약</div>
+    <div class="print-tab-banner">TAB 7 · 날씨 · 우천 대책 · 준비물 · 사전 예약</div>
   <!-- ===== 11. WEATHER, PLAN B & PACKING ===== -->
   <section class="sec" id="weather">
     <div class="sec-head">
@@ -5905,10 +6307,10 @@ Thank you!</div>
       <button type="button" class="btn-chip primary" onclick="window.print()">인쇄 / PDF 저장</button>
     </div>
     <p>
-      2027 다낭 가족여행 모바일 가이드 (v11 · 1/17 오후 다낭박물관·뷰카페·대안 사진 6장 추가) · 2026.12<br>
+      2027 다낭 가족여행 모바일 가이드 (v12 · 7개 탭 · 베트남 기념품 쇼핑 22선 탭 추가) · 2026.12<br>
       ※ 모든 교통비·입장료는 2026년 참고 시세이며 환율·예약 시점에 따라 달라질 수 있습니다.<br>
       ※ 각 대표 사진은 이해를 돕기 위한 참고 이미지이며, <strong>사진을 누르면 크게 확대</strong>됩니다 (인터넷 연결 필요).<br>
-      ※ 인쇄 / PDF 저장 시에는 <strong>6개 탭의 전체 내용</strong>이 순서대로 모두 출력됩니다.<br>
+      ※ 인쇄 / PDF 저장 시에는 <strong>7개 탭의 전체 내용</strong>이 순서대로 모두 출력됩니다.<br>
       ※ 체크리스트 기록은 현재 사용 중인 기기 브라우저에 자동 저장됩니다.
     </p>
   </footer>
@@ -6303,6 +6705,7 @@ Thank you!</div>
 
   var resetPack = initChecklist('packList', 'packFill', 'packTxt', '.pack-item');
   var resetBook = initChecklist('bookList', 'bookFill', 'bookTxt', '.chk-item');
+  var resetSouv = initChecklist('souvList', 'souvFill', 'souvTxt', '.souv-item');
 
   var resetBtns = document.querySelectorAll('.reset-btn');
   for (var r = 0; r < resetBtns.length; r++) {
@@ -6310,6 +6713,7 @@ Thank you!</div>
       var target = this.getAttribute('data-reset');
       if (target === 'pack' && resetPack) resetPack();
       if (target === 'book' && resetBook) resetBook();
+      if (target === 'souv' && resetSouv) resetSouv();
     });
   }
 
@@ -6372,9 +6776,12 @@ Thank you!</div>
     if (opts.targetId) {
       var targetEl = document.getElementById(opts.targetId);
       if (targetEl) {
-        // Reset dinner filter if jumping to a hidden dinner card
+        // Reset dinner/souvenir filter if jumping to a hidden element
         if (tabId === 'dinner' && targetEl.classList.contains('hidden-by-flt')) {
           applyDinnerFilter('all');
+        }
+        if (tabId === 'souvenirs' && targetEl.classList.contains('hidden-by-flt')) {
+          applySouvFilter('all');
         }
         setSubActive(tabId, opts.targetId);
         requestAnimationFrame(function () {
@@ -6490,6 +6897,33 @@ Thank you!</div>
   for (var fb = 0; fb < fltBtns.length; fb++) {
     fltBtns[fb].addEventListener('click', function () {
       applyDinnerFilter(this.getAttribute('data-flt'));
+    });
+  }
+
+
+  // Souvenir category/tag filter
+  var sFltBtns = document.querySelectorAll('#souvFilter .flt-btn');
+  var souvItems = document.querySelectorAll('.souv-item[data-stags]');
+  var souvGrpEls = document.querySelectorAll('[data-sgrp]');
+  function applySouvFilter(flt) {
+    for (var i = 0; i < sFltBtns.length; i++) {
+      sFltBtns[i].classList.toggle('active', sFltBtns[i].getAttribute('data-sflt') === flt);
+    }
+    var visibleGrp = {};
+    for (var c = 0; c < souvItems.length; c++) {
+      var tags = (souvItems[c].getAttribute('data-stags') || '').split(' ');
+      var show = (flt === 'all') || (tags.indexOf(flt) !== -1);
+      souvItems[c].classList.toggle('hidden-by-flt', !show);
+      if (show) visibleGrp[tags[0]] = true;
+    }
+    for (var g = 0; g < souvGrpEls.length; g++) {
+      var gk = souvGrpEls[g].getAttribute('data-sgrp');
+      souvGrpEls[g].classList.toggle('hidden-by-flt', !visibleGrp[gk]);
+    }
+  }
+  for (var sb = 0; sb < sFltBtns.length; sb++) {
+    sFltBtns[sb].addEventListener('click', function () {
+      applySouvFilter(this.getAttribute('data-sflt'));
     });
   }
 
