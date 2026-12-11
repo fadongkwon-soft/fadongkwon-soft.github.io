@@ -73,7 +73,13 @@ jobs:
           if [ -d play ]; then
             find play -mindepth 1 -maxdepth 1 -type d -exec mv {} ../play-static/ +
           fi
+          # 독립 렌더링 정적 페이지(레이아웃·피드 없음)도 Jekyll 을 거치지 않게 빌드 후 합친다.
+          mkdir -p ../standalone-static
+          if [ -d danang-2027 ]; then mv danang-2027 ../standalone-static/; fi
           bundle exec jekyll b -d "_site${{ steps.pages.outputs.base_path }}"
+          if [ -d ../standalone-static/danang-2027 ]; then
+            mv ../standalone-static/danang-2027 "_site${{ steps.pages.outputs.base_path }}/"
+          fi
           if [ -n "$(ls -A ../play-static 2>/dev/null)" ]; then
             mkdir -p "_site${{ steps.pages.outputs.base_path }}/play"
             mv ../play-static/* "_site${{ steps.pages.outputs.base_path }}/play/"
