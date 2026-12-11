@@ -1,0 +1,3666 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>2027 다낭 가족여행 계획서 (모바일 가이드)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-outer: #E5DDD0;
+    --bg: #F5EFE6;
+    --card: #FFFFFF;
+    --card-soft: #FAF7F2;
+    --teal: #0F5257;
+    --teal-dark: #0A3A3E;
+    --teal-mid: #237278;
+    --teal-bg: #E4F1F0;
+    --teal-bd: #9BCAC7;
+    --terra: #B85A3A;
+    --terra-bg: #FBEBE5;
+    --terra-bd: #E6B3A0;
+    --gold: #A9771E;
+    --gold-line: #C99A45;
+    --gold-bg: #FBF3E0;
+    --gold-bd: #E5C98B;
+    --grab: #C25112;
+    --grab-bg: #FFF1E6;
+    --grab-bd: #F2BA8E;
+    --free: #6A5236;
+    --free-bg: #F3ECE2;
+    --free-bd: #D4C4AE;
+    --solo: #2B4F78;
+    --solo-bg: #EAF1F8;
+    --solo-bd: #A5C0DC;
+    --text: #1E2828;
+    --muted: #566565;
+    --border: #DFD6C7;
+    --shadow: 0 3px 14px rgba(15, 82, 87, 0.06);
+    --radius: 16px;
+    --radius-sm: 11px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    line-break: strict;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    font-size: 15px;
+    scroll-behavior: smooth;
+    background: var(--bg-outer);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html.large-text {
+    font-size: 17px;
+  }
+
+  body {
+    font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text);
+    background: var(--bg-outer);
+    line-height: 1.56;
+    overflow-x: hidden;
+  }
+
+  /* Prevent awkward mid-token breaks anywhere */
+  .nw {
+    white-space: nowrap;
+  }
+
+  .app-shell {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background: var(--bg);
+    box-shadow: 0 0 36px rgba(15, 45, 48, 0.14);
+    padding-bottom: 48px;
+    position: relative;
+  }
+
+  /* ===== HERO COVER ===== */
+  .hero {
+    background: linear-gradient(155deg, var(--teal) 0%, #12484C 58%, var(--teal-dark) 100%);
+    color: #FFFFFF;
+    padding: 24px 20px 26px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 4px solid var(--gold-line);
+  }
+
+  .hero-deco {
+    position: absolute;
+    top: -36px;
+    right: -36px;
+    width: 175px;
+    height: 175px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201, 154, 69, 0.24) 0%, rgba(184, 90, 58, 0.10) 55%, transparent 72%);
+    border: 1.5px solid rgba(245, 215, 142, 0.22);
+    pointer-events: none;
+  }
+
+  .hero-deco-2 {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    border: 1px dashed rgba(245, 215, 142, 0.28);
+    pointer-events: none;
+  }
+
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--terra);
+    color: #FFFFFF;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    letter-spacing: -0.01em;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.16);
+  }
+
+  .font-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .font-toggle:active {
+    background: rgba(255, 255, 255, 0.28);
+  }
+
+  .hero-kicker {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #F4D99B;
+    margin-bottom: 6px;
+    white-space: nowrap;
+  }
+
+  .hero h1 {
+    font-size: 1.95rem;
+    font-size: clamp(1.72rem, 7.6vw, 2.2rem);
+    font-weight: 800;
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-bar {
+    width: 48px;
+    height: 3.5px;
+    background: var(--gold-line);
+    border-radius: 2px;
+    margin-bottom: 11px;
+  }
+
+  .hero-sub {
+    font-size: 0.88rem;
+    color: #D7E8E7;
+    line-height: 1.48;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 2;
+  }
+
+  /* 2x2 KPI Grid — generous width so Korean never breaks inside numbers */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 13px;
+    padding: 12px 10px;
+    text-align: center;
+  }
+
+  .kpi-val {
+    display: block;
+    font-size: 1.28rem;
+    font-size: clamp(1.12rem, 4.9vw, 1.42rem);
+    font-weight: 800;
+    color: #FFFFFF;
+    line-height: 1.2;
+    white-space: nowrap;
+    letter-spacing: -0.02em;
+    margin-bottom: 4px;
+  }
+
+  .kpi-val.gold {
+    color: #F8DF9F;
+  }
+
+  .kpi-lbl {
+    display: block;
+    font-size: 0.77rem;
+    font-weight: 700;
+    color: #E7F2F1;
+    white-space: nowrap;
+  }
+
+  .kpi-sub {
+    display: block;
+    font-size: 0.69rem;
+    color: #BFD7D6;
+    margin-top: 2px;
+    white-space: nowrap;
+  }
+
+  .hero-note {
+    margin-top: 14px;
+    font-size: 0.72rem;
+    color: #C3DADA;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.16);
+    border-radius: 8px;
+    padding: 6px 10px;
+    line-height: 1.4;
+  }
+
+  /* ===== STICKY NAV ===== */
+  .sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(245, 239, 230, 0.96);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+    padding: 9px 12px;
+  }
+
+  .nav-scroll {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .nav-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--teal-dark);
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 0.79rem;
+    font-weight: 700;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background 0.16s, color 0.16s, border-color 0.16s;
+  }
+
+  .nav-pill.active {
+    background: var(--teal);
+    color: #FFFFFF;
+    border-color: var(--teal);
+  }
+
+  .nav-pill.accent-pill.active {
+    background: var(--terra);
+    border-color: var(--terra);
+  }
+
+  /* ===== SECTIONS ===== */
+  .sec {
+    padding: 24px 16px 4px;
+    scroll-margin-top: 52px;
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 13px;
+    padding-left: 11px;
+    border-left: 4px solid var(--teal);
+  }
+
+  .sec-head.terra {
+    border-left-color: var(--terra);
+  }
+
+  .sec-head.mid {
+    border-left-color: var(--teal-mid);
+  }
+
+  .sec-kicker {
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    color: var(--terra);
+    margin-bottom: 2px;
+    white-space: nowrap;
+  }
+
+  .sec-title {
+    font-size: 1.18rem;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+  }
+
+  .sec-tag {
+    display: inline-block;
+    font-size: 0.71rem;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    background: var(--teal-bg);
+    color: var(--teal);
+    border: 1px solid var(--teal-bd);
+  }
+
+  .sec-tag.terra {
+    background: var(--terra-bg);
+    color: var(--terra);
+    border-color: var(--terra-bd);
+  }
+
+  .sec-tag.gold {
+    background: var(--gold-bg);
+    color: var(--gold);
+    border-color: var(--gold-bd);
+  }
+
+  /* ===== CARDS ===== */
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+  }
+
+  .card.tight {
+    padding: 13px 14px;
+  }
+
+  .card-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .card-title {
+    font-size: 0.96rem;
+    font-weight: 800;
+    color: var(--teal);
+    line-height: 1.3;
+  }
+
+  .card-title.terra {
+    color: var(--terra);
+  }
+
+  .card-title.gold {
+    color: var(--gold);
+  }
+
+  /* Callout Boxes */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 12px 13px;
+    font-size: 0.83rem;
+    line-height: 1.5;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  .callout:last-child {
+    margin-bottom: 0;
+  }
+
+  .callout.terra {
+    background: var(--terra-bg);
+    border: 1px solid var(--terra-bd);
+    border-left: 4px solid var(--terra);
+  }
+
+  .callout.teal {
+    background: var(--teal-bg);
+    border: 1px solid var(--teal-bd);
+    border-left: 4px solid var(--teal);
+  }
+
+  .callout.gold {
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-bd);
+    border-left: 4px solid var(--gold-line);
+  }
+
+  .callout.solo {
+    background: var(--solo-bg);
+    border: 1px solid var(--solo-bd);
+    border-left: 4px solid var(--solo);
+  }
+
+  .callout-head {
+    font-weight: 800;
+    font-size: 0.84rem;
+    margin-bottom: 4px;
+    display: block;
+  }
+
+  .callout.terra .callout-head { color: var(--terra); }
+  .callout.teal .callout-head { color: var(--teal); }
+  .callout.gold .callout-head { color: var(--gold); }
+  .callout.solo .callout-head { color: var(--solo); }
+
+  /* Key-Value List (Hotel) */
+  .kv-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .kv-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #EFE9DF;
+    font-size: 0.85rem;
+  }
+
+  .kv-row:last-child {
+    border-bottom: none;
+    padding-bottom: 2px;
+  }
+
+  .kv-k {
+    width: 74px;
+    flex-shrink: 0;
+    font-weight: 700;
+    color: var(--muted);
+    font-size: 0.8rem;
+    white-space: nowrap;
+    padding-top: 1px;
+  }
+
+  .kv-v {
+    flex: 1;
+    min-width: 0;
+    color: var(--text);
+    font-weight: 500;
+    line-height: 1.45;
+  }
+
+  .action-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 11px;
+  }
+
+  .btn-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 7px 12px;
+    border-radius: 9px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    white-space: nowrap;
+    border: 1px solid var(--teal-bd);
+    background: var(--teal-bg);
+    color: var(--teal);
+  }
+
+  .btn-chip.primary {
+    background: var(--teal);
+    color: #FFFFFF;
+    border-color: var(--teal);
+  }
+
+  .btn-chip:active {
+    opacity: 0.82;
+  }
+
+  /* Bullet list */
+  .blist {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .blist li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 0.84rem;
+    line-height: 1.5;
+  }
+
+  .blist li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.56em;
+    width: 6px;
+    height: 6px;
+    border-radius: 2px;
+    background: var(--terra);
+  }
+
+  .blist.teal li::before {
+    background: var(--teal);
+  }
+
+  .blist.compact {
+    gap: 5px;
+  }
+
+  .blist.compact li {
+    font-size: 0.81rem;
+    line-height: 1.45;
+  }
+
+  /* ===== FLIGHT BOARDING CARDS ===== */
+  .flight-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    margin-bottom: 11px;
+  }
+
+  .flight-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px 14px;
+    background: var(--teal);
+    color: #FFFFFF;
+  }
+
+  .flight-head.mid { background: var(--teal-mid); }
+  .flight-head.terra { background: var(--terra); }
+
+  .flight-who {
+    font-size: 0.94rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  .flight-desc {
+    font-size: 0.74rem;
+    opacity: 0.9;
+    margin-left: 6px;
+    white-space: nowrap;
+  }
+
+  .status-badge {
+    font-size: 0.71rem;
+    font-weight: 800;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .flight-body {
+    padding: 12px 14px;
+  }
+
+  .leg {
+    padding: 9px 11px;
+    background: var(--card-soft);
+    border: 1px solid #EAE2D5;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+
+  .leg:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .leg-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 5px;
+  }
+
+  .leg-dir {
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--teal);
+    white-space: nowrap;
+  }
+
+  .leg-dir.ret { color: var(--terra); }
+
+  .leg-no {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .leg-route {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .leg-pt {
+    min-width: 0;
+  }
+
+  .leg-pt.right {
+    text-align: right;
+  }
+
+  .leg-date {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--muted);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .leg-time {
+    display: block;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .leg-port {
+    display: block;
+    font-size: 0.71rem;
+    font-weight: 700;
+    color: var(--teal-dark);
+    white-space: nowrap;
+  }
+
+  .leg-mid {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 4px;
+    min-width: 60px;
+  }
+
+  .leg-dur {
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: var(--muted);
+    white-space: nowrap;
+    margin-bottom: 2px;
+  }
+
+  .leg-line {
+    width: 100%;
+    height: 1.5px;
+    background: var(--border);
+    position: relative;
+  }
+
+  .leg-line::after {
+    content: "▶";
+    position: absolute;
+    right: -2px;
+    top: -6.5px;
+    font-size: 9px;
+    color: var(--teal-mid);
+  }
+
+  .leg-meta {
+    margin-top: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .mini-pill {
+    display: inline-block;
+    font-size: 0.69rem;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 6px;
+    white-space: nowrap;
+    background: #EFEAE1;
+    color: var(--text);
+  }
+
+  .mini-pill.ok { background: var(--teal-bg); color: var(--teal); }
+  .mini-pill.warn { background: var(--terra-bg); color: var(--terra); }
+
+  .flight-foot {
+    margin-top: 8px;
+    font-size: 0.77rem;
+    color: var(--muted);
+    line-height: 1.44;
+  }
+
+  /* ===== SVG WRAPPERS ===== */
+  .svg-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 13px 12px 11px;
+    box-shadow: var(--shadow);
+    margin-bottom: 12px;
+  }
+
+  .svg-card svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+  }
+
+  .svg-cap {
+    margin-top: 8px;
+    font-size: 0.76rem;
+    color: var(--muted);
+    line-height: 1.44;
+  }
+
+  /* ===== MASTER PLAN QUICK JUMP LIST ===== */
+  .master-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .master-item {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 11px 12px;
+    text-decoration: none;
+    color: var(--text);
+    box-shadow: 0 2px 8px rgba(15, 82, 87, 0.04);
+  }
+
+  .master-item.hl-teal {
+    background: #F1F8F7;
+    border-color: var(--teal-bd);
+  }
+
+  .master-item.hl-terra {
+    background: #FDF4F0;
+    border-color: var(--terra-bd);
+  }
+
+  .master-day {
+    width: 66px;
+    flex-shrink: 0;
+    text-align: center;
+    padding: 6px 4px;
+    border-radius: 9px;
+    background: var(--teal);
+    color: #FFFFFF;
+  }
+
+  .master-day.entry { background: #3B5266; }
+  .master-day.mid { background: var(--teal-mid); }
+  .master-day.terra { background: var(--terra); }
+  .master-day.gold { background: var(--gold); }
+
+  .master-day strong {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+
+  .master-day span {
+    display: block;
+    font-size: 0.67rem;
+    opacity: 0.92;
+    white-space: nowrap;
+    margin-top: 1px;
+  }
+
+  .master-info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .master-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 2px;
+  }
+
+  .master-name {
+    font-size: 0.89rem;
+    font-weight: 800;
+    color: var(--text);
+  }
+
+  .master-cnt {
+    font-size: 0.69rem;
+    font-weight: 800;
+    padding: 1.5px 6px;
+    border-radius: 999px;
+    background: var(--teal-bg);
+    color: var(--teal);
+    white-space: nowrap;
+  }
+
+  .master-cnt.star {
+    background: var(--terra-bg);
+    color: var(--terra);
+  }
+
+  .master-sub {
+    font-size: 0.77rem;
+    color: var(--muted);
+    line-height: 1.38;
+  }
+
+  .master-arr {
+    color: #A99E8D;
+    font-size: 0.95rem;
+    font-weight: 800;
+    flex-shrink: 0;
+  }
+
+  /* ===== TRANSPORT MODE BADGES & LEGEND ===== */
+  .legend-bar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.77rem;
+    font-weight: 700;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .ldot {
+    width: 11px;
+    height: 11px;
+    border-radius: 4px;
+    flex-shrink: 0;
+  }
+
+  .ldot.grab { background: var(--grab); }
+  .ldot.van { background: var(--teal); }
+  .ldot.free { background: var(--free); }
+  .ldot.solo { background: var(--solo); }
+
+  .tbadge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 2.5px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+    line-height: 1.3;
+  }
+
+  .tbadge.grab { background: var(--grab-bg); color: var(--grab); border: 1px solid var(--grab-bd); }
+  .tbadge.van { background: var(--teal-bg); color: var(--teal); border: 1px solid var(--teal-bd); }
+  .tbadge.free { background: var(--free-bg); color: var(--free); border: 1px solid var(--free-bd); }
+  .tbadge.solo { background: var(--solo-bg); color: var(--solo); border: 1px solid var(--solo-bd); }
+
+  /* Transition Flow Card ("어디까지 그랩 · 어디부터 대절") */
+  .flow-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 13px 14px;
+    margin-bottom: 10px;
+    box-shadow: var(--shadow);
+  }
+
+  .flow-hdr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 9px;
+    padding-bottom: 7px;
+    border-bottom: 1px dashed var(--border);
+  }
+
+  .flow-day {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .flow-sum {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--teal);
+    white-space: nowrap;
+  }
+
+  .flow-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .fseg {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border-left: 4px solid transparent;
+  }
+
+  .fseg.grab { background: var(--grab-bg); border-left-color: var(--grab); }
+  .fseg.van { background: var(--teal-bg); border-left-color: var(--teal); }
+  .fseg.free { background: var(--free-bg); border-left-color: var(--free); }
+  .fseg.solo { background: var(--solo-bg); border-left-color: var(--solo); }
+
+  .fseg-l {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .fseg-mode {
+    font-size: 0.73rem;
+    font-weight: 800;
+    display: block;
+    margin-bottom: 1px;
+  }
+
+  .fseg.grab .fseg-mode { color: var(--grab); }
+  .fseg.van .fseg-mode { color: var(--teal); }
+  .fseg.free .fseg-mode { color: var(--free); }
+  .fseg.solo .fseg-mode { color: var(--solo); }
+
+  .fseg-route {
+    font-size: 0.8rem;
+    color: var(--text);
+    line-height: 1.4;
+  }
+
+  .fseg-cost {
+    font-size: 0.78rem;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+    flex-shrink: 0;
+    padding-top: 2px;
+  }
+
+  .switch-pin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 0.73rem;
+    font-weight: 800;
+    color: var(--terra);
+    background: #FFF9F5;
+    border: 1px dashed var(--terra-bd);
+    border-radius: 999px;
+    padding: 3.5px 10px;
+    margin: 1px 0;
+    text-align: center;
+  }
+
+  .flow-alt {
+    margin-top: 7px;
+    font-size: 0.75rem;
+    color: var(--muted);
+    background: var(--card-soft);
+    border-radius: 8px;
+    padding: 6px 9px;
+    line-height: 1.42;
+  }
+
+  /* ===== COST TABS & BREAKDOWN ===== */
+  .plan-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin-bottom: 11px;
+  }
+
+  .plan-tab {
+    background: var(--card-soft);
+    border: 1.5px solid var(--border);
+    border-radius: 11px;
+    padding: 9px 4px;
+    text-align: center;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.16s;
+  }
+
+  .plan-tab strong {
+    display: block;
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+  }
+
+  .plan-tab span {
+    display: block;
+    font-size: 0.67rem;
+    color: var(--muted);
+    white-space: nowrap;
+    margin-top: 1px;
+  }
+
+  .plan-tab.active {
+    background: var(--teal);
+    border-color: var(--teal);
+  }
+
+  .plan-tab.active strong { color: #FFFFFF; }
+  .plan-tab.active span { color: #F4D99B; }
+
+  .cost-hero {
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-dark) 100%);
+    color: #FFFFFF;
+    border-radius: 13px;
+    padding: 15px 14px;
+    text-align: center;
+    margin-bottom: 12px;
+  }
+
+  .cost-hero-lbl {
+    font-size: 0.76rem;
+    font-weight: 700;
+    color: #F4D99B;
+    margin-bottom: 3px;
+  }
+
+  .cost-hero-val {
+    font-size: 1.52rem;
+    font-size: clamp(1.3rem, 6vw, 1.68rem);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    line-height: 1.25;
+  }
+
+  .cost-hero-pp {
+    display: inline-block;
+    margin-top: 5px;
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    padding: 3px 11px;
+    font-size: 0.77rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .cost-hero-desc {
+    margin-top: 7px;
+    font-size: 0.76rem;
+    color: #D2E5E4;
+    line-height: 1.4;
+  }
+
+  .cost-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+  }
+
+  .cost-table th {
+    text-align: left;
+    font-size: 0.73rem;
+    font-weight: 800;
+    color: var(--muted);
+    padding: 7px 4px;
+    border-bottom: 2px solid var(--teal);
+    white-space: nowrap;
+  }
+
+  .cost-table th:last-child {
+    text-align: right;
+  }
+
+  .cost-table td {
+    padding: 8px 4px;
+    border-bottom: 1px solid #EFE9DF;
+    vertical-align: middle;
+  }
+
+  .cost-table tr.changed {
+    background: #FFF8EE;
+  }
+
+  .cost-table tr.total-row td {
+    border-top: 2px solid var(--teal);
+    border-bottom: none;
+    font-weight: 800;
+    color: var(--teal);
+    padding-top: 10px;
+    font-size: 0.86rem;
+  }
+
+  .ct-day {
+    font-size: 0.71rem;
+    font-weight: 800;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  .ct-desc {
+    font-size: 0.79rem;
+    color: var(--text);
+    font-weight: 500;
+    line-height: 1.36;
+  }
+
+  .ct-price {
+    text-align: right;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+    padding-left: 8px !important;
+    font-size: 0.8rem;
+  }
+
+  .compare-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 12px;
+  }
+
+  .cmp-box {
+    background: var(--card-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 9px 6px;
+    text-align: center;
+  }
+
+  .cmp-box.best {
+    background: var(--teal-bg);
+    border-color: var(--teal-bd);
+  }
+
+  .cmp-name {
+    font-size: 0.74rem;
+    font-weight: 800;
+    color: var(--teal-dark);
+    white-space: nowrap;
+  }
+
+  .cmp-tot {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--text);
+    white-space: nowrap;
+    margin-top: 3px;
+  }
+
+  .cmp-pp {
+    font-size: 0.67rem;
+    color: var(--muted);
+    white-space: nowrap;
+    margin-top: 2px;
+  }
+
+  /* ===== DAY TIMELINE CARDS ===== */
+  .timeline {
+    position: relative;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 14px;
+    bottom: 14px;
+    width: 2px;
+    background: #D6CBB9;
+  }
+
+  .t-item {
+    position: relative;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 11px 13px;
+    box-shadow: 0 2px 8px rgba(15, 82, 87, 0.04);
+  }
+
+  .t-item::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 15px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--teal);
+    border: 2px solid var(--bg);
+    box-shadow: 0 0 0 1.5px var(--teal);
+  }
+
+  .t-item.rest {
+    background: #FCF7F4;
+    border-color: var(--terra-bd);
+  }
+  .t-item.rest::before {
+    background: var(--terra);
+    box-shadow: 0 0 0 1.5px var(--terra);
+  }
+
+  .t-item.star {
+    background: linear-gradient(180deg, #FFFDF7 0%, #FBF1DF 100%);
+    border: 1.5px solid var(--gold-line);
+  }
+  .t-item.star::before {
+    background: var(--gold-line);
+    box-shadow: 0 0 0 2px var(--terra);
+  }
+
+  .t-item.spa {
+    background: #F2F9F8;
+    border-color: var(--teal-bd);
+  }
+
+  .t-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 4px;
+    flex-wrap: wrap;
+  }
+
+  .t-time {
+    font-size: 0.77rem;
+    font-weight: 800;
+    color: var(--teal);
+    background: var(--teal-bg);
+    padding: 2px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+
+  .t-item.rest .t-time,
+  .t-item.star .t-time {
+    color: var(--terra);
+    background: var(--terra-bg);
+  }
+
+  .t-title {
+    font-size: 0.94rem;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.32;
+    margin-bottom: 3px;
+  }
+
+  .t-desc {
+    font-size: 0.81rem;
+    color: #364444;
+    line-height: 1.48;
+  }
+
+  .t-trans {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 7px;
+    padding-top: 6px;
+    border-top: 1px dashed #E5DCCE;
+  }
+
+  .t-fare {
+    font-size: 0.73rem;
+    font-weight: 800;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .t-switch {
+    position: relative;
+    background: var(--terra);
+    color: #FFFFFF;
+    border-radius: 10px;
+    padding: 7px 11px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    line-height: 1.38;
+    box-shadow: 0 2px 8px rgba(184, 90, 58, 0.22);
+  }
+
+  .t-switch::before {
+    content: "";
+    position: absolute;
+    left: -17px;
+    top: 50%;
+    transform: translateY(-50%) rotate(45deg);
+    width: 9px;
+    height: 9px;
+    background: var(--terra);
+    border: 1.5px solid #FFFFFF;
+  }
+
+  .t-switch.end {
+    background: var(--free);
+    box-shadow: none;
+  }
+  .t-switch.end::before {
+    background: var(--free);
+  }
+
+  /* Split Departure Header Band */
+  .split-card {
+    background: var(--card);
+    border: 1.5px solid var(--teal-mid);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin-top: 12px;
+    box-shadow: var(--shadow);
+  }
+
+  .split-card.terra {
+    border-color: var(--terra);
+  }
+
+  .split-hdr {
+    background: var(--teal-mid);
+    color: #FFFFFF;
+    padding: 11px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .split-card.terra .split-hdr {
+    background: var(--terra);
+  }
+
+  .split-hdr strong {
+    font-size: 0.92rem;
+    font-weight: 800;
+  }
+
+  .split-hdr span {
+    font-size: 0.72rem;
+    font-weight: 700;
+    background: rgba(255,255,255,0.22);
+    padding: 2.5px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .split-body {
+    padding: 12px 13px;
+  }
+
+  .mini-tl {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .mini-tl-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #EFE9DF;
+    font-size: 0.81rem;
+    line-height: 1.44;
+  }
+
+  .mini-tl-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .mini-tl-time {
+    width: 82px;
+    flex-shrink: 0;
+    font-weight: 800;
+    font-size: 0.76rem;
+    color: var(--teal);
+    white-space: nowrap;
+    padding-top: 1px;
+  }
+
+  .split-card.terra .mini-tl-time {
+    color: var(--terra);
+  }
+
+  .mini-tl-txt {
+    flex: 1;
+    min-width: 0;
+  }
+
+  /* ===== PLAN B CARDS ===== */
+  .planb-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .planb-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    padding: 9px 11px;
+    border-radius: 10px;
+    background: var(--card-soft);
+    border: 1px solid #EAE2D5;
+    font-size: 0.8rem;
+    line-height: 1.45;
+  }
+
+  .planb-row.warn {
+    background: var(--terra-bg);
+    border-color: var(--terra-bd);
+  }
+
+  .planb-tag {
+    width: 68px;
+    flex-shrink: 0;
+    font-size: 0.72rem;
+    font-weight: 800;
+    color: var(--teal);
+    background: var(--teal-bg);
+    border-radius: 7px;
+    padding: 4px 5px;
+    text-align: center;
+    line-height: 1.28;
+  }
+
+  .planb-row.warn .planb-tag {
+    background: var(--terra);
+    color: #FFFFFF;
+  }
+
+  /* ===== INTERACTIVE CHECKLIST ===== */
+  .prog-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 11px;
+  }
+
+  .prog-bar {
+    flex: 1;
+    height: 8px;
+    background: #E8E0D3;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .prog-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--teal-mid), var(--teal));
+    border-radius: 999px;
+    transition: width 0.25s ease;
+  }
+
+  .prog-txt {
+    font-size: 0.77rem;
+    font-weight: 800;
+    color: var(--teal);
+    white-space: nowrap;
+  }
+
+  .chk-list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .chk-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 11px;
+    border-radius: 11px;
+    background: var(--card-soft);
+    border: 1px solid #E7DFD1;
+    cursor: pointer;
+    transition: opacity 0.16s, background 0.16s;
+  }
+
+  .chk-item.done {
+    background: #F1F6F5;
+    border-color: var(--teal-bd);
+    opacity: 0.7;
+  }
+
+  .chk-item.done .chk-main {
+    text-decoration: line-through;
+    color: var(--muted);
+  }
+
+  .chk-item input[type="checkbox"] {
+    width: 19px;
+    height: 19px;
+    margin-top: 1px;
+    accent-color: var(--teal);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  .chk-body {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .chk-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 2px;
+  }
+
+  .dday {
+    font-size: 0.68rem;
+    font-weight: 800;
+    padding: 1.5px 6px;
+    border-radius: 5px;
+    background: var(--teal);
+    color: #FFFFFF;
+    white-space: nowrap;
+  }
+
+  .dday.urgent { background: var(--terra); }
+  .dday.gold { background: var(--gold); }
+
+  .chk-who {
+    font-size: 0.69rem;
+    font-weight: 700;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .chk-main {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.36;
+  }
+
+  .chk-sub {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-top: 2px;
+    line-height: 1.38;
+  }
+
+  .pack-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .pack-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 8px 10px;
+    border-radius: 9px;
+    background: var(--card-soft);
+    border: 1px solid #EAE2D5;
+    font-size: 0.8rem;
+    line-height: 1.42;
+    cursor: pointer;
+  }
+
+  .pack-item input {
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+    accent-color: var(--teal);
+    flex-shrink: 0;
+  }
+
+  .pack-item.done {
+    opacity: 0.6;
+    text-decoration: line-through;
+  }
+
+  .reset-btn {
+    background: none;
+    border: none;
+    color: var(--muted);
+    font-size: 0.73rem;
+    font-weight: 700;
+    text-decoration: underline;
+    cursor: pointer;
+    font-family: inherit;
+    white-space: nowrap;
+  }
+
+  /* Emergency links */
+  .sos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 9px;
+  }
+
+  .sos-btn {
+    display: block;
+    background: #FFFFFF;
+    border: 1px solid var(--terra-bd);
+    border-radius: 10px;
+    padding: 9px 10px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .sos-btn span {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .sos-btn strong {
+    display: block;
+    font-size: 0.84rem;
+    font-weight: 800;
+    color: var(--terra);
+    white-space: nowrap;
+    margin-top: 1px;
+  }
+
+  /* Footer */
+  .footer {
+    margin: 26px 16px 0;
+    padding: 18px 14px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+  }
+
+  .footer-btns {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .footer p {
+    font-size: 0.73rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%) translateY(20px);
+    background: var(--teal-dark);
+    color: #FFFFFF;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s, transform 0.2s;
+    z-index: 999;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  }
+
+  .toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+
+  @media (max-width: 350px) {
+    .sec { padding-left: 12px; padding-right: 12px; }
+    .hero { padding-left: 14px; padding-right: 14px; }
+    .card { padding: 13px 12px; }
+    .mini-tl-time { width: 72px; font-size: 0.72rem; }
+  }
+
+  @media print {
+    html, body { background: #FFFFFF; font-size: 13px; }
+    .app-shell { max-width: 100%; box-shadow: none; background: #FFFFFF; }
+    .sticky-nav, .font-toggle, .action-row, .footer-btns, .reset-btn { display: none !important; }
+    .card, .flight-card, .flow-card, .t-item, .split-card, .svg-card {
+      break-inside: avoid;
+      box-shadow: none;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="app-shell" id="top">
+
+  <!-- ===== HERO COVER ===== -->
+  <header class="hero">
+    <div class="hero-deco"></div>
+    <div class="hero-deco-2"></div>
+
+    <div class="hero-top">
+      <span class="hero-badge">어머니 칠순 기념 가족여행</span>
+      <button type="button" class="font-toggle" id="fontToggle" aria-label="글자 크기 전환">가+ 크게보기</button>
+    </div>
+
+    <div class="hero-kicker">DA NANG &amp; HOI AN · 2027.01</div>
+    <h1>2027 다낭<br>가족여행 계획서</h1>
+    <div class="hero-bar"></div>
+    <p class="hero-sub">
+      <strong>노보텔 다낭 프리미어 한리버</strong> 전 일정 투숙<br>
+      어르신 체력 · 아이 즐거움 · <span class="nw">구간별 교통 전환</span> 한눈에 보기
+    </p>
+
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <span class="kpi-val gold">현지 4일</span>
+        <span class="kpi-lbl">여행 기간</span>
+        <span class="kpi-sub">1/13(수) 밤 ~ 1/18(월) 새벽</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-val">총 9명</span>
+        <span class="kpi-lbl">3개 항공 그룹</span>
+        <span class="kpi-sub">성인 7명 · 아이 2명</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-val">매일 1회</span>
+        <span class="kpi-lbl">힐링 마사지</span>
+        <span class="kpi-sub">총 4회 · 막날 샤워 포함</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-val gold">16인승</span>
+        <span class="kpi-lbl">핵심 이동 수단</span>
+        <span class="kpi-sub">단독 대절 + 시내 그랩</span>
+      </div>
+    </div>
+
+    <p class="hero-note">
+      ※ 모든 항공 출발·도착 시각은 <strong>현지시간 기준</strong> (<span class="nw">다낭은 한국보다 2시간 느림</span>)
+    </p>
+  </header>
+
+  <!-- ===== STICKY NAVIGATION ===== -->
+  <nav class="sticky-nav" aria-label="일정 바로가기">
+    <div class="nav-scroll" id="navScroll">
+      <a href="#overview" class="nav-pill active">숙소·요약</a>
+      <a href="#flights" class="nav-pill">항공·합류</a>
+      <a href="#map" class="nav-pill">동선도</a>
+      <a href="#transport" class="nav-pill accent-pill">교통·비용</a>
+      <a href="#day1" class="nav-pill">1/14(목)</a>
+      <a href="#day2" class="nav-pill">1/15(금)</a>
+      <a href="#day3" class="nav-pill accent-pill">1/16(토)</a>
+      <a href="#day4" class="nav-pill">1/17(일)</a>
+      <a href="#weather" class="nav-pill">날씨·짐</a>
+      <a href="#checklist" class="nav-pill">체크</a>
+    </div>
+  </nav>
+
+  <!-- ===== 01. OVERVIEW & NOVOTEL ===== -->
+  <section class="sec" id="overview">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">01 · OVERVIEW &amp; HOTEL</div>
+        <h2 class="sec-title">숙소 정보 &amp; 여행 원칙</h2>
+      </div>
+      <span class="sec-tag">가족 공유본</span>
+    </div>
+
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">노보텔 다낭 프리미어 한리버</span>
+        <span class="mini-pill ok">5성급</span>
+      </div>
+      <div class="kv-list">
+        <div class="kv-row">
+          <span class="kv-k">영문명</span>
+          <span class="kv-v">Novotel Danang Premier Han River</span>
+        </div>
+        <div class="kv-row">
+          <span class="kv-k">주소</span>
+          <span class="kv-v">36–38 Bach Dang St., Hai Chau, Da Nang</span>
+        </div>
+        <div class="kv-row">
+          <span class="kv-k">위치 장점</span>
+          <span class="kv-v">공항 차로 <span class="nw">10~15분</span> · 유람선 선착장 <span class="nw">도보 2분</span> · 한시장·핑크성당 <span class="nw">차로 5분</span></span>
+        </div>
+        <div class="kv-row">
+          <span class="kv-k">체크인·아웃</span>
+          <span class="kv-v">체크인 <strong class="nw">15:00</strong> / 체크아웃 <strong class="nw">12:00</strong></span>
+        </div>
+        <div class="kv-row">
+          <span class="kv-k">조식 시간</span>
+          <span class="kv-v"><span class="nw">평일 06:00~10:00</span><br><span class="nw">주말(토·일) 06:00~11:00</span></span>
+        </div>
+        <div class="kv-row">
+          <span class="kv-k">연락처</span>
+          <span class="kv-v"><span class="nw">+84-236-392-9999</span><br>H8287@accor.com</span>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button type="button" class="btn-chip primary" id="copyAddrBtn">영문 주소 복사 (그랩용)</button>
+        <a href="tel:+842363929999" class="btn-chip">전화하기</a>
+        <a href="mailto:H8287@accor.com" class="btn-chip">이메일</a>
+      </div>
+
+      <div class="callout terra">
+        <span class="callout-head">★ 필수 확인 · 1/14(목) 새벽 03:00 도착!</span>
+        <ul class="blist compact">
+          <li>약 <strong>04:00 호텔 입실</strong>이므로 <strong class="nw">1/13(수) 숙박(총 4박)</strong>이 포함되어야 바로 쉴 수 있습니다.</li>
+          <li>노쇼 취소를 막기 위해 예약 사이트·호텔 메일로 <strong class="nw">「VN433 새벽 체크인」</strong>을 꼭 사전 통보하세요.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">일정 설계 핵심 원칙</span>
+        <span class="mini-pill">효도 + 휴식</span>
+      </div>
+      <ul class="blist">
+        <li><strong>넉넉한 수면 · 매일 휴식:</strong> 1일차 새벽 도착 직후 <span class="nw">4~5시간</span> 취침 + 오후 <span class="nw">2시간</span> 객실 낮잠을 배치했습니다.</li>
+        <li><strong>도보 · 계단 최소화:</strong> 오행산은 <strong>엘리베이터 왕복</strong>을 이용하고 가파른 암푸동굴 계단은 생략합니다. 용다리 불쇼도 유람선에 앉아 편하게 봅니다.</li>
+        <li><strong><span class="nw">종빈</span> 합류 · <span class="nw">민정이네</span> 조기 귀국 최적화:</strong> 오후 일정인 호이안을 금요일, 이른 출발인 바나힐을 토요일에 두어 핵심 코스는 <strong class="nw">9명 완전체</strong>로 즐깁니다.</li>
+        <li><strong>식사 안전 · 입맛 균형:</strong> 생굴 등 날해산물은 피하고 익힌 씨푸드 · 대형 베트남 식당 · 바나힐 뷔페 · 마지막 날 한식으로 구성했습니다.</li>
+        <li><strong>매일 1회 힐링 마사지:</strong> 성장판 자극 없는 키즈 마사지를 함께 이용하며, 마지막 날엔 샤워·공항 샌딩까지 한 번에 끝냅니다.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 02. FLIGHTS & TIMELINE ===== -->
+  <section class="sec" id="flights">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">02 · FLIGHTS &amp; SCHEDULE</div>
+        <h2 class="sec-title">그룹별 항공편 &amp; 합류</h2>
+      </div>
+      <span class="sec-tag gold">현지 시각 기준</span>
+    </div>
+
+    <!-- 본대 6명 -->
+    <div class="flight-card">
+      <div class="flight-head">
+        <div>
+          <span class="flight-who">본대 6명</span>
+          <span class="flight-desc">부모님2 · 부부2 · 아이2</span>
+        </div>
+        <span class="status-badge">확정</span>
+      </div>
+      <div class="flight-body">
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir">✈ 가는편 · 서울 → 다낭</span>
+            <span class="leg-no">베트남항공 VN433</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/13(수)</span>
+              <span class="leg-time">23:55</span>
+              <span class="leg-port">인천 ICN T1</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">5시간 5분</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/14(목)</span>
+              <span class="leg-time">03:00</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+          </div>
+          <div class="leg-meta">
+            <span class="mini-pill">일반석 · A321</span>
+            <span class="mini-pill ok">기내식 포함</span>
+          </div>
+        </div>
+
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir ret">✈ 오는편 · 다낭 → 서울</span>
+            <span class="leg-no">비엣젯항공 VJ878</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/17(일)</span>
+              <span class="leg-time">23:40</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">4시간 20분</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/18(월)</span>
+              <span class="leg-time">06:00</span>
+              <span class="leg-port">인천 ICN T1</span>
+            </div>
+          </div>
+          <div class="leg-meta">
+            <span class="mini-pill">일반석 · A321</span>
+            <span class="mini-pill warn">기내식 불포함</span>
+            <span class="mini-pill">종빈 동반 총 7명</span>
+          </div>
+        </div>
+        <p class="flight-foot">※ 귀국편은 기내식·생수가 없으므로 탑승 전 식사와 면세구역 생수 구매가 필요합니다.</p>
+      </div>
+    </div>
+
+    <!-- 민정이네 2명 -->
+    <div class="flight-card">
+      <div class="flight-head mid">
+        <div>
+          <span class="flight-who">민정이네 2명</span>
+          <span class="flight-desc">성인 2명</span>
+        </div>
+        <span class="status-badge">예약 예정</span>
+      </div>
+      <div class="flight-body">
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir">✈ 가는편 · 본대 동일 일정</span>
+            <span class="leg-no">편명 확정 후 기입</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/13(수)</span>
+              <span class="leg-time">밤 출발</span>
+              <span class="leg-port">인천 출발</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">합류 입국</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/14(목)</span>
+              <span class="leg-time">새벽 도착</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir ret">✈ 오는편 · 낮 개별 출국</span>
+            <span class="leg-no">편명 확정 후 기입</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/17(일)</span>
+              <span class="leg-time">16:00경</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">개별 귀국</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/17(일)</span>
+              <span class="leg-time">밤 도착</span>
+              <span class="leg-port">한국 도착</span>
+            </div>
+          </div>
+        </div>
+        <p class="flight-foot">※ <span class="nw">1/17(일)</span> <strong class="nw">13:00~13:30</strong> 노보텔 로비 → 공항 T2 그랩 4인승 1대 개별 이동 (<span class="nw">약 10~15분</span>).</p>
+      </div>
+    </div>
+
+    <!-- 종빈 1명 -->
+    <div class="flight-card">
+      <div class="flight-head terra">
+        <div>
+          <span class="flight-who">종빈 1명</span>
+          <span class="flight-desc">성인 1명</span>
+        </div>
+        <span class="status-badge">중도 합류</span>
+      </div>
+      <div class="flight-body">
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir">✈ 가는편 · 2일차 새벽 합류</span>
+            <span class="leg-no">편명·시각 확정 후 기입</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/14(목)</span>
+              <span class="leg-time">밤 출발</span>
+              <span class="leg-port">인천 출발</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">1일 뒤 합류</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/15(금)</span>
+              <span class="leg-time">새벽 도착</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="leg">
+          <div class="leg-top">
+            <span class="leg-dir ret">✈ 오는편 · 본대 동반 귀국</span>
+            <span class="leg-no">비엣젯항공 VJ878</span>
+          </div>
+          <div class="leg-route">
+            <div class="leg-pt">
+              <span class="leg-date">1/17(일)</span>
+              <span class="leg-time">23:40</span>
+              <span class="leg-port">다낭 DAD T2</span>
+            </div>
+            <div class="leg-mid">
+              <span class="leg-dur">4시간 20분</span>
+              <div class="leg-line"></div>
+            </div>
+            <div class="leg-pt right">
+              <span class="leg-date">1/18(월)</span>
+              <span class="leg-time">06:00</span>
+              <span class="leg-port">인천 ICN T1</span>
+            </div>
+          </div>
+          <div class="leg-meta">
+            <span class="mini-pill ok">본대 6명 + 종빈 1명 = 7명 동반</span>
+          </div>
+        </div>
+        <p class="flight-foot">※ <span class="nw">1/15(금)</span> 새벽 체크인 방식(1/14박 · 1/15박 · 가족방 합류)을 미리 확정해야 합니다.</p>
+      </div>
+    </div>
+
+    <!-- Mobile-Optimized Group Stay SVG -->
+    <div class="svg-card">
+      <div class="card-title-row" style="margin-bottom:8px;">
+        <span class="card-title" style="font-size:0.88rem;">일자별 체류 · 합계 인원 한눈에 보기</span>
+      </div>
+      <svg viewBox="0 0 380 212" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="그룹별 체류 및 인원 타임라인">
+        <rect width="380" height="212" rx="10" fill="#FAF7F2"/>
+        <!-- Column Bands: x=76..368 (4 days * 73px = 292px) -->
+        <rect x="76"  y="36" width="73" height="130" fill="#F5F1EA" stroke="#E2D9C9" stroke-width="0.8"/>
+        <rect x="149" y="36" width="73" height="130" fill="#EBF4F3" stroke="#E2D9C9" stroke-width="0.8"/>
+        <rect x="222" y="36" width="73" height="130" fill="#FBF0EB" stroke="#E2D9C9" stroke-width="0.8"/>
+        <rect x="295" y="36" width="73" height="130" fill="#F5F1EA" stroke="#E2D9C9" stroke-width="0.8"/>
+
+        <!-- Day Headers -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle">
+          <text x="112.5" y="18" font-size="9.5" font-weight="800" fill="#1E2828">1/14(목)</text>
+          <text x="112.5" y="30" font-size="7.3" font-weight="600" fill="#566565">시내·영응사</text>
+
+          <text x="185.5" y="18" font-size="9.5" font-weight="800" fill="#0F5257">1/15(금)</text>
+          <text x="185.5" y="30" font-size="7.3" font-weight="600" fill="#0F5257">오행산·호이안</text>
+
+          <text x="258.5" y="18" font-size="9.5" font-weight="800" fill="#B85A3A">1/16(토)</text>
+          <text x="258.5" y="30" font-size="7.3" font-weight="600" fill="#B85A3A">바나힐·칠순</text>
+
+          <text x="331.5" y="18" font-size="9.5" font-weight="800" fill="#1E2828">1/17(일)</text>
+          <text x="331.5" y="30" font-size="7.3" font-weight="600" fill="#566565">쇼핑·출국</text>
+        </g>
+
+        <!-- Row Labels -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif">
+          <rect x="6" y="47" width="64" height="30" rx="6" fill="#FFFFFF" stroke="#D9CFC0" stroke-width="0.8"/>
+          <rect x="6" y="47" width="4" height="30" rx="2" fill="#0F5257"/>
+          <text x="15" y="60" font-size="8.6" font-weight="800" fill="#1E2828">본대 6명</text>
+          <text x="15" y="71" font-size="6.5" fill="#566565">확정 VN·VJ</text>
+
+          <rect x="6" y="87" width="64" height="30" rx="6" fill="#FFFFFF" stroke="#D9CFC0" stroke-width="0.8"/>
+          <rect x="6" y="87" width="4" height="30" rx="2" fill="#237278"/>
+          <text x="15" y="100" font-size="8.6" font-weight="800" fill="#1E2828">민정이네</text>
+          <text x="15" y="111" font-size="6.5" fill="#566565">2명 · 예정</text>
+
+          <rect x="6" y="127" width="64" height="30" rx="6" fill="#FFFFFF" stroke="#D9CFC0" stroke-width="0.8"/>
+          <rect x="6" y="127" width="4" height="30" rx="2" fill="#B85A3A"/>
+          <text x="15" y="140" font-size="8.6" font-weight="800" fill="#1E2828">종빈</text>
+          <text x="15" y="151" font-size="6.5" fill="#566565">1명 · 합류</text>
+        </g>
+
+        <!-- Stay Bars -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle">
+          <!-- 본대 6명 -->
+          <rect x="80" y="51" width="284" height="22" rx="7" fill="#0F5257"/>
+          <text x="222" y="65" font-size="7.7" font-weight="700" fill="#FFFFFF">03:00 도착  ·  전 일정 체류  ·  23:40 출발</text>
+
+          <!-- 민정이네 2명 -->
+          <rect x="80" y="91" width="256" height="22" rx="7" fill="#237278"/>
+          <text x="208" y="105" font-size="7.6" font-weight="700" fill="#FFFFFF">새벽 합류  ·  체류  ·  16시경 출발</text>
+          <line x1="337" y1="102" x2="361" y2="102" stroke="#237278" stroke-width="1.8" stroke-dasharray="3,2"/>
+          <circle cx="361" cy="102" r="2.6" fill="#237278"/>
+
+          <!-- 종빈 1명 -->
+          <text x="115" y="145" font-size="6.9" font-weight="700" fill="#B85A3A">1/14 밤 출발</text>
+          <line x1="141" y1="142" x2="154" y2="142" stroke="#B85A3A" stroke-width="1.8" stroke-dasharray="3,2"/>
+          <rect x="154" y="131" width="210" height="22" rx="7" fill="#B85A3A"/>
+          <text x="259" y="145" font-size="7.6" font-weight="700" fill="#FFFFFF">새벽 합류  ·  완전체  ·  23:40 동반귀국</text>
+        </g>
+
+        <!-- Bottom Total Headcount Row -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic, sans-serif" text-anchor="middle">
+          <text x="38" y="191" font-size="8.0" font-weight="800" fill="#566565">현지 인원</text>
+
+          <rect x="80" y="175" width="65" height="25" rx="7" fill="#E4F1F0" stroke="#0F5257" stroke-width="0.9"/>
+          <text x="112.5" y="191" font-size="8.4" font-weight="800" fill="#0F5257">8명</text>
+
+          <rect x="153" y="175" width="65" height="25" rx="7" fill="#CFE6E3" stroke="#0F5257" stroke-width="1.1"/>
+          <text x="185.5" y="191" font-size="8.2" font-weight="800" fill="#0F5257">★ 9명</text>
+
+          <rect x="226" y="175" width="65" height="25" rx="7" fill="#FBEBE5" stroke="#B85A3A" stroke-width="1.1"/>
+          <text x="258.5" y="191" font-size="8.2" font-weight="800" fill="#B85A3A">★ 9명</text>
+
+          <rect x="299" y="175" width="65" height="25" rx="7" fill="#FBF3E0" stroke="#A9771E" stroke-width="0.9"/>
+          <text x="331.5" y="191" font-size="7.5" font-weight="800" fill="#8B6116">낮2 · 밤7</text>
+        </g>
+      </svg>
+      <p class="svg-cap">
+        • 출발 <span class="nw">3~7일 전</span> 항공사 공식 홈페이지에서 전원 여권번호·영문명 반영 여부를 꼭 재확인하세요.<br>
+        • 분할 예약 객실도 예약번호를 호텔에 함께 전달하면 인접 객실 요청이 가능합니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 03. MAP & MASTER PLAN ===== -->
+  <section class="sec" id="map">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">03 · ROUTE MAP &amp; SUMMARY</div>
+        <h2 class="sec-title">핵심 동선도 &amp; 전체 요약</h2>
+      </div>
+      <span class="sec-tag">차량 편도 기준</span>
+    </div>
+
+    <div class="svg-card">
+      <svg viewBox="0 0 380 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="다낭 호이안 핵심 동선 지도">
+        <defs>
+          <marker id="ar-teal" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0,1 L7,4 L0,7 Z" fill="#237278"/>
+          </marker>
+          <marker id="ar-gold" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0,1 L7,4 L0,7 Z" fill="#A9741A"/>
+          </marker>
+          <marker id="ar-terra" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0,1 L7,4 L0,7 Z" fill="#B85A3A"/>
+          </marker>
+          <marker id="ar-slate" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="5" markerHeight="5" orient="auto">
+            <path d="M0,1 L7,4 L0,7 Z" fill="#3B5266"/>
+          </marker>
+        </defs>
+
+        <!-- Sea -->
+        <rect width="380" height="355" rx="10" fill="#D1E4E6"/>
+        <!-- Stylized Landmass -->
+        <polygon points="0,0 92,0 132,36 176,58 202,72 222,74 246,48 296,34 342,46 346,78 308,104 260,104 236,118 242,162 258,218 286,274 308,355 0,355"
+                 fill="#EDE5D7" stroke="#B5C9CB" stroke-width="1.2"/>
+        <!-- Han River -->
+        <path d="M202,74 Q196,126 196,168 Q204,212 188,266" fill="none" stroke="#9AC3CA" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Thu Bon River -->
+        <path d="M182,300 Q232,294 278,302 L304,306" fill="none" stroke="#9AC3CA" stroke-width="4.5" stroke-linecap="round"/>
+
+        <!-- Sea Text -->
+        <text x="334" y="185" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="8.2" fill="#5F868D" font-weight="600">동해</text>
+
+        <!-- Title Pill -->
+        <rect x="10" y="8" width="236" height="25" rx="7" fill="#0F5257"/>
+        <text x="128" y="24" text-anchor="middle" font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="9.2" font-weight="800" fill="#FFFFFF">다낭 · 호이안 핵심 동선도 (편도)</text>
+
+        <!-- Routes from Novotel Hub (192, 128) -->
+        <path d="M192,128 Q254,116 306,94" fill="none" stroke="#237278" stroke-width="2.1" stroke-dasharray="5,3" marker-end="url(#ar-teal)"/>
+        <path d="M192,128 Q222,138 241,148" fill="none" stroke="#237278" stroke-width="2.1" stroke-dasharray="5,3" marker-end="url(#ar-teal)"/>
+        <path d="M192,128 Q220,168 232,205" fill="none" stroke="#A9741A" stroke-width="2.2" marker-end="url(#ar-gold)"/>
+        <path d="M234,212 Q264,244 282,270" fill="none" stroke="#A9741A" stroke-width="2.2" marker-end="url(#ar-gold)"/>
+        <path d="M286,276 Q262,289 239,296" fill="none" stroke="#A9741A" stroke-width="2.2" marker-end="url(#ar-gold)"/>
+        <path d="M192,128 Q122,132 60,147" fill="none" stroke="#B85A3A" stroke-width="2.2" marker-end="url(#ar-terra)"/>
+        <path d="M192,128 Q162,155 137,176" fill="none" stroke="#3B5266" stroke-width="2.0" stroke-dasharray="2.5,2.5" marker-end="url(#ar-slate)"/>
+
+        <!-- Leader Lines -->
+        <line x1="191" y1="82" x2="192" y2="120" stroke="#0F5257" stroke-width="1.3"/>
+        <line x1="186" y1="166" x2="152" y2="206" stroke="#237278" stroke-width="0.9" opacity="0.7"/>
+        <line x1="184" y1="198" x2="96" y2="246" stroke="#3B5266" stroke-width="0.9" opacity="0.7"/>
+
+        <!-- Dots -->
+        <circle cx="312" cy="92" r="5.5" fill="#237278" stroke="#FFFFFF" stroke-width="1.8"/>
+        <circle cx="246" cy="150" r="5" fill="#237278" stroke="#FFFFFF" stroke-width="1.6"/>
+        <circle cx="186" cy="166" r="4.2" fill="#237278" stroke="#FFFFFF" stroke-width="1.5"/>
+        <circle cx="132" cy="180" r="5" fill="#3B5266" stroke="#FFFFFF" stroke-width="1.6"/>
+        <circle cx="184" cy="198" r="4.2" fill="#3B5266" stroke="#FFFFFF" stroke-width="1.5"/>
+        <circle cx="54" cy="148" r="6" fill="#B85A3A" stroke="#FFFFFF" stroke-width="1.8"/>
+        <circle cx="234" cy="212" r="5.5" fill="#A9741A" stroke="#FFFFFF" stroke-width="1.8"/>
+        <circle cx="286" cy="276" r="5.2" fill="#A9741A" stroke="#FFFFFF" stroke-width="1.7"/>
+        <circle cx="232" cy="298" r="5.8" fill="#A9741A" stroke="#FFFFFF" stroke-width="1.8"/>
+
+        <!-- Novotel Star Hub -->
+        <circle cx="192" cy="128" r="8.2" fill="#0F5257" stroke="#F4D99B" stroke-width="1.8"/>
+        <text x="192" y="131.5" text-anchor="middle" font-size="9.5" fill="#F4D99B" font-weight="800">★</text>
+
+        <!-- Time Pills -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" text-anchor="middle" font-size="7.4" font-weight="800">
+          <rect x="240" y="102" width="36" height="18" rx="5" fill="#FFFFFF" stroke="#237278" stroke-width="0.9"/>
+          <text x="258" y="114" fill="#237278">20분</text>
+
+          <rect x="208" y="130" width="36" height="17" rx="5" fill="#FFFFFF" stroke="#237278" stroke-width="0.9"/>
+          <text x="226" y="141.5" fill="#237278">15분</text>
+
+          <rect x="96" y="130" width="36" height="17" rx="5" fill="#FFFFFF" stroke="#B85A3A" stroke-width="0.9"/>
+          <text x="114" y="141.5" fill="#B85A3A">50분</text>
+
+          <rect x="138" y="150" width="50" height="16" rx="5" fill="#FFFFFF" stroke="#3B5266" stroke-width="0.9"/>
+          <text x="163" y="161" fill="#3B5266">10~15분</text>
+
+          <rect x="200" y="169" width="36" height="17" rx="5" fill="#FFFFFF" stroke="#A9741A" stroke-width="0.9"/>
+          <text x="218" y="180.5" fill="#A9741A">20분</text>
+
+          <rect x="218" y="244" width="36" height="17" rx="5" fill="#FFFFFF" stroke="#A9741A" stroke-width="0.9"/>
+          <text x="236" y="255.5" fill="#A9741A">30분</text>
+
+          <rect x="254" y="290" width="36" height="17" rx="5" fill="#FFFFFF" stroke="#A9741A" stroke-width="0.9"/>
+          <text x="272" y="301.5" fill="#A9741A">12분</text>
+        </g>
+
+        <!-- Label Cards (Collision-Verified!) -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" text-anchor="middle">
+          <rect x="102" y="50" width="146" height="32" rx="7" fill="#0F5257" stroke="#F4D99B" stroke-width="1.2"/>
+          <text x="175" y="64" font-size="8.2" font-weight="800" fill="#FFFFFF">★ 숙소: 노보텔 다낭</text>
+          <text x="175" y="75.5" font-size="6.6" fill="#F4D99B">유람선 선착장 맞은편 도보 2분</text>
+
+          <rect x="262" y="42" width="108" height="30" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="316" y="55" font-size="7.8" font-weight="800" fill="#1E2828">영응사 (린응사)</text>
+          <text x="316" y="66" font-size="6.4" font-weight="600" fill="#237278">DAY 1 · 해수관음상</text>
+
+          <rect x="8" y="92" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="63" y="105" font-size="7.8" font-weight="800" fill="#1E2828">바나힐 (1,487m)</text>
+          <text x="63" y="116" font-size="6.4" font-weight="600" fill="#B85A3A">DAY 3 · 골든브릿지</text>
+
+          <rect x="10" y="170" width="102" height="30" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="61" y="183" font-size="7.8" font-weight="800" fill="#1E2828">다낭공항 T2</text>
+          <text x="61" y="194" font-size="6.4" font-weight="600" fill="#3B5266">입·출국 허브</text>
+
+          <rect x="264" y="136" width="104" height="30" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="316" y="149" font-size="7.8" font-weight="800" fill="#1E2828">미케비치</text>
+          <text x="316" y="160" font-size="6.4" font-weight="600" fill="#237278">DAY 1 · 씨푸드</text>
+
+          <rect x="82" y="206" width="100" height="29" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="132" y="218.5" font-size="7.5" font-weight="800" fill="#1E2828">한시장·핑크성당</text>
+          <text x="132" y="229.5" font-size="6.3" font-weight="600" fill="#237278">DAY 1 · 차로 5분</text>
+
+          <rect x="254" y="198" width="104" height="29" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="306" y="210.5" font-size="7.8" font-weight="800" fill="#1E2828">오행산</text>
+          <text x="306" y="221.5" font-size="6.3" font-weight="600" fill="#A9741A">DAY 2 · 엘리베이터</text>
+
+          <rect x="10" y="246" width="104" height="29" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="62" y="258.5" font-size="7.8" font-weight="800" fill="#1E2828">롯데마트 다낭점</text>
+          <text x="62" y="269.5" font-size="6.3" font-weight="600" fill="#3B5266">DAY 4 · 차로 10분</text>
+
+          <rect x="264" y="238" width="106" height="29" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="317" y="250.5" font-size="7.8" font-weight="800" fill="#1E2828">코코넛 마을</text>
+          <text x="317" y="261.5" font-size="6.3" font-weight="600" fill="#A9741A">DAY 2 · 바구니배</text>
+
+          <rect x="86" y="283" width="124" height="29" rx="6" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.9"/>
+          <text x="148" y="295.5" font-size="7.8" font-weight="800" fill="#1E2828">호이안 올드타운</text>
+          <text x="148" y="306.5" font-size="6.3" font-weight="600" fill="#A9741A">DAY 2 · 소원배·야경</text>
+        </g>
+
+        <!-- Bottom Legend -->
+        <rect x="10" y="322" width="360" height="25" rx="7" fill="#FFFFFF" stroke="#D4C9B8" stroke-width="0.8"/>
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="6.9" font-weight="800" fill="#1E2828">
+          <circle cx="24" cy="334.5" r="3.6" fill="#237278"/><text x="31" y="337">1일차 시내·영응사</text>
+          <circle cx="118" cy="334.5" r="3.6" fill="#A9741A"/><text x="125" y="337">2일차 오행산·호이안</text>
+          <circle cx="223" cy="334.5" r="3.6" fill="#B85A3A"/><text x="230" y="337">3일차 바나힐</text>
+          <circle cx="297" cy="334.5" r="3.6" fill="#3B5266"/><text x="304" y="337">공항·롯데마트</text>
+        </g>
+      </svg>
+      <p class="svg-cap">※ 노보텔이 중심 허브라 모든 주요 명소를 <strong class="nw">편도 10~50분</strong> 내에 이동할 수 있습니다.</p>
+    </div>
+
+    <div class="master-list">
+      <a href="#day1" class="master-item">
+        <div class="master-day"><strong>DAY 1</strong><span>1/14(목)</span></div>
+        <div class="master-info">
+          <div class="master-top">
+            <span class="master-name">새벽 입국 · 시내 · 영응사</span>
+            <span class="master-cnt">8명</span>
+          </div>
+          <p class="master-sub">취침 → 한시장·마담란 → 낮잠 → 영응사 → 씨푸드 → 마사지①</p>
+        </div>
+        <span class="master-arr">›</span>
+      </a>
+
+      <a href="#day2" class="master-item hl-teal">
+        <div class="master-day mid"><strong>DAY 2</strong><span>1/15(금)</span></div>
+        <div class="master-info">
+          <div class="master-top">
+            <span class="master-name"><span class="nw">종빈</span> 합류 · 오행산 · 호이안</span>
+            <span class="master-cnt">★ 9명 완전체</span>
+          </div>
+          <p class="master-sub">오행산(엘리베이터) → 바구니배 → 마사지② → 소원배·야경</p>
+        </div>
+        <span class="master-arr">›</span>
+      </a>
+
+      <a href="#day3" class="master-item hl-terra">
+        <div class="master-day terra"><strong>DAY 3</strong><span>1/16(토)</span></div>
+        <div class="master-info">
+          <div class="master-top">
+            <span class="master-name">바나힐 · 칠순 만찬 · 불쇼</span>
+            <span class="master-cnt star">★ 하이라이트</span>
+          </div>
+          <p class="master-sub">골든브릿지·뷔페 → 마사지③ → 칠순 만찬 → 한강 유람선</p>
+        </div>
+        <span class="master-arr">›</span>
+      </a>
+
+      <a href="#day4" class="master-item">
+        <div class="master-day gold"><strong>DAY 4</strong><span>1/17(일)</span></div>
+        <div class="master-info">
+          <div class="master-top">
+            <span class="master-name">쇼핑 · 이원화 출국</span>
+            <span class="master-cnt">낮 2 · 밤 7</span>
+          </div>
+          <p class="master-sub"><span class="nw">민정이네</span> 16시경 출국 / 7명 롯데마트 → 마사지④·샤워 → 23:40 출국</p>
+        </div>
+        <span class="master-arr">›</span>
+      </a>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-head">날씨에 따른 일정 맞교환 팁</span>
+      <span class="nw">종빈</span> 새벽 입국을 배려해 <strong>금(호이안) · 토(바나힐) 고정</strong>을 권장하지만, 토요일 폭우 예보 시 <span class="nw">1~2일 전</span> 맞바꿀 수 있습니다. (용다리 불쇼는 금·토·일 밤 9시 모두 진행)
+    </div>
+  </section>
+
+  <!-- ===== 04. TRANSPORT CHANGEOVER & COSTS ===== -->
+  <section class="sec" id="transport">
+    <div class="sec-head terra">
+      <div>
+        <div class="sec-kicker">04 · GRAB VS CHARTER &amp; COST</div>
+        <h2 class="sec-title">그랩 · 대절 전환 &amp; 예상 비용</h2>
+      </div>
+      <span class="sec-tag terra">핵심 가이드</span>
+    </div>
+
+    <!-- Color Legend -->
+    <div class="legend-bar" aria-label="이동 수단 색상 범례">
+      <div class="legend-item"><span class="ldot grab"></span>그랩 (Grab 7인승×2)</div>
+      <div class="legend-item"><span class="ldot van"></span>16인승 단독 대절</div>
+      <div class="legend-item"><span class="ldot free"></span>무료 픽드랍 · 도보</div>
+      <div class="legend-item"><span class="ldot solo"></span>개별 그랩 (4인승×1)</div>
+    </div>
+
+    <!-- Day-by-Day Transition Flow -->
+    <div class="flow-card">
+      <div class="flow-hdr">
+        <span class="flow-day">입국 · 1/14(목) 새벽 (8명)</span>
+        <span class="flow-sum">2.5~3.5만 원</span>
+      </div>
+      <div class="flow-steps">
+        <div class="fseg van">
+          <div class="fseg-l">
+            <span class="fseg-mode">16인승 공항 픽업 (사전 예약 · 심야)</span>
+            <span class="fseg-route">03:30경 다낭공항 T2 → 노보텔 (본대6 + <span class="nw">민정이네</span>2 · 캐리어 6~8개)</span>
+          </div>
+          <span class="fseg-cost">2.5~3.5만</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="flow-card">
+      <div class="flow-hdr">
+        <span class="flow-day">DAY 1 · 1/14(목) 시내·영응사 (8명)</span>
+        <span class="flow-sum">8.0~12.5만 원</span>
+      </div>
+      <div class="flow-steps">
+        <div class="fseg grab">
+          <div class="fseg-l">
+            <span class="fseg-mode">오전 그랩 7인승 2대 (4명씩 여유 탑승)</span>
+            <span class="fseg-route">10:30 노보텔 → 한시장 → 마담 란 → 13:30 노보텔 복귀 (3구간)</span>
+          </div>
+          <span class="fseg-cost">1.5~2.5만</span>
+        </div>
+        <div class="switch-pin">▼ 전환점 · 16:00 노보텔 로비에서 16인승 기사님 미팅</div>
+        <div class="fseg van">
+          <div class="fseg-l">
+            <span class="fseg-mode">오후 16인승 6시간 대절 (추천안)</span>
+            <span class="fseg-route">16:00 노보텔 → 영응사(대기) → 미케비치 씨푸드(대기) → 20:00 마사지샵 하차 종료</span>
+          </div>
+          <span class="fseg-cost">6.5~10.0만</span>
+        </div>
+        <div class="switch-pin">▼ 전환점 · 21:30 마사지 종료 후 샵 차량 이용</div>
+        <div class="fseg free">
+          <div class="fseg-l">
+            <span class="fseg-mode">마사지샵 무료 픽드랍</span>
+            <span class="fseg-route">21:30 마사지샵 → 노보텔 복귀 (예약 시 8명 확정)</span>
+          </div>
+          <span class="fseg-cost">0원</span>
+        </div>
+      </div>
+      <div class="flow-alt">
+        💡 <strong>절약안:</strong> 오후도 그랩 7인승 2대로 이동 시 <strong class="nw">약 2.5~4.0만 원</strong> (<span class="nw">4~6만 원</span> 절약). 단, 영응사 하산 때 그랩 2대 동시 호출 대기 및 짐 보관 불편이 있습니다.
+      </div>
+    </div>
+
+    <div class="flow-card">
+      <div class="flow-hdr">
+        <span class="flow-day">DAY 2 · 1/15(금) 오행산·호이안 (9명)</span>
+        <span class="flow-sum">10.5~12.8만 원</span>
+      </div>
+      <div class="flow-steps">
+        <div class="fseg solo">
+          <div class="fseg-l">
+            <span class="fseg-mode">개별 그랩 4인승 1대 (<span class="nw">종빈</span> 1명 새벽 합류)</span>
+            <span class="fseg-route">새벽 다낭공항 T2 → 노보텔 (10~15분 · 통행료 소액 포함)</span>
+          </div>
+          <span class="fseg-cost">0.5~0.8만</span>
+        </div>
+        <div class="switch-pin">▼ 전환점 · 09:30 노보텔 로비에서 종일 전용차 탑승</div>
+        <div class="fseg van">
+          <div class="fseg-l">
+            <span class="fseg-mode">16인승 10~12시간 종일 대절 ★필수</span>
+            <span class="fseg-route">09:30 노보텔 → 오행산 → 점심 → 코코넛 바구니배 → 호이안 마사지 → 올드타운 → 20:50 노보텔 원스톱</span>
+          </div>
+          <span class="fseg-cost">10.0~12.0만</span>
+        </div>
+      </div>
+      <div class="flow-alt">
+        💡 <strong><span class="nw">종빈</span> 새벽 3~5시 도착 시:</strong> 8명 먼저 오행산 → <span class="nw">종빈</span>은 12:00 호이안 점심 식당으로 그랩 4인승 직행 (<strong class="nw">+1.8~2.3만 원</strong>, 약 40분).
+      </div>
+    </div>
+
+    <div class="flow-card">
+      <div class="flow-hdr">
+        <span class="flow-day">DAY 3 · 1/16(토) 바나힐·칠순만찬 (9명)</span>
+        <span class="flow-sum">8.5~11.0만 원</span>
+      </div>
+      <div class="flow-steps">
+        <div class="fseg van">
+          <div class="fseg-l">
+            <span class="fseg-mode">16인승 바나힐 왕복 대절 ★필수</span>
+            <span class="fseg-route">08:30 노보텔 출발 → 바나힐(대기) → 15:30 노보텔 하차 종료</span>
+          </div>
+          <span class="fseg-cost">8.5~11.0만</span>
+        </div>
+        <div class="switch-pin">▼ 전환점 · 15:30 노보텔 복귀 후 대절 종료</div>
+        <div class="fseg free">
+          <div class="fseg-l">
+            <span class="fseg-mode">무료 픽드랍 &amp; 도보 이동</span>
+            <span class="fseg-route">마사지③(무료 픽드랍) · 노보텔 만찬(도보 0분) · 한강 유람선 선착장(맞은편 도보 2분)</span>
+          </div>
+          <span class="fseg-cost">0원</span>
+        </div>
+      </div>
+      <div class="flow-alt">
+        💡 칠순 만찬을 외부 시내 식당으로 잡을 경우 그랩 7인승 2대 왕복 <strong class="nw">+1.0~1.8만 원</strong> (7인승 2대 = 최대 12명 탑승 가능).
+      </div>
+    </div>
+
+    <div class="flow-card">
+      <div class="flow-hdr">
+        <span class="flow-day">DAY 4 · 1/17(일) 이원화 출국 (2명 / 7명)</span>
+        <span class="flow-sum">4.5~6.7만 원</span>
+      </div>
+      <div class="flow-steps">
+        <div class="fseg solo">
+          <div class="fseg-l">
+            <span class="fseg-mode">개별 그랩 4인승 1대 (<span class="nw">민정이네</span> 2명)</span>
+            <span class="fseg-route">13:00~13:30 노보텔 로비 → 다낭공항 T2 (16:00경 출발)</span>
+          </div>
+          <span class="fseg-cost">0.5~0.8만</span>
+        </div>
+        <div class="fseg grab">
+          <div class="fseg-l">
+            <span class="fseg-mode">낮 그랩 7인승 2대 (본대+<span class="nw">종빈</span> 7명)</span>
+            <span class="fseg-route">12:30 점심 → 14:30 롯데마트 → 17:00 이른 저녁 (3구간 · 캐리어는 호텔 보관)</span>
+          </div>
+          <span class="fseg-cost">1.5~2.4만</span>
+        </div>
+        <div class="switch-pin">▼ 전환점 · 19:00 마사지샵 무료 픽업 → 20:30 16인승 샌딩</div>
+        <div class="fseg van">
+          <div class="fseg-l">
+            <span class="fseg-mode">16인승 공항 샌딩 (7명 + 대형 캐리어) ★필수</span>
+            <span class="fseg-route">20:30 마사지샵 출발 → 20:50 다낭공항 T2 도착 (23:40 VJ878 탑승)</span>
+          </div>
+          <span class="fseg-cost">2.5~3.5만</span>
+        </div>
+      </div>
+      <div class="flow-alt">
+        💡 <strong>여유안:</strong> 짐을 호텔·마트에 맡기기 번거로우면 <strong class="nw">14:30 노보텔 로비</strong>부터 16인승 6시간 반일 대절(<span class="nw">6.5~9.5만 원</span>)로 캐리어를 싣고 롯데마트→저녁→마사지→공항까지 원스톱 이동! (마사지샵 자체 <strong>무료 샌딩</strong> 적용 시 <span class="nw">-2.5~3.5만 원</span> 절감)
+      </div>
+    </div>
+
+    <!-- Interactive Total Cost Card -->
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">총 예상 교통비 계산표</span>
+        <span class="mini-pill">2026 참고 시세</span>
+      </div>
+
+      <div class="plan-tabs" role="tablist" aria-label="교통비 플랜 선택">
+        <button type="button" class="plan-tab active" data-plan="rec" role="tab" aria-selected="true">
+          <strong>추천안</strong>
+          <span>밸런스 최적</span>
+        </button>
+        <button type="button" class="plan-tab" data-plan="save" role="tab" aria-selected="false">
+          <strong>절약안</strong>
+          <span>1일차 오후 그랩</span>
+        </button>
+        <button type="button" class="plan-tab" data-plan="comf" role="tab" aria-selected="false">
+          <strong>여유안</strong>
+          <span>4일차 오후 대절</span>
+        </button>
+      </div>
+
+      <div class="cost-hero" id="costHero">
+        <div class="cost-hero-lbl" id="costLbl">추천안 · 9명 전체 예상 교통비 합계</div>
+        <div class="cost-hero-val" id="costVal">34.0 ~ 46.5만 원</div>
+        <span class="cost-hero-pp" id="costPp">9명 평균 1인 약 3.8 ~ 5.2만 원</span>
+        <p class="cost-hero-desc" id="costDesc">어르신 체력 보호와 비용 균형이 가장 좋은 조합 (1일차 오후·2일차 종일·3일차 바나힐 16인승 대절)</p>
+      </div>
+
+      <table class="cost-table">
+        <thead>
+          <tr>
+            <th>일자 · 이동 구간</th>
+            <th>예상 금액</th>
+          </tr>
+        </thead>
+        <tbody id="costTbody">
+          <tr><td><span class="ct-day">입국 · 1/14(목) 새벽 <span class="tbadge van" style="margin-left:3px;">16인승 픽업</span></span><span class="ct-desc">공항 T2 → 노보텔 (8명·심야)</span></td><td class="ct-price">2.5~3.5만</td></tr>
+          <tr><td><span class="ct-day">DAY 1 오전 (8명) <span class="tbadge grab" style="margin-left:3px;">그랩 7인승×2</span></span><span class="ct-desc">시내·점심·복귀 (3구간)</span></td><td class="ct-price">1.5~2.5만</td></tr>
+          <tr><td><span class="ct-day">DAY 1 오후 (8명) <span class="tbadge van" style="margin-left:3px;">16인승 6시간</span></span><span class="ct-desc">영응사 → 씨푸드 → 마사지샵</span></td><td class="ct-price">6.5~10.0만</td></tr>
+          <tr><td><span class="ct-day">DAY 1 밤 (8명) <span class="tbadge free" style="margin-left:3px;">무료 픽드랍</span></span><span class="ct-desc">마사지샵 → 노보텔 복귀</span></td><td class="ct-price">0원</td></tr>
+          <tr><td><span class="ct-day">DAY 2 새벽 (종빈) <span class="tbadge solo" style="margin-left:3px;">그랩 4인승×1</span></span><span class="ct-desc">공항 T2 → 노보텔 (1명)</span></td><td class="ct-price">0.5~0.8만</td></tr>
+          <tr><td><span class="ct-day">DAY 2 종일 (9명) <span class="tbadge van" style="margin-left:3px;">16인승 종일</span></span><span class="ct-desc">오행산·코코넛·호이안 (10~12h)</span></td><td class="ct-price">10.0~12.0만</td></tr>
+          <tr><td><span class="ct-day">DAY 3 주간 (9명) <span class="tbadge van" style="margin-left:3px;">16인승 왕복</span></span><span class="ct-desc">노보텔 ↔ 바나힐 대기 왕복</span></td><td class="ct-price">8.5~11.0만</td></tr>
+          <tr><td><span class="ct-day">DAY 3 저녁 (9명) <span class="tbadge free" style="margin-left:3px;">픽드랍·도보</span></span><span class="ct-desc">마사지③ · 노보텔 만찬 · 유람선</span></td><td class="ct-price">0원</td></tr>
+          <tr><td><span class="ct-day">DAY 4 낮 (민정이네) <span class="tbadge solo" style="margin-left:3px;">그랩 4인승×1</span></span><span class="ct-desc">노보텔 → 공항 T2 (2명)</span></td><td class="ct-price">0.5~0.8만</td></tr>
+          <tr><td><span class="ct-day">DAY 4 낮 (7명) <span class="tbadge grab" style="margin-left:3px;">그랩 7인승×2</span></span><span class="ct-desc">점심 · 롯데마트 · 저녁 (3구간)</span></td><td class="ct-price">1.5~2.4만</td></tr>
+          <tr><td><span class="ct-day">DAY 4 밤 (7명) <span class="tbadge van" style="margin-left:3px;">16인승 샌딩</span></span><span class="ct-desc">마사지샵 → 공항 T2 (캐리어 포함)</span></td><td class="ct-price">2.5~3.5만</td></tr>
+          <tr class="total-row"><td>합계 (2026 참고 시세)</td><td class="ct-price">34.0 ~ 46.5만 원</td></tr>
+        </tbody>
+      </table>
+
+      <!-- Always-visible 3-plan comparison -->
+      <div class="compare-grid">
+        <div class="cmp-box">
+          <div class="cmp-name">절약안</div>
+          <div class="cmp-tot">30.0~40.5만</div>
+          <div class="cmp-pp">1인 3.3~4.5만</div>
+        </div>
+        <div class="cmp-box best">
+          <div class="cmp-name">★ 추천안</div>
+          <div class="cmp-tot">34.0~46.5만</div>
+          <div class="cmp-pp">1인 3.8~5.2만</div>
+        </div>
+        <div class="cmp-box">
+          <div class="cmp-name">여유안</div>
+          <div class="cmp-tot">37.0~50.9만</div>
+          <div class="cmp-pp">1인 4.1~5.7만</div>
+        </div>
+      </div>
+
+      <div class="callout gold">
+        <span class="callout-head">상황별 추가 · 절감 항목 (참고)</span>
+        <ul class="blist compact">
+          <li><strong><span class="nw">종빈</span> 2일차 호이안 점심 직행 그랩:</strong> <span class="nw">+1.8 ~ 2.3만 원</span></li>
+          <li><strong><span class="nw">종빈</span> 2일차 새벽 단독픽업 예약 시:</strong> <span class="nw">+0.5 ~ 0.7만 원</span></li>
+          <li><strong>3일차 칠순 만찬 외부 식당 왕복 그랩:</strong> <span class="nw">+1.0 ~ 1.8만 원</span></li>
+          <li><strong>4일차 마사지샵 무료 샌딩 조건 충족 시:</strong> <span class="nw">-2.5 ~ 3.5만 원</span></li>
+          <li><strong>기사님 매너팁 (자율):</strong> 대절 1일 1대당 <span class="nw">10~20만 동</span> (<span class="nw">약 0.6~1.2만 원</span>)</li>
+        </ul>
+      </div>
+
+      <div class="callout teal">
+        <span class="callout-head">가이드 없는 9인 이동 실전 팁</span>
+        <ul class="blist teal compact">
+          <li><strong>16인승 차종:</strong> 현대 솔라티·포드 트랜짓 (권장 <span class="nw">8~12명</span>). 겉옷·경량패딩·우산을 차에 두고 몸만 가볍게 내립니다.</li>
+          <li><strong>예약·소통:</strong> 마이리얼트립·클룩·와그 또는 <strong>카톡 한국어 상담 다낭 한인 렌트카</strong> 이용. 돌발 변경은 카톡방으로 중계받으세요.</li>
+          <li><strong>그랩 준비:</strong> 출발 전 앱 설치 + 해외결제 카드 등록 + eSIM 활성화. 호객꾼을 피해 지정 픽업존만 탑승하세요.</li>
+          <li><strong>입국 패스트트랙:</strong> <span class="nw">1/14(목)</span> 새벽 3시는 한국 야간편이 몰려 혼잡하므로 8명 VIP 패스트트랙(별도)을 강력 추천합니다.</li>
+          <li><strong>적재 주의:</strong> 막날 7명 + 대형 캐리어 <span class="nw">5~7개</span>는 <strong>7인승 1대에 절대 불가!</strong> 반드시 16인승으로 예약하세요.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 05. DAY 1 (1/14 THU) ===== -->
+  <section class="sec" id="day1">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">05 · DAY 0–1 · 2027.01.14(목)</div>
+        <h2 class="sec-title">시내 핵심 산책 &amp; 영응사</h2>
+      </div>
+      <span class="sec-tag">8명 · 워밍업</span>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-head">
+          <span class="t-time">03:00</span>
+          <span class="mini-pill">VN433 도착</span>
+        </div>
+        <div class="t-title">다낭국제공항 T2 입국</div>
+        <p class="t-desc">1/13(수) 23:55 인천 T1 출발 · 입국수속(VIP 패스트트랙 추천) 및 수하물 찾기 (본대 6 + <span class="nw">민정이네</span> 2)</p>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head">
+          <span class="t-time">04:00 ~ 08:30</span>
+          <span class="mini-pill ok">수면 확보</span>
+        </div>
+        <div class="t-title">노보텔 체크인 &amp; 취침</div>
+        <p class="t-desc">새벽 입실 후 약 <span class="nw">4~5시간</span> 충분한 수면 (1/13박 포함 사전 확인 필수)</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 공항 픽업 · 15분</span>
+          <span class="t-fare">약 2.5~3.5만 원</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head">
+          <span class="t-time">08:40 ~ 09:40</span>
+          <span class="mini-pill warn">10:00 마감</span>
+        </div>
+        <div class="t-title">호텔 조식 &amp; 외출 정비</div>
+        <p class="t-desc">평일 조식은 <strong>10:00 마감</strong>입니다. 식사 후 여유롭게 외출 준비</p>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">10:30 ~ 12:00</span></div>
+        <div class="t-title">한시장 · 핑크성당 · 콩카페</div>
+        <p class="t-desc">한시장(환전·아오자이·기념품) → 다낭 대성당(핑크성당) → 더우면 근처 콩카페 휴식</p>
+        <div class="t-trans">
+          <span class="tbadge grab">그랩 7인승 2대 · 5분</span>
+          <span class="t-fare">약 0.5~0.8만 원</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">12:00 ~ 13:30</span></div>
+        <div class="t-title">점심 · 마담 란 (예시)</div>
+        <p class="t-desc">노보텔 인근 한강변 대형 베트남 식당. 위생적이고 메뉴가 다양해 어르신·아이 모두 무난합니다.</p>
+        <div class="t-trans">
+          <span class="tbadge grab">그랩 7인승 2대 · 5분</span>
+          <span class="t-fare">약 0.5~0.8만 원</span>
+        </div>
+      </div>
+
+      <div class="t-item rest">
+        <div class="t-head">
+          <span class="t-time">13:30 ~ 15:30</span>
+          <span class="mini-pill warn">체력 안배 핵심</span>
+        </div>
+        <div class="t-title">호텔 낮잠 &amp; 객실 휴식 (2시간)</div>
+        <p class="t-desc">밤비행기 직후라 오후 2시간 휴식이 남은 3일 컨디션을 좌우합니다.</p>
+        <div class="t-trans">
+          <span class="tbadge grab">그랩 7인승 2대 (도보 10분)</span>
+          <span class="t-fare">약 0.5~0.9만 원</span>
+        </div>
+      </div>
+
+      <div class="t-switch">🔄 교통 전환 · 16:00 노보텔 로비 → 16인승 6시간 대절 시작 (약 6.5~10.0만 원 / 20:00까지)</div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">16:00 ~ 17:30</span></div>
+        <div class="t-title">선짜반도 영응사 (린응사)</div>
+        <p class="t-desc">대형 해수관음상 &amp; 탁 트인 바다 전망. 경사가 완만해 어르신 만족도가 높고, 아이들은 야생 원숭이를 구경할 수 있습니다.</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 대절 · 20분 (대기)</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">18:00 ~ 19:30</span></div>
+        <div class="t-title">저녁 · 미케비치 씨푸드</div>
+        <p class="t-desc">장탈 예방을 위해 <strong>생굴 등 날것은 제외</strong>하고 가리비 치즈구이·새우 갈릭버터·모닝글로리·해산물 볶음밥 등 익힌 요리 위주로 주문!</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 대절 · 15분 (대기)</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item spa">
+        <div class="t-head">
+          <span class="t-time">20:00 ~ 21:30</span>
+          <span class="mini-pill ok">마사지 ①</span>
+        </div>
+        <div class="t-title">전신 · 발 마사지 90분 (+키즈)</div>
+        <p class="t-desc">20:00 마사지샵 하차 시 <strong>16인승 대절 종료</strong> → 어르신 피로 회복 &amp; 아이 키즈 마사지</p>
+        <div class="t-trans">
+          <span class="tbadge free">종료 후 샵 무료 픽드랍</span>
+          <span class="t-fare">0원</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout teal">
+      <span class="callout-head">DAY 1 체크포인트</span>
+      <ul class="blist teal compact">
+        <li><strong>한시장 환전:</strong> 5만 원권 신권 또는 100달러 지폐가 유리. 내일 합류하는 <strong><span class="nw">종빈</span> 몫 소액 현금(팁·그랩용)</strong>이나 단체복도 미리 챙겨두세요.</li>
+        <li><strong>원숭이 주의:</strong> 영응사 원숭이가 음식물·과자·안경·선글라스를 낚아챌 수 있으니 손에 들지 말고 멀리서 관람하세요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 06. DAY 2 (1/15 FRI) ===== -->
+  <section class="sec" id="day2">
+    <div class="sec-head mid">
+      <div>
+        <div class="sec-kicker">06 · DAY 2 · 2027.01.15(금)</div>
+        <h2 class="sec-title"><span class="nw">종빈</span> 합류 · 오행산 &amp; 호이안</h2>
+      </div>
+      <span class="sec-tag">★ 9명 완전체</span>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item rest">
+        <div class="t-head">
+          <span class="t-time">새벽</span>
+          <span class="mini-pill warn">+1명 합류</span>
+        </div>
+        <div class="t-title">★ <span class="nw">종빈</span> 다낭공항 도착 · 노보텔 합류</div>
+        <p class="t-desc">1/14(목) 밤 출발 → 새벽 도착 후 호텔 입실 및 수면 보충</p>
+        <div class="t-trans">
+          <span class="tbadge solo">개별 그랩 4인승 1대 · 15분</span>
+          <span class="t-fare">약 0.5~0.8만 원</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">08:00 ~ 09:10</span></div>
+        <div class="t-title">호텔 조식 &amp; 출발 준비</div>
+        <p class="t-desc">미끄럽지 않은 <strong>운동화 착용</strong> · 바구니배 매너팁용 소액(<span class="nw">5~10만 동</span>) 지폐 준비</p>
+      </div>
+
+      <div class="t-switch">🔄 교통 전환 · 09:30 노보텔 로비 → 16인승 10~12시간 종일 대절 시작 (약 10.0~12.0만 원)</div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">09:30 ~ 11:15</span></div>
+        <div class="t-title">오행산 (마블마운틴)</div>
+        <p class="t-desc">입장료 4만 동 + <strong>엘리베이터 왕복 필수</strong>(편도 1.5만 동). 속성 코스: 린응사 → 후옌콩 동굴 → 전망대 → 하산. <em>(※ 암푸동굴 '천국의 계단'은 가팔라 생략!)</em></p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 종일 대절 · 20분</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">12:00 ~ 13:30</span></div>
+        <div class="t-title">점심 · 호이안 / 안방비치</div>
+        <p class="t-desc">쾌적한 대형 식당(까오러우·화이트로즈·반쎄오·볶음밥). 새벽 늦게 도착 시 <strong><span class="nw">종빈</span> 합류 지점</strong>!</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 종일 대절 · 30분</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">14:00 ~ 15:00</span></div>
+        <div class="t-title">깜탄 코코넛 마을 바구니배</div>
+        <p class="t-desc">물길 체험(어르신·아이 모두 호응 최고). 어르신 배는 뱃사공께 <strong>“No spinning”</strong>(흔들지 말기) 요청! 원하는 가족 배만 묘기 체험. (팁 배당 <span class="nw">5~10만 동</span>)</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 종일 대절 · 10분</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item spa">
+        <div class="t-head">
+          <span class="t-time">15:30 ~ 17:00</span>
+          <span class="mini-pill ok">마사지 ②</span>
+        </div>
+        <div class="t-title">호이안 마사지 60~90분</div>
+        <p class="t-desc">해 질 녘 올드타운 산책 전에 땀을 식히고 발 피로를 미리 풀어둡니다.</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 종일 대절 · 10분</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head">
+          <span class="t-time">17:30 ~ 20:00</span>
+          <span class="mini-pill ok">노을+등불</span>
+        </div>
+        <div class="t-title">투본강 소원배 &amp; 올드타운 야경</div>
+        <p class="t-desc"><strong>17:30~18:00경</strong> 소원배를 타야 인파가 덜하고 노을과 등불을 동시에 감상합니다. 하선 후 호이안 저녁 식사 &amp; 야시장 산책</p>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">20:00 ~ 20:50</span></div>
+        <div class="t-title">노보텔 복귀 (전용차)</div>
+        <p class="t-desc">16인승에서 쉬며 귀가. 체력이 남으면 21:00 금요일 용다리 불쇼도 호텔 앞에서 미리 감상할 수 있습니다.</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 종일 대절 · 50분 종료</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout terra">
+      <span class="callout-head">★ <span class="nw">종빈</span> 도착 시각별 오전 운영 시나리오</span>
+      <ul class="blist compact">
+        <li><strong>새벽 0~2시 도착 시:</strong> 본대 출발을 <span class="nw">10:00~10:30</span>으로 30분~1시간만 늦춰 <strong>9명 함께 오행산</strong>으로 이동.</li>
+        <li><strong>새벽 3~5시 도착 시 (추천):</strong> 8명은 09:30 오행산 먼저 관람 → <span class="nw">종빈</span>은 숙면 후 <strong>12:00 점심 식당으로 그랩 직행 합류</strong> (약 40분 · <span class="nw">+1.8~2.3만 원</span>, 전용차 회차보다 효율적).</li>
+      </ul>
+    </div>
+
+    <div class="callout solo">
+      <span class="callout-head"><span class="nw">종빈</span> 새벽 체크인 주의사항 (객실 유형별)</span>
+      <ul class="blist teal compact">
+        <li><strong>1/14박 단독 객실:</strong> 노쇼 방지 위해 1/14 본대 체크인 때 카드키를 미리 수령해 두세요.</li>
+        <li><strong>1/15박 단독 객실:</strong> 15:00 전 입실 불가 → 1/14박 추가 · 0.5박 숙소 · 가족방 임시 휴식 중 사전 결정.</li>
+        <li><strong>기존 가족방 합류:</strong> 1/14 프론트에 <strong><span class="nw">종빈</span> 영문명·여권 사본</strong>을 미리 등록해 보조키를 준비하세요.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 07. DAY 3 (1/16 SAT) ===== -->
+  <section class="sec" id="day3">
+    <div class="sec-head terra">
+      <div>
+        <div class="sec-kicker">07 · DAY 3 · 2027.01.16(토)</div>
+        <h2 class="sec-title">바나힐 · 칠순 만찬 · 불쇼</h2>
+      </div>
+      <span class="sec-tag terra">★ 하이라이트</span>
+    </div>
+
+    <div class="timeline">
+      <div class="t-item">
+        <div class="t-head">
+          <span class="t-time">07:30 ~ 08:20</span>
+          <span class="mini-pill">주말조식 ~11시</span>
+        </div>
+        <div class="t-title">호텔 조식 &amp; 방한 준비</div>
+        <p class="t-desc"><strong>경량 패딩 · 플리스 · 우산(우비)</strong> + <strong>부모님 여권 원본</strong>(만 70세 이상 경로 할인용) 지참!</p>
+      </div>
+
+      <div class="t-switch">🔄 교통 전환 · 08:30 노보텔 로비 → 16인승 바나힐 왕복 대절 (약 8.5~11.0만 원)</div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">09:20 ~ 12:00</span></div>
+        <div class="t-title">바나힐 핵심 관광 (전반)</div>
+        <p class="t-desc">케이블카 탑승 → <strong>골든브릿지</strong>(단체 사진) → 르 자르댕 다무르 정원 → 프랑스 마을 (오전이 대기 줄이 짧고 시야가 맑습니다)</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 바나힐 왕복 · 편도 50분</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">12:00 ~ 13:15</span></div>
+        <div class="t-title">점심 · 바나힐 런치 뷔페</div>
+        <p class="t-desc">9명 입맛을 한 번에 맞추고 동선을 줄이는 <strong>런치 뷔페 콤보</strong>(포시즌스 등)가 가장 편합니다.</p>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">13:15 ~ 14:30</span></div>
+        <div class="t-title">실내 판타지 파크 / 카페 휴식</div>
+        <p class="t-desc">아이들은 실내 놀이기구 체험 · 어르신은 바로 옆 따뜻한 카페에서 차 한잔하며 여유롭게 휴식</p>
+      </div>
+
+      <div class="t-item">
+        <div class="t-head"><span class="t-time">14:30 ~ 15:30</span></div>
+        <div class="t-title">하산 &amp; 노보텔 복귀</div>
+        <p class="t-desc">호텔 셔틀과 달리 <strong>단독 차량</strong>이라 어르신 컨디션에 맞춰 1시간 일찍/늦게 자유롭게 하산합니다.</p>
+        <div class="t-trans">
+          <span class="tbadge van">16인승 왕복 · 15:30 하차 종료</span>
+          <span class="t-fare">대절 포함</span>
+        </div>
+      </div>
+
+      <div class="t-switch end">▼ 대절 종료 · 저녁부터는 무료 픽드랍 &amp; 도보 이동</div>
+
+      <div class="t-item spa">
+        <div class="t-head">
+          <span class="t-time">16:00 ~ 17:30</span>
+          <span class="mini-pill ok">마사지 ③</span>
+        </div>
+        <div class="t-title">마사지 90분 또는 객실 휴식</div>
+        <p class="t-desc">산행·걷기 피로 해소 후 만찬 복장으로 환복 (피곤하신 분은 객실 휴식 선택)</p>
+        <div class="t-trans">
+          <span class="tbadge free">마사지샵 무료 픽드랍</span>
+          <span class="t-fare">0원</span>
+        </div>
+      </div>
+
+      <div class="t-item star">
+        <div class="t-head">
+          <span class="t-time">18:00 ~ 19:30</span>
+          <span class="mini-pill warn">★ 9명 마지막 밤</span>
+        </div>
+        <div class="t-title">★ 어머니 칠순 기념 가족 만찬</div>
+        <p class="t-desc">후보: ① <strong>노보텔 ‘더 스퀘어’ 뷔페</strong>(이동 0분) ② 다낭 시내 프라이빗 룸 고급 베트남식·스테이크·씨푸드 식당. 케이크·소형 토퍼·현수막을 미리 준비하면 사진이 빛납니다.</p>
+        <div class="t-trans">
+          <span class="tbadge free">노보텔 내부 도보 0분</span>
+          <span class="t-fare">외부 시 +1.0~1.8만</span>
+        </div>
+      </div>
+
+      <div class="t-item star">
+        <div class="t-head">
+          <span class="t-time">20:00 ~ 21:30</span>
+          <span class="mini-pill ok">앉아서 관람</span>
+        </div>
+        <div class="t-title">한강 유람선 · 용다리 불쇼</div>
+        <p class="t-desc">주말 밤 9시 불쇼·물쇼(15~20분)는 강변 인파가 극심합니다. <strong>유람선(1인 1만 원대)</strong>으로 어르신·아이 모두 앉아서 편하게 관람하세요! <em>(※ 반드시 20시 전후 <strong>‘불쇼 관람 회차’</strong> 예약)</em></p>
+        <div class="t-trans">
+          <span class="tbadge free">호텔 맞은편 선착장 · 도보 2분</span>
+          <span class="t-fare">0원</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout gold">
+      <span class="callout-head">바나힐 티켓 기준 &amp; 참고가 (2026 기준)</span>
+      <ul class="blist compact">
+        <li><strong>아동은 ‘나이 X, 신장 O’!</strong> <span class="nw">100cm 미만</span> 무료 / <span class="nw">100~140cm</span> 아동 / <span class="nw">140cm 초과</span> 성인 요금 (신발 신은 키 측정).</li>
+        <li><strong>참고 요금:</strong> 성인 약 100만 동 / 아동·만 70세 이상 경로 약 80만 동(여권 원본 필수) / 뷔페 콤보 성인 약 <span class="nw">125~130만 동</span>. <em>(2027년 최신 요금 결제 전 확인 · 날씨 보고 출발 1~2일 전 모바일 즉시 발권!)</em></li>
+        <li><strong>우선 탑승:</strong> 주말 대기 줄이 걱정되면 실버 와우패스(1인 30만 동) 추가 가능.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== 08. DAY 4 (1/17 SUN -> 1/18 MON) ===== -->
+  <section class="sec" id="day4">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">08 · DAY 4 · 2027.01.17(일) → 18(월)</div>
+        <h2 class="sec-title">여유 마무리 &amp; 이원화 출국</h2>
+      </div>
+      <span class="sec-tag gold">낮 2 · 밤 7</span>
+    </div>
+
+    <!-- Common morning -->
+    <div class="card tight" style="background:#EFF7F6; border-color:var(--teal-bd);">
+      <div class="card-title-row" style="margin-bottom:6px;">
+        <span class="card-title">9명 공통 오전 일정</span>
+        <span class="t-time">08:30 ~ 11:30</span>
+      </div>
+      <ul class="blist teal compact">
+        <li>느긋한 <strong>주말 조식(<span class="nw">06:00~11:00</span>)</strong> → 한강변 산책 &amp; 마지막 단체 사진</li>
+        <li>여유로운 캐리어 패킹 (따뜻하면 아이들만 짧게 수영장 이용)</li>
+        <li><strong><span class="nw">종빈</span> 옵션:</strong> 1일차에 놓친 한시장·핑크성당은 체크아웃 전 <span class="nw">1~1.5시간</span> 다녀오기 딱 좋습니다 (차로 5분).</li>
+      </ul>
+    </div>
+
+    <!-- Split A: 민정이네 2명 -->
+    <div class="split-card">
+      <div class="split-hdr">
+        <strong>A. 민정이네 부부 (2명)</strong>
+        <span>16:00경 출발</span>
+      </div>
+      <div class="split-body">
+        <div class="mini-tl">
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">11:30~12:00</span>
+            <div class="mini-tl-txt">체크아웃 &amp; 가족 작별 인사 (여권·면세품 확인)</div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">12:00~13:00</span>
+            <div class="mini-tl-txt">노보텔 인근 점심 (또는 가족 함께 식사 후 출발)</div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">13:00~13:30</span>
+            <div class="mini-tl-txt">
+              <strong>노보텔 로비 → 다낭공항 T2 이동</strong><br>
+              <span class="tbadge solo" style="margin-top:4px;">그랩 4인승 1대 · 15분 · 약 0.5~0.8만 원</span>
+            </div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">13:45</span>
+            <div class="mini-tl-txt">다낭공항 T2 도착 · 출국 수속 (출발 <span class="nw">2~2.5시간 전</span> 여유)</div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">16:00경</span>
+            <div class="mini-tl-txt"><strong>다낭 출발 예정</strong> (편명 확정 후 기입) → 한국 밤 도착</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Split B: 본대 + 종빈 7명 -->
+    <div class="split-card terra">
+      <div class="split-hdr">
+        <strong>B. 본대 + 종빈 (7명)</strong>
+        <span>23:40 VJ878</span>
+      </div>
+      <div class="split-body">
+        <div class="mini-tl">
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">12:00</span>
+            <div class="mini-tl-txt">체크아웃 &amp; 짐 보관<br><em>※ 어르신 휴식·샤워용 <strong>1객실 레이트 체크아웃</strong> 강력 권장</em></div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">12:30~14:00</span>
+            <div class="mini-tl-txt">
+              <strong>점심 · 깔끔한 한식당</strong> (삼겹살·찌개·냉면) 또는 피자 4P's<br>
+              <span class="tbadge grab" style="margin-top:4px;">그랩 7인승 2대 · 약 0.5~0.8만 원</span>
+            </div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">14:30~16:30</span>
+            <div class="mini-tl-txt">
+              <strong>롯데마트 다낭점 쇼핑</strong> (커피·망고젤리·캐슈넛 · 무료 짐 보관 + 카페)<br>
+              <span class="tbadge grab" style="margin-top:4px;">그랩 7인승 2대 · 약 0.5~0.8만 원</span>
+            </div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">17:00~18:30</span>
+            <div class="mini-tl-txt">
+              <strong>이른 저녁 식사</strong> (기내식 없으므로 든든하게!)<br>
+              <span class="tbadge grab" style="margin-top:4px;">그랩 7인승 2대 · 약 0.5~0.8만 원</span>
+            </div>
+          </div>
+          <div class="switch-pin" style="margin:2px 0;">▼ 전환점 · 19:00 마사지샵 (호텔 짐 픽업) → 20:30 16인승 샌딩</div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">19:00~20:30</span>
+            <div class="mini-tl-txt">
+              <strong>마사지 ④ + 샤워</strong> (성인 5 · 아이 2 · 씻고 탑승!)<br>
+              <span class="tbadge free" style="margin-top:4px;">마사지샵 무료 픽업 사전 확인</span>
+            </div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">20:30~20:50</span>
+            <div class="mini-tl-txt">
+              <strong>다낭공항 T2 이동 &amp; 수하물 수속</strong><br>
+              <span class="tbadge van" style="margin-top:4px;">16인승 공항 샌딩 ★필수 · 약 2.5~3.5만 원</span>
+            </div>
+          </div>
+          <div class="mini-tl-row">
+            <span class="mini-tl-time">23:40</span>
+            <div class="mini-tl-txt"><strong>비엣젯 VJ878 출발</strong> → <span class="nw">1/18(월) 06:00</span> 인천공항 T1 도착</div>
+          </div>
+        </div>
+
+        <div class="callout terra" style="margin-top:10px;">
+          <span class="callout-head">마사지샵 예약 &amp; 야간편 체크</span>
+          • 예약 시 <strong>‘성인5 + 아이2 + 캐리어 ○개 · 샤워실 · 16인승 공항 드랍’</strong>을 꼭 확정받으세요.<br>
+          • <strong>VJ878 기내식·생수 미포함:</strong> 보안검색 통과 후 공항 면세구역에서 생수·간식을 구매하고, 목베개·얇은 겉옷·슬리퍼는 기내 가방에 따로 챙기세요.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 09. WEATHER, PLAN B & PACKING ===== -->
+  <section class="sec" id="weather">
+    <div class="sec-head">
+      <div>
+        <div class="sec-kicker">09 · WEATHER &amp; PLAN B</div>
+        <h2 class="sec-title">1월 날씨 · 우천 대책 · 준비물</h2>
+      </div>
+      <span class="sec-tag">초가을 기후</span>
+    </div>
+
+    <!-- Temperature SVG -->
+    <div class="svg-card">
+      <div class="card-title-row" style="margin-bottom:6px;">
+        <span class="card-title" style="font-size:0.88rem;">1월 중순 평균 기온 비교 (°C)</span>
+      </div>
+      <svg viewBox="0 0 380 172" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="서울 바나힐 다낭 1월 평균 기온 비교">
+        <rect width="380" height="172" rx="10" fill="#FAF7F2"/>
+        <!-- Grid lines: map -10..30 => x=106..298 (4.8px per deg) -->
+        <g stroke="#E5DDD0" stroke-width="0.9">
+          <line x1="130" y1="16" x2="130" y2="142"/>
+          <line x1="154" y1="16" x2="154" y2="142" stroke="#B6AC9C" stroke-dasharray="3,2"/>
+          <line x1="178" y1="16" x2="178" y2="142"/>
+          <line x1="202" y1="16" x2="202" y2="142"/>
+          <line x1="226" y1="16" x2="226" y2="142"/>
+          <line x1="250" y1="16" x2="250" y2="142"/>
+          <line x1="274" y1="16" x2="274" y2="142"/>
+        </g>
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif" font-size="7.4" fill="#6B7878" text-anchor="middle">
+          <text x="130" y="156">-5°</text>
+          <text x="154" y="156">0°</text>
+          <text x="178" y="156">5°</text>
+          <text x="202" y="156">10°</text>
+          <text x="226" y="156">15°</text>
+          <text x="250" y="156">20°</text>
+          <text x="274" y="156">25°</text>
+        </g>
+
+        <!-- Row 1: Da Nang 20..25 -> x=250..274 -->
+        <g font-family="Noto Sans KR, Apple SD Gothic Neo, sans-serif">
+          <text x="12" y="37" font-size="8.7" font-weight="800" fill="#1E2828">다낭 · 호이안</text>
+          <text x="12" y="48.5" font-size="6.8" fill="#566565">한국 초가을</text>
+          <rect x="250" y="27" width="24" height="22" rx="6" fill="#237278"/>
+          <text x="245" y="41" text-anchor="end" font-size="8.0" font-weight="800" fill="#237278">20°</text>
+          <text x="279" y="41" text-anchor="start" font-size="8.0" font-weight="800" fill="#237278">25°</text>
+          <rect x="303" y="24" width="69" height="28" rx="6" fill="#E4F1F0" stroke="#9BCAC7" stroke-width="0.8"/>
+          <text x="337.5" y="36" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0F5257">반팔+긴팔</text>
+          <text x="337.5" y="46.5" text-anchor="middle" font-size="6.6" fill="#0F5257">얇은겉옷·우산</text>
+
+          <!-- Row 2: Ba Na Hills 10..17 -> x=202..235.6 -->
+          <text x="12" y="80" font-size="8.7" font-weight="800" fill="#1E2828">바나힐 정상</text>
+          <text x="12" y="91.5" font-size="6.8" fill="#566565">1,487m · 강풍</text>
+          <rect x="202" y="70" width="34" height="22" rx="6" fill="#B85A3A"/>
+          <text x="197" y="84" text-anchor="end" font-size="8.0" font-weight="800" fill="#B85A3A">10°</text>
+          <text x="241" y="84" text-anchor="start" font-size="8.0" font-weight="800" fill="#B85A3A">17°</text>
+          <rect x="303" y="67" width="69" height="28" rx="6" fill="#FBEBE5" stroke="#E6B3A0" stroke-width="0.8"/>
+          <text x="337.5" y="79" text-anchor="middle" font-size="6.8" font-weight="700" fill="#B85A3A">경량 패딩</text>
+          <text x="337.5" y="89.5" text-anchor="middle" font-size="6.6" fill="#B85A3A">플리스·스카프</text>
+
+          <!-- Row 3: Seoul -6..2 -> x=125.2..163.6 -->
+          <text x="12" y="123" font-size="8.7" font-weight="800" fill="#1E2828">서울 (인천)</text>
+          <text x="12" y="134.5" font-size="6.8" fill="#566565">한겨울 출발</text>
+          <rect x="125" y="113" width="39" height="22" rx="6" fill="#3B5266"/>
+          <text x="121" y="127" text-anchor="end" font-size="7.8" font-weight="800" fill="#3B5266">-6°</text>
+          <text x="169" y="127" text-anchor="start" font-size="8.0" font-weight="800" fill="#3B5266">2°</text>
+          <rect x="303" y="110" width="69" height="28" rx="6" fill="#EAF1F8" stroke="#A5C0DC" stroke-width="0.8"/>
+          <text x="337.5" y="122" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2B4F78">두꺼운 외투</text>
+          <text x="337.5" y="132.5" text-anchor="middle" font-size="6.5" fill="#2B4F78">공항보관 권장</text>
+        </g>
+      </svg>
+      <p class="svg-cap">※ 1월은 12월보다 비가 줄어 걷기 좋지만 이슬비·소나기 가능성이 있어 접이식 우산을 꼭 챙기세요.</p>
+    </div>
+
+    <!-- Rain Plan B -->
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">우천(호우) 시 비상 대체 동선</span>
+        <span class="mini-pill">Plan B</span>
+      </div>
+      <div class="planb-list">
+        <div class="planb-row">
+          <div class="planb-tag">DAY 1<br>영응사</div>
+          <div>약한 비면 우산 쓰고 진행 · 호우 시 <strong>참 조각 박물관 → 대형 뷰 카페 → 빈컴플라자</strong> 실내 쇼핑</div>
+        </div>
+        <div class="planb-row warn">
+          <div class="planb-tag">DAY 2<br>오행산</div>
+          <div><strong>호우 시 생략 필수!</strong> 돌바닥이 매우 미끄러움 → 마사지 연장 또는 호이안 실내 쿠킹클래스·카페</div>
+        </div>
+        <div class="planb-row">
+          <div class="planb-tag">DAY 2<br>호이안</div>
+          <div>바구니배(우비 지급·강풍 시 중단) → 투본강변 실내 카페 · 고택 관람 · 아오자이 맞춤 · 여유 식사</div>
+        </div>
+        <div class="planb-row">
+          <div class="planb-tag">DAY 3<br>바나힐</div>
+          <div>1순위: <strong>금 ↔ 토 맞교환</strong> · 양일 폭우/짙은 안개 시 과감히 생략하고 스파·롯데마트·휴식·칠순 만찬 집중</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Packing List -->
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">필수 준비물 (터치해서 체크)</span>
+        <button type="button" class="reset-btn" data-reset="pack">초기화</button>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-bar"><div class="prog-fill" id="packFill"></div></div>
+        <span class="prog-txt" id="packTxt">0 / 10</span>
+      </div>
+      <div class="pack-grid" id="packList">
+        <label class="pack-item"><input type="checkbox" data-key="p1"><span><strong>여권 원본 &amp; 사본</strong> (만료일 6개월 이상 · 부모님 경로 할인용 필수)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p2"><span><strong>환전 현금 &amp; 해외결제 카드</strong> (5만 원권 신권 또는 100달러)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p3"><span><strong>항공권 · 호텔 · 바우처 캡처</strong> (오프라인 확인용)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p4"><span><strong>반팔 + 긴팔 + 얇은 겉옷</strong> (바람막이 · 카디건 레이어드)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p5"><span><strong>경량 패딩 · 플리스 · 스카프</strong> (바나힐 정상 + 인천 입출국 겸용!)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p6"><span><strong>경량 접이식 우산 (또는 우비)</strong> &amp; 아이용 수영복</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p7"><span><strong>미끄럼방지 운동화</strong> (오행산·바나힐) &amp; 편한 샌들/슬리퍼</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p8"><span><strong>어르신 평소 복용약(여유분)</strong> + 지사제·소화제·해열제·멀미약·밴드</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p9"><span><strong>eSIM / 로밍 · 그랩(카드 등록) · 파파고</strong> · 보조배터리 (220V 호환)</span></label>
+        <label class="pack-item"><input type="checkbox" data-key="p10"><span><strong>기내 용품</strong> (목베개 · 얇은 겉옷 · 립밤 · 귀국편 별도 분리)</span></label>
+      </div>
+    </div>
+
+    <!-- Emergency & Health -->
+    <div class="callout terra">
+      <span class="callout-head">건강 수칙 &amp; 원터치 비상 연락처</span>
+      • 출발 전 <strong>9명 전원 여행자보험 가입</strong> (70대 어르신 해외의료실비 한도 확인)<br>
+      • <strong>밀봉 생수만 음용</strong> (민감 시 양치도 생수) · 생굴 등 날것 절대 금지
+      <div class="sos-grid">
+        <a href="tel:+842363566100" class="sos-btn">
+          <span>주다낭 대한민국 총영사관</span>
+          <strong>+84-236-356-6100</strong>
+        </a>
+        <a href="tel:+842363929999" class="sos-btn">
+          <span>노보텔 다낭 프론트</span>
+          <strong>+84-236-392-9999</strong>
+        </a>
+        <a href="tel:115" class="sos-btn">
+          <span>베트남 응급 · 구급차</span>
+          <strong>115</strong>
+        </a>
+        <a href="tel:113" class="sos-btn">
+          <span>베트남 경찰 신고</span>
+          <strong>113</strong>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 10. PRE-TRIP CHECKLIST & TBD ===== -->
+  <section class="sec" id="checklist">
+    <div class="sec-head terra">
+      <div>
+        <div class="sec-kicker">10 · ACTION CHECKLIST</div>
+        <h2 class="sec-title">사전 예약 &amp; 확정 대기</h2>
+      </div>
+      <span class="sec-tag terra">D-3주부터</span>
+    </div>
+
+    <div class="card">
+      <div class="card-title-row">
+        <span class="card-title">사전 예약 우선순위</span>
+        <button type="button" class="reset-btn" data-reset="book">초기화</button>
+      </div>
+      <div class="prog-wrap">
+        <div class="prog-bar"><div class="prog-fill" id="bookFill"></div></div>
+        <span class="prog-txt" id="bookTxt">0 / 8</span>
+      </div>
+      <div class="chk-list" id="bookList">
+        <label class="chk-item">
+          <input type="checkbox" data-key="b1">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday urgent">D-3주</span><span class="chk-who">전 객실</span></div>
+            <span class="chk-main">노보텔 레이트 체크인 &amp; 1/13박 확인</span>
+            <span class="chk-sub">1/14 03:00 도착(VN433) 통보 · 분할 예약 인접 객실 요청</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b2">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday urgent">D-3주</span><span class="chk-who">8명</span></div>
+            <span class="chk-main">공항 16인승 픽업 + VIP 패스트트랙</span>
+            <span class="chk-sub">1/14 새벽 03:00 DAD T2 도착 기준 · 캐리어 대수 기재</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b3">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday">D-3주</span><span class="chk-who">8~9명</span></div>
+            <span class="chk-main">16인승 단독 차량 대절 (기사 포함)</span>
+            <span class="chk-sub">1/15(금) 종일 · 1/16(토) 바나힐 왕복 (+선택: 1/14·1/17 오후)</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b4">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday gold">D-2~3주</span><span class="chk-who">9명</span></div>
+            <span class="chk-main">★ 어머니 칠순 만찬 식당 &amp; 케이크</span>
+            <span class="chk-sub">1/16(토) 18:00 · 노보텔 ‘더 스퀘어’ 또는 프라이빗 룸</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b5">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday">D-2주</span><span class="chk-who">9명</span></div>
+            <span class="chk-main">한강 유람선 (용다리 불쇼 회차)</span>
+            <span class="chk-sub">1/16(토) 20:00 전후 출발 회차 확정 · 모바일 바우처</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b6">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday">D-2주</span><span class="chk-who">8/9/7명</span></div>
+            <span class="chk-main">단체 마사지샵 4회 사전 예약</span>
+            <span class="chk-sub">동시 시간대 · 키즈 마사지 · 1/17 샤워실 &amp; 16인승 샌딩 확정</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b7">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday urgent">D-1주</span><span class="chk-who">전원 9명</span></div>
+            <span class="chk-main">항공권 여권정보 이중 확인</span>
+            <span class="chk-sub">항공사 공홈에서 VN433·VJ878 실제 여권번호·영문명 확인</span>
+          </div>
+        </label>
+        <label class="chk-item">
+          <input type="checkbox" data-key="b8">
+          <div class="chk-body">
+            <div class="chk-top"><span class="dday gold">D-1~2일</span><span class="chk-who">9명</span></div>
+            <span class="chk-main">바나힐 모바일 QR 입장권 결제</span>
+            <span class="chk-sub">일기예보 보고 맑은 날 확정 후 즉시 발권 (키·경로 구분)</span>
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <div class="card" style="border:1.5px solid var(--terra);">
+      <div class="card-title-row">
+        <span class="card-title terra">가족 단톡방에서 확정할 6가지</span>
+      </div>
+      <ul class="blist">
+        <li><strong><span class="nw">민정이네</span> 항공편:</strong> 가는편(<span class="nw">1/13 밤</span>) &amp; 오는편(<span class="nw">1/17 16시경</span>) 편명·정확한 시각</li>
+        <li><strong><span class="nw">종빈</span> 항공편 · 객실:</strong> <span class="nw">1/15(금)</span> 새벽 도착 시각 &amp; 객실 형태 (1/14박 · 1/15박 · 합류)</li>
+        <li><strong>여권 번호 업데이트:</strong> 임시(더미) 입력 탑승객 실제 여권번호 반영 여부 (D-7 전)</li>
+        <li><strong>칠순 만찬 메뉴:</strong> 호텔 뷔페 / 고급 베트남식 / 스테이크·씨푸드 / 한식</li>
+        <li><strong>막날 레이트 체크아웃:</strong> <span class="nw">1/17(일)</span> 12시 이후 어르신 휴식용 1객실 연장 여부</li>
+        <li><strong>아이 신장 측정:</strong> 바나힐 티켓용 — 신발 신은 키 <span class="nw">140cm</span> 초과 여부</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-btns">
+      <a href="#top" class="btn-chip">↑ 맨 위로</a>
+      <button type="button" class="btn-chip primary" onclick="window.print()">인쇄 / PDF 저장</button>
+    </div>
+    <p>
+      2027 다낭 가족여행 모바일 가이드 · 작성 기준 2026.12<br>
+      ※ 모든 교통비·입장료는 2026년 참고 시세이며 환율·예약 시점에 따라 달라질 수 있습니다.<br>
+      ※ 체크리스트 기록은 현재 사용 중인 기기 브라우저에 자동 저장됩니다.
+    </p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var STORAGE_PREFIX = 'danang2027_v1_';
+  function save(k, v) { try { localStorage.setItem(STORAGE_PREFIX + k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(STORAGE_PREFIX + k); } catch (e) { return null; } }
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Font size toggle for seniors
+  var fontBtn = document.getElementById('fontToggle');
+  function applyFont(isLg) {
+    document.documentElement.classList.toggle('large-text', isLg);
+    if (fontBtn) fontBtn.textContent = isLg ? '가 기본크기' : '가+ 크게보기';
+  }
+  applyFont(load('largeText') === '1');
+  if (fontBtn) {
+    fontBtn.addEventListener('click', function () {
+      var next = !document.documentElement.classList.contains('large-text');
+      applyFont(next);
+      save('largeText', next ? '1' : '0');
+      showToast(next ? '큰 글씨 모드로 바꿨습니다' : '기본 글씨 크기로 돌아왔습니다');
+    });
+  }
+
+  // Copy Novotel address
+  var copyBtn = document.getElementById('copyAddrBtn');
+  var HOTEL_ADDR = 'Novotel Danang Premier Han River, 36-38 Bach Dang St., Hai Chau, Da Nang';
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(HOTEL_ADDR).then(function () {
+          showToast('노보텔 영문 주소를 복사했습니다');
+        }).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  }
+  function fallbackCopy() {
+    var ta = document.createElement('textarea');
+    ta.value = HOTEL_ADDR;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast('노보텔 영문 주소를 복사했습니다');
+    } catch (e) {
+      showToast('주소를 길게 눌러 복사해 주세요');
+    }
+    document.body.removeChild(ta);
+  }
+
+  // Interactive Transport Cost Plans (exact verified arithmetic)
+  var PLANS = {
+    rec: {
+      lbl: '추천안 · 9명 전체 예상 교통비 합계',
+      val: '34.0 ~ 46.5만 원',
+      pp: '9명 평균 1인 약 3.8 ~ 5.2만 원',
+      desc: '어르신 체력 보호와 비용 균형이 가장 좋은 조합 (1일차 오후 · 2일차 종일 · 3일차 바나힐 대절)',
+      rows: [
+        { day: '입국 · 1/14(목) 새벽', badge: 'van', btxt: '16인승 픽업', desc: '공항 T2 → 노보텔 (8명·심야)', price: '2.5~3.5만', chg: false },
+        { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
+        { day: 'DAY 1 오후 (8명)', badge: 'van', btxt: '16인승 6시간', desc: '영응사 → 씨푸드 → 마사지샵', price: '6.5~10.0만', chg: false },
+        { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
+        { day: 'DAY 2 새벽 (종빈)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
+        { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
+        { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
+        { day: 'DAY 4 낮 (민정이네)', badge: 'solo', btxt: '그랩 4인승×1', desc: '노보텔 → 공항 T2 (2명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 4 낮 (7명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '점심 · 롯데마트 · 저녁 (3구간)', price: '1.5~2.4만', chg: false },
+        { day: 'DAY 4 밤 (7명)', badge: 'van', btxt: '16인승 샌딩', desc: '마사지샵 → 공항 T2 (캐리어 포함)', price: '2.5~3.5만', chg: false }
+      ],
+      total: '34.0 ~ 46.5만 원'
+    },
+    save: {
+      lbl: '절약안 · 추천안 대비 4.0~6.0만 원 절감',
+      val: '30.0 ~ 40.5만 원',
+      pp: '9명 평균 1인 약 3.3 ~ 4.5만 원',
+      desc: '1일차 오후(영응사·씨푸드)도 그랩 7인승 2대로 분승하는 실속 조합 (영응사 하산 시 호출 대기 가능)',
+      rows: [
+        { day: '입국 · 1/14(목) 새벽', badge: 'van', btxt: '16인승 픽업', desc: '공항 T2 → 노보텔 (8명·심야)', price: '2.5~3.5만', chg: false },
+        { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
+        { day: 'DAY 1 오후 (8명) · 변경', badge: 'grab', btxt: '그랩 7인승×2', desc: '영응사·미케비치·마사지샵 분승', price: '2.5~4.0만', chg: true },
+        { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
+        { day: 'DAY 2 새벽 (종빈)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
+        { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
+        { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
+        { day: 'DAY 4 낮 (민정이네)', badge: 'solo', btxt: '그랩 4인승×1', desc: '노보텔 → 공항 T2 (2명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 4 낮 (7명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '점심 · 롯데마트 · 저녁 (3구간)', price: '1.5~2.4만', chg: false },
+        { day: 'DAY 4 밤 (7명)', badge: 'van', btxt: '16인승 샌딩', desc: '마사지샵 → 공항 T2 (캐리어 포함)', price: '2.5~3.5만', chg: false }
+      ],
+      total: '30.0 ~ 40.5만 원'
+    },
+    comf: {
+      lbl: '여유안 · 추천안 대비 +3.0~4.4만 원',
+      val: '37.0 ~ 50.9만 원',
+      pp: '9명 평균 1인 약 4.1 ~ 5.7만 원',
+      desc: '마지막 날 14:30부터 16인승에 캐리어를 다 싣고 쇼핑·저녁·마사지·공항까지 원스톱 이동!',
+      rows: [
+        { day: '입국 · 1/14(목) 새벽', badge: 'van', btxt: '16인승 픽업', desc: '공항 T2 → 노보텔 (8명·심야)', price: '2.5~3.5만', chg: false },
+        { day: 'DAY 1 오전 (8명)', badge: 'grab', btxt: '그랩 7인승×2', desc: '시내·점심·복귀 (3구간)', price: '1.5~2.5만', chg: false },
+        { day: 'DAY 1 오후 (8명)', badge: 'van', btxt: '16인승 6시간', desc: '영응사 → 씨푸드 → 마사지샵', price: '6.5~10.0만', chg: false },
+        { day: 'DAY 1 밤 (8명)', badge: 'free', btxt: '무료 픽드랍', desc: '마사지샵 → 노보텔 복귀', price: '0원', chg: false },
+        { day: 'DAY 2 새벽 (종빈)', badge: 'solo', btxt: '그랩 4인승×1', desc: '공항 T2 → 노보텔 (1명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 2 종일 (9명)', badge: 'van', btxt: '16인승 종일', desc: '오행산·코코넛·호이안 (10~12h)', price: '10.0~12.0만', chg: false },
+        { day: 'DAY 3 주간 (9명)', badge: 'van', btxt: '16인승 왕복', desc: '노보텔 ↔ 바나힐 대기 왕복', price: '8.5~11.0만', chg: false },
+        { day: 'DAY 3 저녁 (9명)', badge: 'free', btxt: '픽드랍·도보', desc: '마사지③ · 노보텔 만찬 · 유람선', price: '0원', chg: false },
+        { day: 'DAY 4 낮 (민정이네)', badge: 'solo', btxt: '그랩 4인승×1', desc: '노보텔 → 공항 T2 (2명)', price: '0.5~0.8만', chg: false },
+        { day: 'DAY 4 점심 (7명) · 변경', badge: 'grab', btxt: '그랩 7인승×2', desc: '노보텔 → 한식당 점심 (1구간)', price: '0.5~0.8만', chg: true },
+        { day: 'DAY 4 오후~밤 (7명) · 변경', badge: 'van', btxt: '16인승 6시간', desc: '14:30 짐 적재 → 마트·저녁·마사지·공항', price: '6.5~9.5만', chg: true }
+      ],
+      total: '37.0 ~ 50.9만 원'
+    }
+  };
+
+  function renderPlan(key) {
+    var p = PLANS[key] || PLANS.rec;
+    document.getElementById('costLbl').textContent = p.lbl;
+    document.getElementById('costVal').textContent = p.val;
+    document.getElementById('costPp').textContent = p.pp;
+    document.getElementById('costDesc').textContent = p.desc;
+    var tbody = document.getElementById('costTbody');
+    var html = '';
+    for (var i = 0; i < p.rows.length; i++) {
+      var r = p.rows[i];
+      html += '<tr' + (r.chg ? ' class="changed"' : '') + '>'
+        + '<td><span class="ct-day">' + r.day + ' <span class="tbadge ' + r.badge + '" style="margin-left:3px;">' + r.btxt + '</span></span>'
+        + '<span class="ct-desc">' + r.desc + '</span></td>'
+        + '<td class="ct-price">' + r.price + '</td>'
+        + '</tr>';
+    }
+    html += '<tr class="total-row"><td>합계 (2026 참고 시세)</td><td class="ct-price">' + p.total + '</td></tr>';
+    tbody.innerHTML = html;
+  }
+
+  var tabs = document.querySelectorAll('.plan-tab');
+  for (var t = 0; t < tabs.length; t++) {
+    tabs[t].addEventListener('click', function () {
+      for (var j = 0; j < tabs.length; j++) {
+        tabs[j].classList.remove('active');
+        tabs[j].setAttribute('aria-selected', 'false');
+      }
+      this.classList.add('active');
+      this.setAttribute('aria-selected', 'true');
+      renderPlan(this.getAttribute('data-plan'));
+    });
+  }
+  renderPlan('rec');
+
+  // Interactive Checklists with localStorage persistence
+  function initChecklist(containerId, fillId, txtId, itemSelector) {
+    var wrap = document.getElementById(containerId);
+    if (!wrap) return;
+    var boxes = wrap.querySelectorAll('input[type="checkbox"]');
+    function update() {
+      var done = 0;
+      for (var i = 0; i < boxes.length; i++) {
+        var box = boxes[i];
+        var parent = box.closest(itemSelector);
+        if (box.checked) {
+          done++;
+          if (parent) parent.classList.add('done');
+        } else {
+          if (parent) parent.classList.remove('done');
+        }
+      }
+      var pct = boxes.length ? Math.round((done / boxes.length) * 100) : 0;
+      var fill = document.getElementById(fillId);
+      var txt = document.getElementById(txtId);
+      if (fill) fill.style.width = pct + '%';
+      if (txt) txt.textContent = done + ' / ' + boxes.length;
+    }
+    for (var i = 0; i < boxes.length; i++) {
+      var k = boxes[i].getAttribute('data-key');
+      if (load(k) === '1') boxes[i].checked = true;
+      boxes[i].addEventListener('change', function () {
+        save(this.getAttribute('data-key'), this.checked ? '1' : '0');
+        update();
+      });
+    }
+    update();
+    return function reset() {
+      for (var i = 0; i < boxes.length; i++) {
+        boxes[i].checked = false;
+        save(boxes[i].getAttribute('data-key'), '0');
+      }
+      update();
+      showToast('체크리스트를 초기화했습니다');
+    };
+  }
+
+  var resetPack = initChecklist('packList', 'packFill', 'packTxt', '.pack-item');
+  var resetBook = initChecklist('bookList', 'bookFill', 'bookTxt', '.chk-item');
+
+  var resetBtns = document.querySelectorAll('.reset-btn');
+  for (var r = 0; r < resetBtns.length; r++) {
+    resetBtns[r].addEventListener('click', function () {
+      var target = this.getAttribute('data-reset');
+      if (target === 'pack' && resetPack) resetPack();
+      if (target === 'book' && resetBook) resetBook();
+    });
+  }
+
+  // Sticky Nav Scroll-Spy
+  var navLinks = document.querySelectorAll('.nav-pill');
+  var navScroll = document.getElementById('navScroll');
+  var sections = [];
+  for (var n = 0; n < navLinks.length; n++) {
+    var id = navLinks[n].getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if (el) sections.push({ id: id, el: el, link: navLinks[n] });
+  }
+  function setActive(id) {
+    for (var i = 0; i < sections.length; i++) {
+      var isAct = sections[i].id === id;
+      sections[i].link.classList.toggle('active', isAct);
+      if (isAct && navScroll) {
+        var lk = sections[i].link;
+        var targetLeft = lk.offsetLeft - (navScroll.clientWidth - lk.clientWidth) / 2;
+        navScroll.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+      }
+    }
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          setActive(entries[i].target.id);
+          break;
+        }
+      }
+    }, { rootMargin: '-20% 0px -68% 0px', threshold: 0 });
+    for (var s = 0; s < sections.length; s++) io.observe(sections[s].el);
+  }
+})();
+</script>
+</body>
+</html>
