@@ -71,7 +71,7 @@ jobs:
           # play/index.md 만 남겨 Jekyll 이 정상 렌더링하게 둔다.
           mkdir -p ../play-static
           if [ -d play ]; then
-            find play -mindepth 1 -maxdepth 1 -type d -exec mv {} ../play-static/ +
+            find play -mindepth 1 -maxdepth 1 -type d -exec mv -t ../play-static/ {} +
           fi
           # 독립 렌더링 정적 페이지(레이아웃·피드 없음)도 Jekyll 을 거치지 않게 빌드 후 합친다.
           mkdir -p ../standalone-static
