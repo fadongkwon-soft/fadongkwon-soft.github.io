@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 permalink: /posts/toss-policy-changes/
 alt_url: /ko/posts/toss-policy-changes/
 image:
-  path: /assets/img/20260909_toss-policy/cover.png
+  path: /assets/img/20260909_toss-policy/cover.jpg
   alt: Calendar of Apps in Toss policy deadlines for September and October 2026
 tags: [apps in toss, mini app, policy update, smart message, in-app ads, business registration, solo developer, dev log]
 ---

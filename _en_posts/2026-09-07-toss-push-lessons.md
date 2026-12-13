@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 permalink: /posts/toss-push-lessons/
 alt_url: /ko/posts/toss-push-lessons/
 image:
-  path: /assets/img/20260907_toss-push/cover.png
+  path: /assets/img/20260907_toss-push/cover.jpg
   alt: Push notification consent sheet illustration
 tags: [apps in toss, push notification, smart message, minigame, solo developer, dev log, typescript]
 ---

@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/audio-latency-ios/
 alt_url: /ko/posts/audio-latency-ios/
 image:
-  path: /assets/img/20260915_audio-latency/cover.png
+  path: /assets/img/20260915_audio-latency/cover.jpg
   alt: Diagram comparing four playback steps at press time against a single prepared playback step
 tags: [web audio, iOS, safari, performance, debugging, dev log]
 ---

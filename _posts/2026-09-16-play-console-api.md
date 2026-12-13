@@ -5,7 +5,7 @@ date: 2026-09-16 20:00:00 +0900
 categories: [Devlog, Automation]
 tags: [Play Store, API, 안드로이드, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260916_play-api/cover.png
+  path: /assets/img/20260916_play-api/cover.jpg
 alt_url: /posts/play-console-api/
 ---
 

@@ -5,7 +5,7 @@ date: 2026-09-12 11:00:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 푸시알림, 스마트메시지, 미니게임, 1인개발자, 개발일지, TypeScript]
 image:
-  path: /assets/img/20260912_push-consent/cover.png
+  path: /assets/img/20260912_push-consent/cover.jpg
 alt_url: /posts/push-consent-root-cause/
 ---
 

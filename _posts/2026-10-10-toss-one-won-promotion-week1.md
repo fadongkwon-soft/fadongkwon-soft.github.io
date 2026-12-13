@@ -7,7 +7,7 @@ tags: [앱인토스, 토스포인트, 프로모션, 광고수익, 미니앱, 1�
 pin: false
 alt_url: /posts/toss-one-won-promotion-week1/
 image:
-  path: /assets/img/20261010_toss-one-won-promotion-week1/cover.png
+  path: /assets/img/20261010_toss-one-won-promotion-week1/cover.jpg
 ---
 
 일주일 전 [토스 혜택 탭에 1원 프로모션을 걸었습니다](/ko/posts/toss-one-won-promotion/). 그 글 끝에 7일째인 10월 10일에 세 가지를 보겠다고 적었습니다. **1원당 광고 수익, 다시 오는가, 후기**입니다. 오늘이 그날이라 숫자를 꺼내 봤습니다.

@@ -5,7 +5,7 @@ date: 2026-09-10 01:06:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 인앱광고, 미니앱, 수익화, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260910_missing-placements/cover.png
+  path: /assets/img/20260910_missing-placements/cover.jpg
 alt_url: /posts/toss-ads-missing-placements/
 ---
 

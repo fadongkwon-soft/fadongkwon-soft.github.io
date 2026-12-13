@@ -5,7 +5,7 @@ date: 2026-09-10 23:28:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [앱인토스, 웹뷰, 음성인식, 한글몬스터, 안드로이드, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260910_toss-mic/cover.png
+  path: /assets/img/20260910_toss-mic/cover.jpg
 alt_url: /posts/toss-webview-microphone/
 ---
 

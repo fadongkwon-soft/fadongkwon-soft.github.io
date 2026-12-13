@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/edge-to-edge-scroll/
 alt_url: /ko/posts/edge-to-edge-scroll/
 image:
-  path: /assets/img/20260915_edge-to-edge/cover.png
+  path: /assets/img/20260915_edge-to-edge/cover.jpg
   alt: Diagram of safe-area insets being counted twice in a 100dvh layout
 tags: [android, webview, css, apps in toss, minigame, dev log]
 ---

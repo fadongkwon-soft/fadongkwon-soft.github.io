@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/screen-transition-traps/
 alt_url: /ko/posts/screen-transition-traps/
 image:
-  path: /assets/img/20260918_transition-traps/cover.png
+  path: /assets/img/20260918_transition-traps/cover.jpg
   alt: Diagram of a screen transition with a mis-measured canvas and a leftover click event
 tags: [javascript, canvas, pointer events, debugging, minigame, dev log]
 ---

@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/site-url-scheme/
 alt_url: /ko/posts/site-url-scheme/
 image:
-  path: /assets/img/20260913_url-scheme/cover.png
+  path: /assets/img/20260913_url-scheme/cover.jpg
   alt: A URL scheme where only the home page follows the opposite rule
 tags: [jekyll, i18n, seo, github pages, dev log]
 ---

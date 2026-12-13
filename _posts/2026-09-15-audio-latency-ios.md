@@ -5,7 +5,7 @@ date: 2026-09-15 22:30:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [웹오디오, iOS, 사파리, 성능, 디버깅, 개발일지]
 image:
-  path: /assets/img/20260915_audio-latency/cover.png
+  path: /assets/img/20260915_audio-latency/cover.jpg
 alt_url: /posts/audio-latency-ios/
 ---
 

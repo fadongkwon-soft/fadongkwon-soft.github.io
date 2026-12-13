@@ -5,7 +5,7 @@ date: 2026-09-16 01:33:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [토스, 앱인토스, 리더보드, 미니게임, UI, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260916_leaderboard-record-tabs/cover.png
+  path: /assets/img/20260916_leaderboard-record-tabs/cover.jpg
 alt_url: /posts/leaderboard-record-tabs/
 ---
 

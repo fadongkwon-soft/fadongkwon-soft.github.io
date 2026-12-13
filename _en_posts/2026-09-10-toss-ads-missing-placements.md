@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/toss-ads-missing-placements/
 alt_url: /ko/posts/toss-ads-missing-placements/
 image:
-  path: /assets/img/20260910_missing-placements/cover.png
+  path: /assets/img/20260910_missing-placements/cover.jpg
   alt: An empty ad slot where a banner should be
 tags: [apps in toss, in-app ads, mini app, monetization, solo developer, dev log]
 ---

@@ -5,7 +5,7 @@ date: 2026-09-18 20:00:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [자바스크립트, 캔버스, 포인터이벤트, 디버깅, 미니게임, 개발일지]
 image:
-  path: /assets/img/20260918_transition-traps/cover.png
+  path: /assets/img/20260918_transition-traps/cover.jpg
 alt_url: /posts/screen-transition-traps/
 ---
 

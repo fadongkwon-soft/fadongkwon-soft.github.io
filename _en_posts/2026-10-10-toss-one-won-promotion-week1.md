@@ -2,7 +2,7 @@
 title: Toss 1-Won Promotion, Week One — 2,099 Won Spent, and Ad Revenue per Won Was All Over the Place
 description: Day seven of my 1-won promotion on the Toss rewards tab. From October 1 to 8, 25 apps paid out 1 won 2,099 times. Extra ad revenue per won paid was about 10 overall, 4 without one outlier app, and a median of 2.3 per app. Nearly everyone was a first-time user, and no reviews complained about points
 image:
-  path: /assets/img/20261010_toss-one-won-promotion-week1/cover.png
+  path: /assets/img/20261010_toss-one-won-promotion-week1/cover.jpg
   alt: Toss 1-won promotion week one, 2,099 won across 25 apps
 date: 2026-10-10 09:00:00 +0900
 categories: [Devlog, Platform]

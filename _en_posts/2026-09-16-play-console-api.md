@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 permalink: /posts/play-console-api/
 alt_url: /ko/posts/play-console-api/
 image:
-  path: /assets/img/20260916_play-api/cover.png
+  path: /assets/img/20260916_play-api/cover.jpg
   alt: Console clicking replaced by a single API call
 tags: [play store, api, android, solo developer, dev log]
 ---

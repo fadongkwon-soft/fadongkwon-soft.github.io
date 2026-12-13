@@ -5,7 +5,7 @@ date: 2026-09-13 20:00:00 +0900
 categories: [Devlog, Troubleshooting]
 tags: [Jekyll, i18n, SEO, GitHub Pages, 개발일지]
 image:
-  path: /assets/img/20260913_url-scheme/cover.png
+  path: /assets/img/20260913_url-scheme/cover.jpg
 alt_url: /posts/site-url-scheme/
 ---
 

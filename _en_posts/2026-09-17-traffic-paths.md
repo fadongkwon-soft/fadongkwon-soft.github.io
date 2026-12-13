@@ -6,7 +6,7 @@ categories: [Devlog, Retrospective]
 permalink: /posts/traffic-paths/
 alt_url: /ko/posts/traffic-paths/
 image:
-  path: /assets/img/20260917_traffic-paths/cover.png
+  path: /assets/img/20260917_traffic-paths/cover.jpg
   alt: Store links missing across Instagram and YouTube
 tags: [youtube, instagram, marketing, solo developer, dev log]
 ---

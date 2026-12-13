@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/toss-webview-microphone/
 alt_url: /ko/posts/toss-webview-microphone/
 image:
-  path: /assets/img/20260910_toss-mic/cover.png
+  path: /assets/img/20260910_toss-mic/cover.jpg
   alt: A microphone permission prompt inside a WebView
 tags: [apps in toss, webview, speech recognition, hangul monsters, android, solo developer, dev log]
 ---

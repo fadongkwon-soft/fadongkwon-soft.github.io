@@ -6,7 +6,7 @@ categories: [Devlog, Platform]
 permalink: /posts/toss-ad-revenue-first-month/
 alt_url: /ko/posts/toss-ad-revenue-first-month/
 image:
-  path: /assets/img/20260912_toss-revenue/cover.png
+  path: /assets/img/20260912_toss-revenue/cover.jpg
   alt: Ad revenue chart for 14 mini apps over four weeks
 tags: [apps in toss, in-app ads, revenue report, mini app, ecpm, solo developer, dev log]
 ---

@@ -5,7 +5,7 @@ date: 2026-09-17 01:30:00 +0900
 categories: [Devlog, Retrospective]
 tags: [유튜브, 인스타그램, 마케팅, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260917_traffic-paths/cover.png
+  path: /assets/img/20260917_traffic-paths/cover.jpg
 alt_url: /posts/traffic-paths/
 ---
 

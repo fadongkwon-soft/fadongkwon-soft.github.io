@@ -5,7 +5,7 @@ date: 2026-09-09 22:40:00 +0900
 categories: [Devlog, Platform]
 tags: [앱인토스, 미니앱, 정책변화, 스마트발송, 인앱광고, 사업자등록, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260909_toss-policy/cover.png
+  path: /assets/img/20260909_toss-policy/cover.jpg
 alt_url: /posts/toss-policy-changes/
 ---
 

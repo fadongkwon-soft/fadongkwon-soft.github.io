@@ -5,7 +5,7 @@ date: 2026-09-12 20:00:00 +0900
 categories: [Devlog, Platform]
 tags: [앱인토스, 인앱광고, 수익공개, 미니앱, eCPM, 1인개발자, 개발일지]
 image:
-  path: /assets/img/20260912_toss-revenue/cover.png
+  path: /assets/img/20260912_toss-revenue/cover.jpg
 alt_url: /posts/toss-ad-revenue-first-month/
 ---
 

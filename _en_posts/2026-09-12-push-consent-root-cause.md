@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/push-consent-root-cause/
 alt_url: /ko/posts/push-consent-root-cause/
 image:
-  path: /assets/img/20260912_push-consent/cover.png
+  path: /assets/img/20260912_push-consent/cover.jpg
   alt: Group code and template code mismatch illustration
 tags: [apps in toss, push notification, smart message, minigame, solo developer, dev log, typescript]
 ---
