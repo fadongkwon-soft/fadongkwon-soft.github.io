@@ -2,7 +2,7 @@
 title: The First Outside Library in My Monorepo, the planck Physics Engine — Decisions Made Building Castle Topple
 description: "After building 40-plus minigames with no outside runtime libraries, Castle Topple is the first to bring one in: the planck physics engine, a Box2D port. This covers the five things I measured in Node before adopting it, a physics module kept apart from the screen, breaking blocks by accumulated impact, the rule of never changing the world inside callbacks, and a seven-story tower that kept wobbling on its own"
 image:
-  path: /assets/img/20261021_castle-topple-planck/cover.png
+  path: /assets/img/20261021_castle-topple-planck/cover.jpg
   alt: Castle Topple and the planck physics engine
 date: 2026-10-21 09:00:00 +0900
 categories: [Devlog, Troubleshooting]

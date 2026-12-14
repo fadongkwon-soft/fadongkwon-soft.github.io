@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/invalid-traffic-suspension/
 alt_url: /ko/posts/invalid-traffic-suspension/
 image:
-  path: /assets/img/20260924_invalid-traffic/cover.png
+  path: /assets/img/20260924_invalid-traffic/cover.jpg
   alt: Illustration of a development phone generating invalid ad traffic
 tags: [admob, invalid traffic, ad policy, android, solo developer, dev log]
 ---

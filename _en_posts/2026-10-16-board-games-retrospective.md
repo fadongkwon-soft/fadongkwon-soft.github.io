@@ -2,7 +2,7 @@
 title: Nine Board Games on One Engine — Looking Back on the Eight Days to the October 9 Launch
 description: Reversi, Four in a Row, Gonu, Checkers, Dots and Boxes, Mancala, Sea Battle, Yut Nori and Janggi — I built nine board games on a single shared engine and launched them on Toss on October 9. This covers an AI that gets its difficulty from mistakes, the decision on Janggi's bikjang rule, redoing the home screen options twice in one day, the top inset on Toss game screens, names chosen to avoid trademarks, and the day Yut Nori was registered with a typo
 image:
-  path: /assets/img/20261016_board-games-retrospective/cover.png
+  path: /assets/img/20261016_board-games-retrospective/cover.jpg
   alt: Nine board games on one engine, eight days to launch
 date: 2026-10-16 09:00:00 +0900
 categories: [Devlog, Retrospective]

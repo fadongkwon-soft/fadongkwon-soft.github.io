@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/adsense-low-value-content/
 alt_url: /ko/posts/adsense-low-value-content/
 image:
-  path: /assets/img/20261009_adsense-low-value-content/cover.png
+  path: /assets/img/20261009_adsense-low-value-content/cover.jpg
   alt: 603 of 954 sitemap URLs were empty pages
 tags: [solo developer, dev log]
 ---

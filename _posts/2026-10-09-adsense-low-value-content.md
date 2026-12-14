@@ -7,7 +7,7 @@ tags: [애드센스, 블로그, 지킬, 깃허브페이지, 사이트맵, 서치
 pin: false
 alt_url: /posts/adsense-low-value-content/
 image:
-  path: /assets/img/20261009_adsense-low-value-content/cover.png
+  path: /assets/img/20261009_adsense-low-value-content/cover.jpg
 ---
 
 > **10월 25일 덧붙임** — 10월 12일에 다시 요청한 결과도 거절이었습니다. 이번 메일에는 사유조차 없었습니다. 그 사이 바뀐 것과 남은 원인 후보, 그리고 재심사 루프를 멈추기로 한 이유는 [다음 글](/ko/posts/adsense-rejected-again/)에 적었습니다.

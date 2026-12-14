@@ -7,7 +7,7 @@ tags: [앱인토스, 미니앱, 검수, 출시, 1인개발자, 개발일지]
 pin: false
 alt_url: /posts/toss-first-review-combined/
 image:
-  path: /assets/img/20261012_toss-first-review-combined/cover.png
+  path: /assets/img/20261012_toss-first-review-combined/cover.jpg
 ---
 
 앱인토스 콘솔에 10월 1일자로 공지가 하나 올라왔습니다. 제목은 **"앱 정보·번들 검수를 한 번에 받을 수 있어요"**입니다. 미니앱을 처음 등록할 때 앱 정보와 번들을 따로 검수받던 것을 하나로 합쳤다는 내용입니다.

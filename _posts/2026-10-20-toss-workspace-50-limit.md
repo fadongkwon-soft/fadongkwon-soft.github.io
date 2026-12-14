@@ -7,7 +7,7 @@ tags: [앱인토스, 토스, 미니앱, 1인개발자, 개발일지]
 pin: false
 alt_url: /posts/toss-workspace-50-limit/
 image:
-  path: /assets/img/20261020_toss-workspace-50-limit/cover.png
+  path: /assets/img/20261020_toss-workspace-50-limit/cover.jpg
 ---
 
 8월에 앱인토스에 첫 미니앱을 낸 뒤로 두 달 동안 계속 앱을 늘려 왔습니다. 미니게임, 운세, 퀴즈, 로또 변형, 그리고 이번 달의 레트로 5종과 보드게임 9종까지요.

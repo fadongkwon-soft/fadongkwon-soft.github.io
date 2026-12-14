@@ -2,7 +2,7 @@
 title: An Apps in Toss Workspace Holds Only 50 Mini Apps — Getting Stuck at Number 51
 description: On October 10, creating Quick Go brought my Apps in Toss workspace to 50 mini apps, and the next one was blocked with "a workspace can have at most 50 mini apps." A second workspace under the same business had its settlement registration rejected, and there is currently no way to delete apps. Here is how I plan to release new games with 50 as the hard maximum, and how it lines up with the October 22 exposure policy
 image:
-  path: /assets/img/20261020_toss-workspace-50-limit/cover.png
+  path: /assets/img/20261020_toss-workspace-50-limit/cover.jpg
   alt: Apps in Toss workspace limit of 50 mini apps
 date: 2026-10-20 09:00:00 +0900
 categories: [Devlog, Platform]

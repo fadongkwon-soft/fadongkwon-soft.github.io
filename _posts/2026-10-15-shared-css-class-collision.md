@@ -7,7 +7,7 @@ tags: [CSS, 모노레포, 웹게임, 두더지잡기, 가위바위보, 1인개�
 pin: false
 alt_url: /posts/shared-css-class-collision/
 image:
-  path: /assets/img/20261015_shared-css-class-collision/cover.png
+  path: /assets/img/20261015_shared-css-class-collision/cover.jpg
 ---
 
 10월 2일, 사용자 제보가 하나 들어왔습니다. [두더지 잡기](/ko/posts/whack-a-mole/)에서 게임 도중 뒤로 가기를 누르면 "나가시겠어요?" 창이 뜨는데, **버튼 두 개가 왼쪽으로 쏠려 있다**는 내용이었습니다. 다음 날에는 [가위바위보](/ko/posts/rock-paper-scissors/)에서 같은 창이 **화면 가운데로 끌려와 아래가 잘려 보이는** 걸 찾았습니다.

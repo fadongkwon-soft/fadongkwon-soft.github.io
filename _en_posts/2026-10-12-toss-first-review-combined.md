@@ -2,7 +2,7 @@
 title: First Apps in Toss Registration in One Pass — Submitting 14 Games with Combined App Info and Bundle Review
 description: Since October 1, a new Apps in Toss mini app can have its app info and its bundle reviewed together on first registration. I submitted 14 games this way on the night of October 7. The bundles were approved within seconds, two subtitles were rejected, and all 14 went live on October 9. Here is what changed and where I got stuck
 image:
-  path: /assets/img/20261012_toss-first-review-combined/cover.png
+  path: /assets/img/20261012_toss-first-review-combined/cover.jpg
   alt: First Apps in Toss registration, 14 games in one combined review
 date: 2026-10-12 09:00:00 +0900
 categories: [Devlog, Platform]

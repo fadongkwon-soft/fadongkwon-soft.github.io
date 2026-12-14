@@ -2,7 +2,7 @@
 title: Five Games That Need No Words — Looking Back on the Retro Five Launch
 description: Block Fill, Merge Pop, Make Ten, Bubble Pop and Box Push — five games with almost no text to translate, launched on Toss on October 9. This covers the rule of never using original titles, why Merge became three modes instead of three apps, the generator I built for Box Push's 101 levels, the ad and layout changes that came from testing on a real phone, and a store review blocked by a privacy policy URL
 image:
-  path: /assets/img/20261017_retro-games-retrospective/cover.png
+  path: /assets/img/20261017_retro-games-retrospective/cover.jpg
   alt: Retro five launch retrospective, five games that need no words
 date: 2026-10-17 09:00:00 +0900
 categories: [Devlog, Retrospective]

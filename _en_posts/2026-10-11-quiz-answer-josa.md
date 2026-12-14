@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/quiz-answer-josa/
 alt_url: /ko/posts/quiz-answer-josa/
 image:
-  path: /assets/img/20261011_quiz-answer-josa/cover.png
+  path: /assets/img/20261011_quiz-answer-josa/cover.jpg
   alt: a Korean particle error in 310 of 700 quiz answers
 tags: [css, solo developer, dev log]
 ---

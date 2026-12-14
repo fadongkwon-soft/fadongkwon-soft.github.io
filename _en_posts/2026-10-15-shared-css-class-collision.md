@@ -6,7 +6,7 @@ categories: [Devlog, Troubleshooting]
 permalink: /posts/shared-css-class-collision/
 alt_url: /ko/posts/shared-css-class-collision/
 image:
-  path: /assets/img/20261015_shared-css-class-collision/cover.png
+  path: /assets/img/20261015_shared-css-class-collision/cover.jpg
   alt: one shared .sheet class name broke two games
 tags: [css, solo developer, dev log]
 ---

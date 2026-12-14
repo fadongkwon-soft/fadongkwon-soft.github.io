@@ -7,7 +7,7 @@ tags: [미니게임, 앱인토스, 구글플레이, 퍼즐게임, 1인개발자,
 pin: false
 alt_url: /posts/retro-games-retrospective/
 image:
-  path: /assets/img/20261017_retro-games-retrospective/cover.png
+  path: /assets/img/20261017_retro-games-retrospective/cover.jpg
 ---
 
 10월 9일, [보드게임 9개](/ko/posts/board-games-retrospective/)와 같은 날 게임 5개를 더 토스에 출시했습니다. [블록 채우기](/ko/posts/block-fill/), [머지 팝](/ko/posts/merge-pop/), [10 만들기](/ko/posts/make-ten/), [버블 팝](/ko/posts/bubble-pop/), [상자 밀기](/ko/posts/box-push/)입니다. 구글 플레이에는 10월 7일에 모두 승인됐습니다.

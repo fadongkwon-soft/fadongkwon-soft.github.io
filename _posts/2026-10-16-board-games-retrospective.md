@@ -7,7 +7,7 @@ tags: [보드게임, 미니게임, 앱인토스, 구글플레이, 1인개발자,
 pin: false
 alt_url: /posts/board-games-retrospective/
 image:
-  path: /assets/img/20261016_board-games-retrospective/cover.png
+  path: /assets/img/20261016_board-games-retrospective/cover.jpg
 ---
 
 10월 9일에 보드게임 9개를 토스에 출시했습니다. [리버시](/ko/posts/reversi/), [사목](/ko/posts/four-in-a-row/), [고누](/ko/posts/gonu/), [체커](/ko/posts/checkers/), [점 잇기](/ko/posts/dots-boxes/), [만칼라](/ko/posts/mancala/), [해전](/ko/posts/sea-battle/), [윷놀이](/ko/posts/yut-nori/), [장기](/ko/posts/janggi/)입니다. 구글 플레이에는 그보다 이틀 앞선 10월 7일에 모두 승인됐습니다.

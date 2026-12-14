@@ -7,7 +7,7 @@ tags: [반응속도, 미니게임, 앱인토스, 구글플레이, 1인개발자,
 pin: false
 alt_url: /posts/reaction-modes-retrospective/
 image:
-  path: /assets/img/20261015_reaction-modes-retrospective/cover.png
+  path: /assets/img/20261015_reaction-modes-retrospective/cover.jpg
 ---
 
 [반응속도 챌린지](/ko/posts/reaction/)는 지금 우리 미니게임 가운데 토스와 구글 플레이를 통틀어 가장 많이 쓰이고, 가장 효자 노릇을 하는 앱입니다. 초록으로 바뀌는 순간 누르는 단순한 게임이라 오히려 다들 한 번씩 더 해 봅니다.

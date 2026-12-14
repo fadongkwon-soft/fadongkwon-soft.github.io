@@ -7,7 +7,7 @@ tags: [구글플레이, 리더보드, 플레이게임즈, 미니게임, 안드�
 pin: false
 alt_url: /posts/play-games-leaderboards/
 image:
-  path: /assets/img/20261014_play-games-leaderboards/cover.png
+  path: /assets/img/20261014_play-games-leaderboards/cover.jpg
 ---
 
 한 달 전 미니게임에 [기록탭을 붙였습니다](/ko/posts/leaderboard-record-tabs/). 일간·주간·월간·명예의 전당은 앱 안에 남기고, 남과 비교하는 전체 랭킹은 토스 게임센터에 맡기는 구조였습니다.

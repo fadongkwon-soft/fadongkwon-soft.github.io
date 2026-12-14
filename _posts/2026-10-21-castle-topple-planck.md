@@ -7,7 +7,7 @@ tags: [물리엔진, 미니게임, 구글플레이, TypeScript, 1인개발자, �
 pin: false
 alt_url: /posts/castle-topple-planck/
 image:
-  path: /assets/img/20261021_castle-topple-planck/cover.png
+  path: /assets/img/20261021_castle-topple-planck/cover.jpg
 ---
 
 > **2026-11-10 업데이트**: 1.2.0에서 새 모드 3D 공성전이 생겼습니다. 자세한 이야기는 [파괴왕 공성전 3D 공성전 모드](/ko/posts/castle-topple-3d/)에 적었습니다.

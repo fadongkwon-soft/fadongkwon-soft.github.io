@@ -2,7 +2,7 @@
 title: I Added Google Play Games Leaderboards to 22 Games, Then Removed 20 — One Place in Code, Blocked by the Cloud Project Limit
 description: I started adding Google Play Games leaderboards to the Play versions of 25 minigames that use the Toss game center ranking, and got through setup and updates for 22. Game code stays untouched; one shared module does the switching, and the console took nine steps per app. Then Cloud projects capped out at 25 per account and three quota requests were all declined. In the end I kept the 2 games with real users and removed 20. Here is how that went
 image:
-  path: /assets/img/20261014_play-games-leaderboards/cover.png
+  path: /assets/img/20261014_play-games-leaderboards/cover.jpg
   alt: Google Play Games leaderboards for 25 minigames, progress as of October 10
 date: 2026-10-14 09:00:00 +0900
 categories: [Devlog, Platform]

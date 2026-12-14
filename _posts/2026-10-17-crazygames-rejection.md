@@ -7,7 +7,7 @@ tags: [웹게임, 포털, 미니게임, 1인개발자, 개발일지]
 pin: false
 alt_url: /posts/crazygames-rejection/
 image:
-  path: /assets/img/20261017_crazygames-rejection/cover.png
+  path: /assets/img/20261017_crazygames-rejection/cover.jpg
 ---
 
 지금까지 만든 미니게임은 토스와 구글 플레이에 냈습니다. 그런데 플레이는 혼자 올려서는 사람이 잘 오지 않습니다. 앱이 있어도 찾아오는 길이 없으면 아무도 모릅니다. 그래서 다음 유통 경로로 **웹 게임 포털**을 골랐습니다. 첫 번째가 CrazyGames였습니다.

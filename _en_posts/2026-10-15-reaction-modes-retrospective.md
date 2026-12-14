@@ -2,7 +2,7 @@
 title: More Modes, Not More Apps — Looking Back on Reaction Challenge's Eight Modes
 description: I added seven modes and a daily challenge to Reaction Challenge, our most-played mini game, and shipped it on Toss in a single day. This covers why I chose modes over new apps, the structure that runs every mode for 1–4 players at once, the screen bugs that only showed up on a real phone, and how Target and Press & Hold were tuned
 image:
-  path: /assets/img/20261015_reaction-modes-retrospective/cover.png
+  path: /assets/img/20261015_reaction-modes-retrospective/cover.jpg
   alt: Reaction Challenge, one app grown to eight challenge modes
 date: 2026-10-15 00:35:00 +0900
 categories: [Devlog, Retrospective]
