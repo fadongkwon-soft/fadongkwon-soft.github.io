@@ -2,7 +2,7 @@
 title: How I Built 14 Games at Once from AI-Written Briefs — Mixing Two Genres and Splitting the Work Across Agents with Two Briefs
 description: In one evening I took fourteen two-genre mashups to a prototype and a release shell. Here is the rule against using original names and art, why the prototype brief and the shell brief are separate, where the orchestrator and the parallel agents drew their boundaries, why the 10-minute device gate became an automated gate, how the English names were redone after searching, and what did not go well
 image:
-  path: /assets/img/20261110_fourteen-games-from-ai-briefs/cover.png
+  path: /assets/img/20261110_fourteen-games-from-ai-briefs/cover.jpg
   alt: Building fourteen games at once from AI-written briefs
 date: 2026-11-10 23:14:00 +0900
 categories: [Devlog, Automation]

@@ -6,7 +6,7 @@ categories: [Devlog, Automation]
 tags: [AI에이전트, 미니게임, 허브앱, 앱인토스, 기획서, 1인개발자, 개발일지]
 pin: false
 image:
-  path: /assets/img/20261110_fourteen-games-from-ai-briefs/cover.png
+  path: /assets/img/20261110_fourteen-games-from-ai-briefs/cover.jpg
 alt_url: /posts/fourteen-games-from-ai-briefs/
 ---
 

@@ -2,7 +2,7 @@
 title: The Toss "Ad Notice" Rejection — Toasts and Notices Both Failed, and Only One Layout Passed
 description: Three of my apps were rejected at once in Apps in Toss review for "ads appear at a moment users can't anticipate." Toasts and always-on notices failed twice, and the only difference between the approved app and the rejected ones was where the notice sat. This covers applying that layout to 33 ad-supported apps in one review round, a tarot app whose identical code bounced between approval and rejection, and a single notice line that created a screen-sized gap
 image:
-  path: /assets/img/20261018_toss-ad-notice-rejection/cover.png
+  path: /assets/img/20261018_toss-ad-notice-rejection/cover.jpg
   alt: Toss ad notice rejection, the one layout that passed
 date: 2026-10-18 09:00:00 +0900
 categories: [Devlog, Troubleshooting]

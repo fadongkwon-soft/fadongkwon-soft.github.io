@@ -7,7 +7,7 @@ tags: [앱인토스, 토스, 광고, 검수, 미니앱, 1인개발자, 개발일
 pin: false
 alt_url: /posts/toss-ad-notice-rejection/
 image:
-  path: /assets/img/20261018_toss-ad-notice-rejection/cover.png
+  path: /assets/img/20261018_toss-ad-notice-rejection/cover.jpg
 ---
 
 9월 21~22일, 앱인토스 검수에서 세 앱이 같은 사유로 반려됐습니다. 내 이름 로또, 병 돌리기, 타로 운세입니다. 반려 항목은 하나뿐이었습니다.
