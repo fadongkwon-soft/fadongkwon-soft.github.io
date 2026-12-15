@@ -23,6 +23,7 @@
   {% assign play_url = '/play/' %}
   {% assign games_url = '/games/' %}
   {% assign apps_url = '/apps/' %}
+  {% assign shorts_url = '/shorts/' %}
   {% assign archives_url = '/archives/' %}
   {% assign categories_url = '/categories/' %}
   {% assign tags_url = '/tags/' %}
@@ -34,6 +35,7 @@
   {% assign play_url = '/ko/play/' %}
   {% assign games_url = '/ko/games/' %}
   {% assign apps_url = '/ko/apps/' %}
+  {% assign shorts_url = '/ko/shorts/' %}
   {% assign archives_url = '/ko/archives/' %}
   {% assign categories_url = '/ko/categories/' %}
   {% assign tags_url = '/ko/tags/' %}
@@ -113,6 +115,12 @@
         <a href="{{ apps_url | relative_url }}" class="nav-link">
           <i class="fa-fw fas fa-mobile-screen"></i>
           <span>APPS</span>
+        </a>
+      </li>
+      <li class="nav-item{% if page.url == shorts_url %}{{ " active" }}{% endif %}">
+        <a href="{{ shorts_url | relative_url }}" class="nav-link">
+          <i class="fa-fw fas fa-fish"></i>
+          <span>SHORTS</span>
         </a>
       </li>
       {%- comment -%}
