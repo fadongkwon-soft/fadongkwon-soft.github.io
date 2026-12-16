@@ -13,10 +13,10 @@ alt_url: /play/
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
-    <span class="play-count">120개</span>
+    <span class="play-count">121개</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체<span>120</span></button>
+  <button type="button" class="play-tab active" data-topic="all">전체<span>121</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
   <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
@@ -29,7 +29,7 @@ alt_url: /play/
   <button type="button" class="play-tab" data-topic="quiz">퀴즈<span>5</span></button>
   <button type="button" class="play-tab" data-topic="monsters">몬스터즈<span>4</span></button>
   <button type="button" class="play-tab" data-topic="siege">공성전<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="health">건강<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="health">건강<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">주말·지도<span>4</span></button>
 </div>
 </div>
@@ -1277,15 +1277,15 @@ alt_url: /play/
     <p class="play-desc">철퇴를 휘둘러 성을 무너뜨리는 물리 게임</p>
     <a class="play-btn" href="/play/wrecking-siege/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card is-hub" data-topic="health" data-q="hub-health 파동권 건강생활 health life 홈트·스트레칭·칼로리 생활 도구 3종을 한 앱에 건강">
+  <div class="play-card is-hub" data-topic="health" data-q="hub-health 파동권 건강생활 health life 홈트·스트레칭·칼로리·아이 성장 도구 4종을 한 앱에 건강">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-health/" target="_blank" rel="noopener"><img src="/app-icons/hub-health.png" alt="파동권 건강생활"></a>
       <div class="play-title-wrap">
         <b>파동권 건강생활</b>
-        <span class="play-badge badge-hub">건강 허브 · 3종</span>
+        <span class="play-badge badge-hub">건강 허브 · 4종</span>
       </div>
     </div>
-    <p class="play-desc">홈트·스트레칭·칼로리 생활 도구 3종을 한 앱에</p>
+    <p class="play-desc">홈트·스트레칭·칼로리·아이 성장 도구 4종을 한 앱에</p>
     <a class="play-btn" href="/play/hub-health/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="health" data-q="exercise-count 홈트 카운터 rep counter voice 횟수·세트·휴식을 목소리로 세어 주는 홈트 건강">

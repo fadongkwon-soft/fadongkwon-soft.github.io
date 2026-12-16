@@ -15,10 +15,10 @@ Mini games and learning games you can try right here, no install needed. They wo
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="Search games or tools..." aria-label="Search games or tools..."></div>
-    <span class="play-count">120 apps</span>
+    <span class="play-count">121 apps</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">All<span>120</span></button>
+  <button type="button" class="play-tab active" data-topic="all">All<span>121</span></button>
   <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
   <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
@@ -31,7 +31,7 @@ Mini games and learning games you can try right here, no install needed. They wo
   <button type="button" class="play-tab" data-topic="quiz">Quiz<span>5</span></button>
   <button type="button" class="play-tab" data-topic="monsters">Monsters<span>4</span></button>
   <button type="button" class="play-tab" data-topic="siege">Siege<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="health">Health<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="health">Health<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">Weekend<span>4</span></button>
 </div>
 </div>
@@ -1279,15 +1279,15 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Swing the wrecking ball and topple castles</p>
     <a class="play-btn" href="/play/wrecking-siege/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card is-hub" data-topic="health" data-q="hub-health 파동권 건강생활 health life workouts · stretches and food calories health">
+  <div class="play-card is-hub" data-topic="health" data-q="hub-health 파동권 건강생활 health life workouts · stretches · food calories & child growth health">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-health/" target="_blank" rel="noopener"><img src="/app-icons/hub-health.png" alt="Health Life"></a>
       <div class="play-title-wrap">
         <b>Health Life</b>
-        <span class="play-badge badge-hub">Health Hub · 3</span>
+        <span class="play-badge badge-hub">Health Hub · 4</span>
       </div>
     </div>
-    <p class="play-desc">Workouts · stretches and food calories</p>
+    <p class="play-desc">Workouts · stretches · food calories &amp; child growth</p>
     <a class="play-btn" href="/play/hub-health/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="health" data-q="exercise-count 홈트 카운터 rep counter voice counts your reps sets and rest out loud health">
