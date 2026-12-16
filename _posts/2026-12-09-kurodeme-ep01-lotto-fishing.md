@@ -9,6 +9,8 @@ image:
   path: /assets/img/20261209_kurodeme-ep01-lotto-fishing/cover.jpg
   alt: 어항 유리창에 붙어 놀란 구로데미 4마리 3D 일러스트
 alt_url: /posts/kurodeme-ep01-lotto-fishing/
+youtube_id: XVjlcFM8c8Q
+play_url: https://fadongkwon.com/play/lotto-fishing/
 ---
 
 책상 옆 어항에서 구로데미(검정 툭눈금붕어) 유어 4마리를 애정을 가지고 키우고 있습니다. 앱을 만들 때마다 동그란 툭눈 4개가 유리창에 딱 붙어서 쳐다보길래, 아예 이 4마리가 집사가 만든 앱을 하나씩 훔쳐보는 짧은 3D 애니메이션 시리즈를 시작해 보았습니다.

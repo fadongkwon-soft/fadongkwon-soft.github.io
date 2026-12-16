@@ -10,6 +10,8 @@ image:
 permalink: /posts/kurodeme-ep01-lotto-fishing/
 alt_url: /ko/posts/kurodeme-ep01-lotto-fishing/
 struct_exempt: [links, liquid]
+youtube_id: DO9cBDxoCFM
+play_url: https://fadongkwon.com/play/lotto-fishing/
 tags: [kurodeme, shorts, number-fishing, web-play, solo-developer]
 ---
 

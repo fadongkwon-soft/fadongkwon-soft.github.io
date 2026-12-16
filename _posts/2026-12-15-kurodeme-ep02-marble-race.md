@@ -9,6 +9,8 @@ image:
   path: /assets/img/20261215_kurodeme-ep02-marble-race/cover.jpg
   alt: 사료 통을 바라보며 모인 구로데미 4마리 3D 일러스트
 alt_url: /posts/kurodeme-ep02-marble-race/
+youtube_id: NQ2LicDskx4
+play_url: https://fadongkwon.com/play/marble-race/
 ---
 
 구로데미 4마리 어항 일기 2화입니다. 밥 줄 때마다 누가 먼저 먹을지 눈치를 보길래, 직접 만든 **[구슬 레이스 추첨기](https://fadongkwon.com/play/marble-race/)**에 깜지·파닥·통통·몽글 네 마리 이름을 그대로 넣고 실제 레이스를 굴려 보았습니다.

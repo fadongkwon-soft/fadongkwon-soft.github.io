@@ -10,6 +10,8 @@ image:
 permalink: /posts/kurodeme-ep02-marble-race/
 alt_url: /ko/posts/kurodeme-ep02-marble-race/
 struct_exempt: [links, liquid]
+youtube_id: lO-xOvIR6Nc
+play_url: https://fadongkwon.com/play/marble-race/
 tags: [kurodeme, shorts, marble-race, web-play, solo-developer]
 ---
 
