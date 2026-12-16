@@ -1321,6 +1321,17 @@ alt_url: /play/
     <p class="play-desc">음식 열량·영양 성분 찾고 먹은 것 기록하기</p>
     <a class="play-btn" href="/play/food-calorie/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="health" data-q="child-growth 우리 애 커서 몇 cm? future height 질병관리청 성장도표 백분위 예상 성인 키 사진 실측 건강">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/child-growth/" target="_blank" rel="noopener"><img src="/app-icons/child-growth.png" alt="우리 애 커서 몇 cm?"></a>
+      <div class="play-title-wrap">
+        <b>우리 애 커서 몇 cm?</b>
+        <span class="play-badge badge-topic">건강</span>
+      </div>
+    </div>
+    <p class="play-desc">질병관리청 성장도표 백분위 · 예상 성인 키 · 사진 실측 계산</p>
+    <a class="play-btn" href="/play/child-growth/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card is-hub" data-topic="weekend" data-q="hub-weekend 파동권 주말생활 weekend life 여행 시기·박물관·홈트 생활 도구 3종을 한 앱에 주말·지도">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-weekend/" target="_blank" rel="noopener"><img src="/app-icons/hub-weekend.png" alt="파동권 주말생활"></a>

@@ -1323,6 +1323,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Look up Korean food calories and log meals</p>
     <a class="play-btn" href="/play/food-calorie/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="health" data-q="child-growth 우리 애 커서 몇 cm? future height kdca growth percentiles adult height prediction photo ruler health">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/child-growth/" target="_blank" rel="noopener"><img src="/app-icons/child-growth.png" alt="Future Height"></a>
+      <div class="play-title-wrap">
+        <b>Future Height</b>
+        <span class="play-badge badge-topic">Health</span>
+      </div>
+    </div>
+    <p class="play-desc">KDCA growth percentiles · adult height prediction · photo ruler</p>
+    <a class="play-btn" href="/play/child-growth/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card is-hub" data-topic="weekend" data-q="hub-weekend 파동권 주말생활 weekend life travel timing · museums and home workouts weekend">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-weekend/" target="_blank" rel="noopener"><img src="/app-icons/hub-weekend.png" alt="Weekend Life"></a>
