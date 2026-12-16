@@ -13,6 +13,19 @@ alt_url: /ko/shorts/
 
 Four little Black Moor telescope-eye goldfish I raise next to my desk kept pressing their noses against the aquarium glass every time I built a new app—so I turned them into a short-form series.
 
+## Meet the Four Goldfish
+
+![Four Black Moor goldfish characters: Inky, Flip, Mochi, and Bubbles](/assets/img/kurodeme/characters.jpg)
+
+| Character | Signature Look | Personality |
+| :--- | :--- | :--- |
+| **Inky** | Tiny round gold glasses | Serious analyst who always gives commentary |
+| **Flip** | Red sports headband | Impatient challenger who brags too early |
+| **Mochi** | Chubby belly & green leaf hat | Laid-back foodie who only cares about pellets |
+| **Bubbles** | Smallest fish & yellow star clip | Dreamy baby goldfish blowing tiny bubbles |
+
+- **Play all web games & apps:** [fadongkwon.com/play/](https://fadongkwon.com/play/) · **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/) · **X (EN):** [@fadongkwon_en](https://x.com/fadongkwon_en)
+
 ## Watch Episodes
 
 <style>
@@ -55,20 +68,3 @@ Four little Black Moor telescope-eye goldfish I raise next to my desk kept press
 {% else %}
 New episodes are coming soon.
 {% endif %}
-
-## Meet the Four Goldfish
-
-![Four Black Moor goldfish characters: Inky, Flip, Mochi, and Bubbles](/assets/img/kurodeme/characters.jpg)
-
-| Character | Signature Look | Personality |
-| :--- | :--- | :--- |
-| **Inky** | Tiny round gold glasses | Serious analyst who always gives commentary |
-| **Flip** | Red sports headband | Impatient challenger who brags too early |
-| **Mochi** | Chubby belly & green leaf hat | Laid-back foodie who only cares about pellets |
-| **Bubbles** | Smallest fish & yellow star clip | Dreamy baby goldfish blowing tiny bubbles |
-
-## Watch & Play
-
-- **Play all web games & apps:** [fadongkwon.com/play/](https://fadongkwon.com/play/)
-- **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/)
-- **X (EN):** [@fadongkwon_en](https://x.com/fadongkwon_en)
