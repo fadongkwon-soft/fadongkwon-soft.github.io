@@ -22,7 +22,13 @@ permalink: /ko/shorts/
 | **통통 (Mochi)** | 통통한 배 & 초록 수초 잎 | 밥 시간과 사료에만 진심인 먹보 셋째 |
 | **몽글 (Bubbles)** | 제일 작은 체형 & 노란 별핀 | 멍하니 거품을 뿜는 몽상가 막내 |
 
-- **웹에서 바로 실행하기:** [fadongkwon.com/play/](https://fadongkwon.com/play/) · **Threads (KR):** [@fadongkwon.soft](https://www.threads.com/@fadongkwon.soft) · **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/)
+## 바로 플레이 & 채널
+
+- **웹에서 바로 실행하기:** [fadongkwon.com/play/](https://fadongkwon.com/play/)
+- **YouTube (KR):** [@fadongkwon-soft](https://www.youtube.com/channel/UCu2LIBb6Tmhh6_7Q4xoMqnA)
+- **YouTube (EN):** [@fadongkwon-en](https://www.youtube.com/channel/UCgKyTAQjqKJ7zw9NLmTxwVQ)
+- **Threads (KR):** [@fadongkwon.soft](https://www.threads.com/@fadongkwon.soft)
+- **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/)
 
 ## 에피소드 바로 보기
 

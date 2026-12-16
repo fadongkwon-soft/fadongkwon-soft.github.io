@@ -24,7 +24,12 @@ Four little Black Moor telescope-eye goldfish I raise next to my desk kept press
 | **Mochi** | Chubby belly & green leaf hat | Laid-back foodie who only cares about pellets |
 | **Bubbles** | Smallest fish & yellow star clip | Dreamy baby goldfish blowing tiny bubbles |
 
-- **Play all web games & apps:** [fadongkwon.com/play/](https://fadongkwon.com/play/) · **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/) · **X (EN):** [@fadongkwon_en](https://x.com/fadongkwon_en)
+## Watch & Play
+
+- **Play all web games & apps:** [fadongkwon.com/play/](https://fadongkwon.com/play/)
+- **YouTube (EN):** [Kurodeme Shorts EN](https://www.youtube.com/channel/UCgKyTAQjqKJ7zw9NLmTxwVQ)
+- **Instagram (EN):** [@fadongkwon.en](https://www.instagram.com/fadongkwon.en/)
+- **X (EN):** [@fadongkwon_en](https://x.com/fadongkwon_en)
 
 ## Watch Episodes
 
