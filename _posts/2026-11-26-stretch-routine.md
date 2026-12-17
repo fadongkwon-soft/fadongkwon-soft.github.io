@@ -47,7 +47,7 @@ alt_url: /posts/stretch-routine/
 - Google Play: <https://play.google.com/store/apps/details?id=com.fadongkwon.stretch_routine>
 - 검은망고 소개 페이지: <https://www.mangomarket.ai.kr/service/stretch-routine?ref=stretch-routine>
 
-<a href="https://www.mangomarket.ai.kr/service/stretch-routine?ref=stretch-routine&src=badge" target="_blank" rel="noopener"><img src="https://www.mangomarket.ai.kr/assets/img/bm/badge-light.svg" alt="스트레칭 루틴 - 검은망고 등록 서비스" width="220" height="48" /></a>
+<a href="https://www.mangomarket.ai.kr/service/stretch-routine?ref=stretch-routine&ref_user=wsVtuGqAmqO9RoPkRAiUFFq8r4H2" target="_blank" rel="noopener"><img src="https://www.mangomarket.ai.kr/assets/img/bm/badge-light.svg" alt="스트레칭 루틴 - 검은망고 등록 서비스" width="220" height="48" /></a>
 
 ![스트레칭 루틴 Google Play QR 코드](/assets/img/play-qr/stretch-routine.png){: w="200" .normal }
 
