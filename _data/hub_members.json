@@ -77,7 +77,8 @@
   "hub-health": [
     "exercise-count",
     "stretch-routine",
-    "food-calorie"
+    "food-calorie",
+    "child-growth"
   ],
   "hub-monsters": [
     "hangul-monsters",
