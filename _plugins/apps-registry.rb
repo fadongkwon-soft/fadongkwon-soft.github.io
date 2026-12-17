@@ -118,6 +118,7 @@ Jekyll::Hooks.register :site, :post_read do |site|
       'id' => hub_id, 'name' => hub['name'], 'name_en' => hub['name_en'],
       'landing' => hub['toss_landing'], 'scheme' => hub['toss_scheme']
     }
+    h['live'] = true
   end
 
   # 허브앱 먼저, 그 안에서 출시 역순(최신 먼저)
