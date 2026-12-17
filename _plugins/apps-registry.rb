@@ -56,13 +56,16 @@ Jekyll::Hooks.register :site, :post_read do |site|
   en_posts = build_post_index(site.collections['en_posts']&.docs || [], site)
 
   # 웹 플레이 빌드는 별도 저장소(fadongkwon-soft/play)로 분리돼 있어 site.source/play/<id>/ 폴더가 없다.
-  # play/index.md 에 등록된 /play/<id>/ 링크 집합을 함께 읽어 ▶ 바로 하기 버튼을 복원한다.
+  # _data/web_play_ids.json(web-play-deploy.mjs가 자동 갱신) + play/index.md 링크 집합을 함께 읽어
+  # 자격증 8종·tarot-ping 포함 전체 131개 앱의 ▶ 바로 하기 버튼을 복원한다.
+  data_play_ids = Array(site.data['web_play_ids']).map(&:to_s)
   play_index_path = File.join(site.source, 'play', 'index.md')
-  play_ids = if File.exist?(play_index_path)
-               File.read(play_index_path, encoding: 'bom|utf-8').scan(%r{href="/play/([^/"]+)/"}).flatten.uniq
-             else
-               []
-             end
+  md_play_ids = if File.exist?(play_index_path)
+                  File.read(play_index_path, encoding: 'bom|utf-8').scan(%r{href="/play/([^/"]+)/"}).flatten
+                else
+                  []
+                end
+  play_ids = (data_play_ids + md_play_ids).uniq
 
   rows = CSV.read(path, headers: true, encoding: 'bom|utf-8', skip_blanks: true).map do |r|
     h = r.to_h
