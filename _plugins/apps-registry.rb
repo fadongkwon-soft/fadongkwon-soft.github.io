@@ -55,6 +55,15 @@ Jekyll::Hooks.register :site, :post_read do |site|
   ko_posts = build_post_index(site.posts.docs, site)
   en_posts = build_post_index(site.collections['en_posts']&.docs || [], site)
 
+  # 웹 플레이 빌드는 별도 저장소(fadongkwon-soft/play)로 분리돼 있어 site.source/play/<id>/ 폴더가 없다.
+  # play/index.md 에 등록된 /play/<id>/ 링크 집합을 함께 읽어 ▶ 바로 하기 버튼을 복원한다.
+  play_index_path = File.join(site.source, 'play', 'index.md')
+  play_ids = if File.exist?(play_index_path)
+               File.read(play_index_path, encoding: 'bom|utf-8').scan(%r{href="/play/([^/"]+)/"}).flatten.uniq
+             else
+               []
+             end
+
   rows = CSV.read(path, headers: true, encoding: 'bom|utf-8', skip_blanks: true).map do |r|
     h = r.to_h
     h['live'] = h['play'].to_s.strip == '1' || h['toss'].to_s.strip == '1'
@@ -79,7 +88,7 @@ Jekyll::Hooks.register :site, :post_read do |site|
     h['released'] = h['released'].to_s.strip
     h['released_key'] = h['released'].empty? ? '0000-00-00' : h['released']
     # 웹 플레이(/play/<id>/)가 배포돼 있으면 경로를 넘긴다.
-    h['web_play'] = File.directory?(File.join(site.source, 'play', h['id'])) ? "/play/#{h['id']}/" : nil
+    h['web_play'] = (File.directory?(File.join(site.source, 'play', h['id'])) || play_ids.include?(h['id'])) ? "/play/#{h['id']}/" : nil
     # 소개 글 링크. 글이 없거나 아직 예약 상태면 nil 이라 템플릿이 링크를 만들지 않는다.
     slug = APP_POST_SLUG.fetch(h['id'], h['id'])
     h['post_ko'] = ko_posts[slug]
