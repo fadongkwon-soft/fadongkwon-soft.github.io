@@ -55,7 +55,7 @@ Jekyll::Hooks.register :site, :post_read do |site|
   ko_posts = build_post_index(site.posts.docs, site)
   en_posts = build_post_index(site.collections['en_posts']&.docs || [], site)
 
-  rows = CSV.read(path, headers: true, encoding: 'bom|utf-8').map do |r|
+  rows = CSV.read(path, headers: true, encoding: 'bom|utf-8', skip_blanks: true).map do |r|
     h = r.to_h
     h['live'] = h['play'].to_s.strip == '1' || h['toss'].to_s.strip == '1'
     h['on_play'] = h['play'].to_s.strip == '1'
