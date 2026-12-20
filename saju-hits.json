@@ -1,33 +1,33 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-13T11:59:04.625Z",
+  "generatedAt": "2026-12-20T03:54:31.328Z",
   "card": {
-    "round": 1250,
-    "drawDate": "2026-11-14",
+    "round": 1255,
+    "drawDate": "2026-12-19",
     "numbers": [
-      1,
-      5,
-      18,
+      4,
+      14,
+      16,
       23,
-      27,
-      28
+      31,
+      45
     ],
-    "bonus": 8,
-    "periodKey": "20261108",
+    "bonus": 27,
+    "periodKey": "20261213",
     "gameCount": 5,
     "match": {
-      "year": 1967,
+      "year": 1988,
       "month": 9,
-      "day": 20,
+      "day": 10,
       "calendar": "solar",
-      "gender": "male",
-      "birthTime": 3,
+      "gender": "female",
+      "birthTime": 0,
       "gameIndex": 5
     }
   },
-  "latestRound": 1254,
-  "latestDrawDate": "2026-12-12",
-  "matchCount": 0,
+  "latestRound": 1255,
+  "latestDrawDate": "2026-12-19",
+  "matchCount": 2,
   "searchedSeeds": 816686,
-  "carriedOver": true
+  "carriedOver": false
 }
