@@ -1059,15 +1059,15 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Clear three peaks with long card combos</p>
     <a class="play-btn" href="/play/tripeaks/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card is-hub" data-topic="party" data-q="hub-party 파동권 복불복 fdk lucky pick roulette · ladder and lots for your group party">
+  <div class="play-card is-hub" data-topic="party" data-q="hub-party 파동권 복불복 fdk lucky pick roulette · ladder · lots & gag meter for your group party">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-party/" target="_blank" rel="noopener"><img src="/app-icons/hub-party.png" alt="FDK Lucky Pick"></a>
       <div class="play-title-wrap">
         <b>FDK Lucky Pick</b>
-        <span class="play-badge badge-hub">Party Hub · 6</span>
+        <span class="play-badge badge-hub">Party Hub · 7</span>
       </div>
     </div>
-    <p class="play-desc">Roulette · ladder and lots for your group</p>
+    <p class="play-desc">Roulette · ladder · lots & gag meter for your group</p>
     <a class="play-btn" href="/play/hub-party/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="party" data-q="juice-spinner 주스 스피너 juice spinner who buys the juice? party roulette party">
@@ -1135,6 +1135,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     </div>
     <p class="play-desc">Drop marbles and let the race decide</p>
     <a class="play-btn" href="/play/marble-race/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="party" data-q="funny-meter 킹받는 미터기 gag taxi meter retro led meter for friend rides meeting burn party splits party">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/funny-meter/" target="_blank" rel="noopener"><img src="/app-icons/funny-meter.png" alt="Gag Taxi Meter"></a>
+      <div class="play-title-wrap">
+        <b>Gag Taxi Meter</b>
+        <span class="play-badge badge-topic">Party</span>
+      </div>
+    </div>
+    <p class="play-desc">Retro LED meter for friend rides · meeting burn & party splits</p>
+    <a class="play-btn" href="/play/funny-meter/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card is-hub" data-topic="quiz" data-q="hub-quiz 파동권 퀴즈한마당 fdk quiz fest four party quiz games in one app quiz">
     <div class="play-head">

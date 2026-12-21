@@ -91,7 +91,8 @@
     "ladder",
     "draw-lots",
     "penalty-roulette",
-    "marble-race"
+    "marble-race",
+    "funny-meter"
   ],
   "hub-puzzle": [
     "sudoku",

@@ -1057,15 +1057,15 @@ alt_url: /play/
     <p class="play-desc">세 봉우리 카드를 콤보로 걷는 솔리테어</p>
     <a class="play-btn" href="/play/tripeaks/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card is-hub" data-topic="party" data-q="hub-party 파동권 복불복 fdk lucky pick 룰렛·사다리·제비뽑기 모임 도구 6종 복불복·파티">
+  <div class="play-card is-hub" data-topic="party" data-q="hub-party 파동권 복불복 fdk lucky pick 룰렛·사다리·제비뽑기·미터기 모임 도구 7종 복불복·파티">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-party/" target="_blank" rel="noopener"><img src="/app-icons/hub-party.png" alt="파동권 복불복"></a>
       <div class="play-title-wrap">
         <b>파동권 복불복</b>
-        <span class="play-badge badge-hub">복불복·파티 허브 · 6종</span>
+        <span class="play-badge badge-hub">복불복·파티 허브 · 7종</span>
       </div>
     </div>
-    <p class="play-desc">룰렛·사다리·제비뽑기 모임 도구 6종</p>
+    <p class="play-desc">룰렛·사다리·제비뽑기·미터기 모임 도구 7종</p>
     <a class="play-btn" href="/play/hub-party/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="party" data-q="juice-spinner 주스 스피너 juice spinner 오늘 주스는 누가 쏠까? 복불복 룰렛 복불복·파티">
@@ -1133,6 +1133,17 @@ alt_url: /play/
     </div>
     <p class="play-desc">구슬 굴려 당첨과 꼴찌 정하기</p>
     <a class="play-btn" href="/play/marble-race/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="party" data-q="funny-meter 킹받는 미터기 gag taxi meter 친구 차 택시 회의비 모임 1/n 레트로 led 미터기 복불복·파티">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/funny-meter/" target="_blank" rel="noopener"><img src="/app-icons/funny-meter.png" alt="킹받는 미터기"></a>
+      <div class="play-title-wrap">
+        <b>킹받는 미터기</b>
+        <span class="play-badge badge-topic">복불복·파티</span>
+      </div>
+    </div>
+    <p class="play-desc">친구 차 택시·회의비·모임 1/N 레트로 LED 미터기</p>
+    <a class="play-btn" href="/play/funny-meter/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card is-hub" data-topic="quiz" data-q="hub-quiz 파동권 퀴즈한마당 fdk quiz fest 상식·초성·스무고개·넌센스 퀴즈 4종 퀴즈">
     <div class="play-head">
