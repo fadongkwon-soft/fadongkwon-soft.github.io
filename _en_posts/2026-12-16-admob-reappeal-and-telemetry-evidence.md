@@ -12,6 +12,9 @@ alt_url: /ko/posts/admob-reappeal-and-telemetry-evidence/
 tags: [google-play, admob, adsense, firebase, solo-developer, devlog]
 ---
 
+> **Update (Dec 21, 2026):** The data-backed second appeal was rejected with the exact same zero-explanation boilerplate template. I am parting ways with Google AdSense and AdMob for good. 👉 [Read the follow-up: A Copy-Paste Rejection Even With Hard Telemetry](/posts/google-adsense-admob-goodbye/)
+{: .prompt-warning }
+
 On November 18, 2026, my Google publisher account (AdSense/AdMob) was permanently disabled for invalid traffic. The initial appeal I rushed out 14 hours later was rejected within 15 hours on November 19.
 
 Knowing how rarely Google overturns invalid-traffic bans, I immediately began migrating my monetization pipeline to **Unity LevelPlay** as the primary path forward. At the same time, I wanted to understand why the first appeal failed and build verifiable, client-side telemetry that could separate legitimate Play users from external automated traffic. Over the next four weeks (Nov 19 – Dec 16), I shipped app-level safeguards, gathered finalized Play Console metrics, deployed Firebase Analytics custom dimensions, and prepared a fully data-backed second appeal.
