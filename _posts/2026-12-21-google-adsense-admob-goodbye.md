@@ -4,7 +4,7 @@ description: "Play Console 확정 통계, 100여 개 앱 방어 패치, 13일간
 date: 2026-12-21 20:30:00 +0900
 categories: [Devlog, Retrospective]
 tags: [구글플레이, 애드몹, 애드센스, 무효트래픽, 이의신청, 1인개발자, 개발일지]
-pin: false
+pin: true
 image:
   path: /assets/img/20261221_admob-adsense-goodbye/cover.jpg
   alt: 차가운 철문 앞에 데이터 리포트를 남기고 새로운 길로 걸어가는 1인 개발자 일러스트

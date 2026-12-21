@@ -3,7 +3,7 @@ title: "A Copy-Paste Rejection Even With Hard Telemetry: Saying Goodbye to Googl
 description: "My second appeal—backed by finalized Play Console stats, anti-IVT patches shipped to 100+ live apps, and 13 days of cross-checked GA4 and Unity LevelPlay data—was rejected with the exact same zero-explanation template. Documenting Google's opaque review process and parting ways for good."
 date: 2026-12-21 20:30:00 +0900
 categories: [Devlog, Retrospective]
-pin: false
+pin: true
 image:
   path: /assets/img/20261221_admob-adsense-goodbye/cover.jpg
   alt: Editorial illustration of a solo developer walking away from a cold closed gate toward a bright new path
