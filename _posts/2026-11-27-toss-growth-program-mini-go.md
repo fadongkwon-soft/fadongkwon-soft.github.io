@@ -11,6 +11,9 @@ image:
 alt_url: /posts/toss-growth-program-mini-go/
 ---
 
+> **12월 21일 덧붙임** — 프로모션 종료 후 결과를 [결과 글](/ko/posts/toss-growth-program-mini-go-result/)에 적었습니다. 한판 바둑 프로모션은 12월 10일에 끝났고, 기간 신규 21,310명 중 종료 다음 주(`12/14~20`)에 다시 온 사람은 70명(0.33%)이었습니다.
+{: .prompt-info }
+
 11월 27일 오후, 앱인토스에서 반가운 메일 한 통이 왔습니다. [한판 바둑](/ko/posts/mini-go/)이 **앱인토스 성장 프로그램**에 선정됐다는 안내였습니다. 지난 10월 말 [탭 버드](/ko/posts/toss-growth-program-tap-bird/)와 [오목](/ko/posts/toss-growth-program-gomoku/)에 이어 세 번째 선정입니다.
 
 프로모션은 **11월 30일(월)**에 자동으로 시작됩니다. 이번에도 토스가 비용을 들여 "미니앱 구경하고 포인트 받기" 프로모션을 열어 주고, 프로모션이 끝난 뒤 사용자가 다시 돌아오는지를 봅니다.

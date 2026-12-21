@@ -12,6 +12,9 @@ alt_url: /ko/posts/toss-growth-program-mini-go/
 tags: [apps in toss, toss, mini app, solo developer, dev log]
 ---
 
+> **Update, December 21** — The post-promotion results are in [the results post](/posts/toss-growth-program-mini-go-result/). Quick Go's promotion ended on December 10, and of the 21,310 new users in that period, 70 (0.33%) came back in the week after it ended (`Dec 14–20`).
+{: .prompt-info }
+
 On the afternoon of November 27, another welcome email arrived from Apps in Toss: [Quick Go](/posts/mini-go/) has been selected for the **Apps in Toss Growth Program**. After [Tap Bird](/posts/toss-growth-program-tap-bird/) and [Gomoku](/posts/toss-growth-program-gomoku/) in late October, this is my third app to make the list.
 
 The promotion starts automatically on **Monday, November 30**. As before, Toss funds and runs a "browse the mini-app and earn points" promotion, then watches whether those visitors come back once it ends.

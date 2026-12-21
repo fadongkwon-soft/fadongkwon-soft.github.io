@@ -12,6 +12,9 @@ alt_url: /ko/posts/mini-go-toss-growth-10day-report/
 tags: [apps-in-toss, toss, promotion, analytics, solo-developer, devlog]
 ---
 
+> **Update, December 21** — The closed post-promotion results (`Dec 14–20`) are now in [the final results post](/posts/toss-growth-program-mini-go-result/). Of the 21,310 new users during the campaign, 70 (0.33%) returned in the full week after it ended.
+{: .prompt-info }
+
 Starting November 30, I ran a 10-day Toss Growth micro-reward promotion ("browse 10–30 seconds for a small reward") for [Mini Go](https://fadongkwon.com/play/mini-go/), targeting **new users aged 40 and older**. Before launching, I streamlined the landing screen so visitors drop straight into a 9×9 Easy board with zero menu friction.
 
 ## 1. Traffic surge and audience profile
