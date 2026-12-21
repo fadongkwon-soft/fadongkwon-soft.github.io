@@ -13,13 +13,13 @@ alt_url: /play/
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
-    <span class="play-count">121개</span>
+    <span class="play-count">122개</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체<span>121</span></button>
+  <button type="button" class="play-tab active" data-topic="all">전체<span>122</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>14</span></button>
   <button type="button" class="play-tab" data-topic="brain">두뇌<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">상식·학습<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">운세·로또<span>9</span></button>
@@ -424,7 +424,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="파동권 오락실"></a>
       <div class="play-title-wrap">
         <b>파동권 오락실</b>
-        <span class="play-badge badge-hub">아케이드 허브 · 12종</span>
+        <span class="play-badge badge-hub">아케이드 허브 · 13종</span>
       </div>
     </div>
     <p class="play-desc">벽돌깨기·뱀 게임 등 아케이드 7종을 한 앱에</p>
@@ -539,6 +539,17 @@ alt_url: /play/
     </div>
     <p class="play-desc">음악 박자에 맞춰 두더지를 두드리는 리듬 게임</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth 아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기 음악 로파이 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="포켓 신스"></a>
+      <div class="play-title-wrap">
+        <b>포켓 신스</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기</p>
+    <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="merge-defense 합체 수비대 merge gate guards 같은 수비대를 합쳐 키우고 몰려오는 적을 막아요 아케이드">
     <div class="play-head">

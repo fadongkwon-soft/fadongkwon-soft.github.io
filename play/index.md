@@ -15,13 +15,13 @@ Mini games and learning games you can try right here, no install needed. They wo
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="Search games or tools..." aria-label="Search games or tools..."></div>
-    <span class="play-count">121 apps</span>
+    <span class="play-count">122 apps</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">All<span>121</span></button>
+  <button type="button" class="play-tab active" data-topic="all">All<span>122</span></button>
   <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>14</span></button>
   <button type="button" class="play-tab" data-topic="brain">Brain<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">Knowledge<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">Fortune<span>9</span></button>
@@ -426,7 +426,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="FDK Arcade"></a>
       <div class="play-title-wrap">
         <b>FDK Arcade</b>
-        <span class="play-badge badge-hub">Arcade Hub · 12</span>
+        <span class="play-badge badge-hub">Arcade Hub · 13</span>
       </div>
     </div>
     <p class="play-desc">7 classic arcade games and a weekly league</p>
@@ -541,6 +541,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     </div>
     <p class="play-desc">Whack the moles right on the beat</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth tap anywhere to jam in tune one-hand synth pad lofi music arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="Pocket Synth"></a>
+      <div class="play-title-wrap">
+        <b>Pocket Synth</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">Tap anywhere to jam in tune — one-hand synth pad</p>
+    <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="merge-defense 합체 수비대 merge gate guards merge your guards and hold back the waves arcade">
     <div class="play-head">
