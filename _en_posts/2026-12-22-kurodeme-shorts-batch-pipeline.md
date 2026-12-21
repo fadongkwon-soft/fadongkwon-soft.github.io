@@ -2,7 +2,7 @@
 title: "Scaling Kurodeme Shorts: A Batch Production Pipeline for Episodes 5–13"
 description: "Building on Episodes 1–4, I automated gameplay capture, 2-pass 3D animation and cover generation, bilingual video assembly, and automatic website linking for the next 9 Kurodeme Shorts episodes."
 date: 2026-12-22 00:37:00 +0900
-categories: [Kurodeme Shorts, Automation]
+categories: [Devlog, Automation]
 pin: false
 image:
   path: /assets/img/20261222_kurodeme-shorts-batch-pipeline/cover.jpg

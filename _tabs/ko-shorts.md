@@ -46,7 +46,7 @@ permalink: /ko/shorts/
 .shorts-btn.primary { background: #2563eb; color: #fff !important; border-color: #2563eb; }
 </style>
 
-{% assign shorts_posts = site.categories['Kurodeme Shorts'] | sort: 'date' | reverse %}
+{% assign shorts_posts = site.categories['Kurodeme Shorts'] | where_exp: 'p', 'p.youtube_id' | sort: 'date' | reverse %}
 {% if shorts_posts and shorts_posts.size > 0 %}
 <div class="shorts-grid">
 {% for p in shorts_posts %}

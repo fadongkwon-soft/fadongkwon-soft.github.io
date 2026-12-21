@@ -2,7 +2,7 @@
 title: "구로데미 숏츠 9편(5화~13화) 한 번에 뽑는 배치 제작 파이프라인"
 description: "구로데미 어항 일기 1~4화 제작 경험을 바탕으로, 5화(버블팝)부터 13화(후프샷)까지 9개 에피소드의 실제 앱 플레이 녹화·3D 영상 생성·블로그 커버 추출·한/영 최종 합성을 자동화한 배치 파이프라인을 정리했습니다."
 date: 2026-12-22 00:37:00 +0900
-categories: [Kurodeme Shorts, Automation]
+categories: [Devlog, Automation]
 tags: [구로데미, 숏츠, AI영상, 자동화, 1인개발자]
 pin: false
 image:

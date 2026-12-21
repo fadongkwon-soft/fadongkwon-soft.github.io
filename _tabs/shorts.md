@@ -48,7 +48,7 @@ Four little Black Moor telescope-eye goldfish I raise next to my desk kept press
 </style>
 
 {% assign live_en = site.en_posts | where_exp: 'p', 'p.date <= site.time' %}
-{% assign shorts_posts = live_en | where_exp: 'p', 'p.categories contains "Kurodeme Shorts"' | sort: 'date' | reverse %}
+{% assign shorts_posts = live_en | where_exp: 'p', 'p.categories contains "Kurodeme Shorts" and p.youtube_id' | sort: 'date' | reverse %}
 {% if shorts_posts.size > 0 %}
 <div class="shorts-grid">
 {% for p in shorts_posts %}
