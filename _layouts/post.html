@@ -151,6 +151,31 @@ script_includes:
 
   <div class="content">
     {{ content }}
+    {% if page.app_shorts %}
+      <section class="app-shorts-box mt-5 pt-4 border-top">
+        <h2>
+          {% if page.lang == 'en' %}
+            Watch Kurodeme Shorts
+          {% else %}
+            구로데미 숏츠로 보기
+          {% endif %}
+        </h2>
+        <p>
+          {% if page.lang == 'en' %}
+            Watch the 4 Black Moor goldfish check out this app in
+            <a href="{{ page.app_shorts.url | relative_url }}">{{ page.app_shorts.title }}</a>
+            (or browse all episodes at <a href="{{ '/shorts/' | relative_url }}">/shorts/</a>).
+          {% else %}
+            어항 속 구로데미 4마리가 이 앱을 훔쳐보는 숏츠 에피소드입니다.
+            <a href="{{ page.app_shorts.url | relative_url }}">{{ page.app_shorts.title }}</a>에서 자세히 보거나
+            <a href="{{ '/ko/shorts/' | relative_url }}">구로데미 숏츠 모아보기</a>에서 다른 화도 확인해 보세요.
+          {% endif %}
+        </p>
+        {% if page.app_shorts.youtube_id != '' %}
+          {% include embed/youtube.html id=page.app_shorts.youtube_id %}
+        {% endif %}
+      </section>
+    {% endif %}
   </div>
 
   <div class="post-tail-wrapper text-muted">

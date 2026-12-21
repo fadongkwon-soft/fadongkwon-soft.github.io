@@ -36,14 +36,41 @@ APP_POST_SLUG = {
 # apps.csv 는 앱들의 크로스 프로모션이 같이 쓰는 단일 소스라 거기 tags 는 바꾸지 않고 사이트에서만 덮는다.
 SITE_GAME_IDS = %w[juice-spinner spin-the-bottle].freeze
 
-# 슬러그 → URL 표. **아직 공개되지 않은 예약 글은 뺀다** — 생성되지 않은 페이지로
+# 슬러그 → 문서 표. **아직 공개되지 않은 예약 글은 뺀다** — 생성되지 않은 페이지로
 # 링크하면 htmlproofer 가 빌드를 죽인다(tools/check_scheduled.py 가 감시하는 바로 그 사고).
-def build_post_index(docs, site)
+def build_post_doc_index(docs, site)
   index = {}
   docs.each do |doc|
     next if !site.config['future'] && doc.date && doc.date > site.time
     slug = File.basename(doc.relative_path, '.*').sub(/\A\d{4}-\d{2}-\d{2}-/, '')
-    index[slug] = doc.url
+    index[slug] = doc
+  end
+  index
+end
+
+# 구로데미 숏츠 포스트 → 앱 id 매핑.
+# front matter 의 categories 에 'Kurodeme Shorts' 가 있고 play_url(/play/<id>/) 또는 app_id 가 있으면
+# 자동으로 /games/, /apps/ 카드의 숏츠 버튼과 해당 앱 소개 글 하단 숏츠 임베드에 연결된다.
+def build_shorts_index(docs, site)
+  index = {}
+  docs.each do |doc|
+    next if !site.config['future'] && doc.date && doc.date > site.time
+    cats = Array(doc.data['categories']).map(&:to_s)
+    next unless cats.include?('Kurodeme Shorts')
+
+    app_id = doc.data['app_id'].to_s.strip
+    if app_id.empty?
+      m = doc.data['play_url'].to_s.match(%r{/play/([^/]+)/?})
+      app_id = m[1] if m
+    end
+    next if app_id.empty?
+
+    index[app_id] = {
+      'url' => doc.url,
+      'title' => doc.data['title'].to_s,
+      'youtube_id' => doc.data['youtube_id'].to_s.strip,
+      'app_id' => app_id
+    }
   end
   index
 end
@@ -52,8 +79,10 @@ Jekyll::Hooks.register :site, :post_read do |site|
   path = File.join(site.source, 'apps.csv')
   next unless File.exist?(path)
 
-  ko_posts = build_post_index(site.posts.docs, site)
-  en_posts = build_post_index(site.collections['en_posts']&.docs || [], site)
+  ko_docs = build_post_doc_index(site.posts.docs, site)
+  en_docs = build_post_doc_index(site.collections['en_posts']&.docs || [], site)
+  ko_shorts = build_shorts_index(site.posts.docs, site)
+  en_shorts = build_shorts_index(site.collections['en_posts']&.docs || [], site)
 
   # 웹 플레이 빌드는 별도 저장소(fadongkwon-soft/play)로 분리돼 있어 site.source/play/<id>/ 폴더가 없다.
   # _data/web_play_ids.json(web-play-deploy.mjs가 자동 갱신) + play/index.md 링크 집합을 함께 읽어
@@ -94,8 +123,15 @@ Jekyll::Hooks.register :site, :post_read do |site|
     h['web_play'] = (File.directory?(File.join(site.source, 'play', h['id'])) || play_ids.include?(h['id'])) ? "/play/#{h['id']}/" : nil
     # 소개 글 링크. 글이 없거나 아직 예약 상태면 nil 이라 템플릿이 링크를 만들지 않는다.
     slug = APP_POST_SLUG.fetch(h['id'], h['id'])
-    h['post_ko'] = ko_posts[slug]
-    h['post_en'] = en_posts[slug]
+    ko_doc = ko_docs[slug]
+    en_doc = en_docs[slug]
+    h['post_ko'] = ko_doc&.url
+    h['post_en'] = en_doc&.url
+    # 구로데미 숏츠 자동 연결 (카드 숏츠 버튼 + 앱 소개 글 하단 숏츠 임베드)
+    h['shorts_ko'] = ko_shorts[h['id']]
+    h['shorts_en'] = en_shorts[h['id']]
+    ko_doc.data['app_shorts'] = h['shorts_ko'] if ko_doc && h['shorts_ko']
+    en_doc.data['app_shorts'] = h['shorts_en'] if en_doc && h['shorts_en']
     h
   end
 

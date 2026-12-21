@@ -18,10 +18,12 @@
     {% assign app_title = a.name %}
     {% assign app_desc = a.tagline %}
     {% assign app_post = a.post_ko %}
+    {% assign app_shorts = a.shorts_ko %}
   {% else %}
     {% assign app_title = a.name_en | default: a.name %}
     {% assign app_desc = a.tagline_en | default: a.tagline %}
     {% assign app_post = a.post_en %}
+    {% assign app_shorts = a.shorts_en %}
   {% endif %}
   {% assign has_toss = false %}
   {% if a.on_toss or a.toss_hub %}{% assign has_toss = true %}{% endif %}
@@ -59,6 +61,12 @@
       <a class="apps-act act-toss{% unless a.web_play %} is-wide{% endunless %}" href="{{ a.toss_hub.landing }}" data-direct="{{ a.toss_hub.scheme }}" target="_blank" rel="noopener" title="{% if is_ko %}{{ a.toss_hub.name }}에서 열기{% else %}In {{ a.toss_hub.name_en | default: a.toss_hub.name }}{% endif %}">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0064FF" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.7 13.4c-1.1 1.1-2.6 1.7-4.2 1.7-2.6 0-4.5-1.5-4.5-3.6 0-1.6 1.1-2.8 2.9-3.3 1.4-.4 2.4-.7 2.4-1.4 0-.6-.6-1-1.5-1-1 0-1.8.4-2.3 1l-1.5-1.4c.9-1 2.2-1.6 3.9-1.6 2.4 0 4.1 1.3 4.1 3.3 0 1.7-1.2 2.7-3 3.2-1.4.4-2.3.7-2.3 1.4 0 .7.7 1.1 1.7 1.1 1.1 0 2-.4 2.7-1.1l1.6 1.5z"/></svg>
         <span>{% if is_ko %}토스{% else %}Toss{% endif %}</span>
+      </a>
+      {% endif %}
+      {% if app_shorts %}
+      <a class="apps-act act-shorts" href="{{ app_shorts.url }}" title="{{ app_shorts.title | escape }}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF0033" d="M17.77 10.32c-.77-.32-1.2-.5-1.2-.5L18 9.06c1.84-.96 2.53-3.23 1.56-5.06s-3.24-2.53-5.07-1.56L6 6.94c-1.29.68-2.07 2.04-2 3.49.07 1.42.93 2.67 2.22 3.25.03.01 1.2.5 1.2.5L6 14.93c-1.83.97-2.53 3.24-1.56 5.07.97 1.83 3.24 2.53 5.07 1.56l8.5-4.5c1.29-.68 2.06-2.04 1.99-3.49-.07-1.42-.94-2.68-2.23-3.25zM10 14.65v-5.3L15 12l-5 2.65z"/></svg>
+        <span>{% if is_ko %}숏츠{% else %}Shorts{% endif %}</span>
       </a>
       {% endif %}
     </div>
@@ -105,10 +113,12 @@
 .act-web{background:#4f8cff;color:#fff!important;flex:1 1 100%;padding:.52rem .75rem;font-size:.82rem}
 .act-web:hover{background:#3b78ea}
 .apps-card.is-hub .act-web{background:linear-gradient(135deg,#6366f1,#4f8cff)}
-.act-play,.act-toss{flex:1 1 0;border:1px solid var(--main-border-color,#dcdcdc)!important;background:var(--main-bg,#fff);color:var(--text-color,inherit)!important}
+.act-play,.act-toss,.act-shorts{flex:1 1 0;border:1px solid var(--main-border-color,#dcdcdc)!important;background:var(--main-bg,#fff);color:var(--text-color,inherit)!important}
 .act-play:hover{border-color:#34A853!important;background:rgba(52,168,83,.09)}
 .act-toss:hover{border-color:#0064FF!important;background:rgba(0,100,255,.09)}
-@media (prefers-color-scheme:dark){.apps-search{background:rgba(255,255,255,.04)}.apps-chip{background:rgba(255,255,255,.03)}.apps-hub-badge{color:#c4b5fd;background:rgba(139,92,246,.22)}.act-play,.act-toss{background:rgba(255,255,255,.04)}.apps-card:hover{background:rgba(79,140,255,.12)} }
+.act-shorts{border-color:rgba(255,0,51,.32)!important;color:#d9163c!important}
+.act-shorts:hover{border-color:#FF0033!important;background:rgba(255,0,51,.09)}
+@media (prefers-color-scheme:dark){.apps-search{background:rgba(255,255,255,.04)}.apps-chip{background:rgba(255,255,255,.03)}.apps-hub-badge{color:#c4b5fd;background:rgba(139,92,246,.22)}.act-play,.act-toss,.act-shorts{background:rgba(255,255,255,.04)}.act-shorts{color:#ff6b81!important;border-color:rgba(255,107,129,.35)!important}.apps-card:hover{background:rgba(79,140,255,.12)} }
 </style>
 <script>
 (function(){
