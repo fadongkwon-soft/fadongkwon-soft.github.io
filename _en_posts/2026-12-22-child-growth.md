@@ -2,7 +2,7 @@
 title: "Future Height — Child Growth Percentile, Predicted Adult Height & Photo Ruler App"
 description: "Introducing Future Height, a lightweight family utility for checking KDCA child growth percentiles, estimating adult height, and measuring via photo—now live on web play and inside the Health Life hub."
 date: 2026-12-22 00:27:00 +0900
-categories: [App Release, Health]
+categories: [Products, App]
 pin: false
 image:
   path: /assets/img/20261222_child-growth/cover.jpg

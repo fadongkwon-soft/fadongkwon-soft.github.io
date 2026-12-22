@@ -2,7 +2,7 @@
 title: "X(구 트위터) 자동화 합류: SNS 3채널 자정 홍보 파이프라인"
 description: "기존 Threads와 TikTok 자정 자동 게시 파이프라인에 X(구 트위터) 계정을 새로 추가해, 매일 자정 수익 상위 앱을 3개 SNS에 분산 홍보하는 루틴을 완성한 기록입니다."
 date: 2026-12-07 00:30:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 tags: [자동화, 마케팅, 1인개발자, 개발일지]
 pin: false
 image:

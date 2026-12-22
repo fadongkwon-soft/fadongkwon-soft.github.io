@@ -2,7 +2,7 @@
 title: "우리 애 커서 몇 cm? — 질병관리청 성장도표 백분위·예상 성인 키 계산기 출시"
 description: "아이의 현재 키·몸무게 백분위 확인부터 부모 키 기반 예상 성인 키 계산, 사진 실측 기능까지 한 번에 담은 신규 생활 앱 '우리 애 커서 몇 cm?'를 출시하고 파동권 건강생활 허브에도 편입했습니다."
 date: 2026-12-22 00:27:00 +0900
-categories: [App Release, Health]
+categories: [Products, App]
 tags: [아이성장, 예상키, 성장도표, 건강생활허브, 웹플레이]
 pin: false
 image:

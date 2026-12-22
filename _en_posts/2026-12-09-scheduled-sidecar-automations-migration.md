@@ -2,7 +2,7 @@
 title: "Migrating Midnight Operations to Scheduled Sidecar Automations Managed as Code"
 description: "Moving five daily midnight jobs—Toss review scraping, Google Search Console indexing, and Threads/X/TikTok posting—into Antigravity scheduled sidecar automations with declarative, version-controlled definitions."
 date: 2026-12-09 19:00:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 pin: false
 image:
   path: /assets/img/20261209_scheduled-sidecar-automations-migration/cover.jpg

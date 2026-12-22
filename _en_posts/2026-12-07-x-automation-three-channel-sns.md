@@ -2,7 +2,7 @@
 title: "Adding X to Our Midnight Automation: A 3-Channel SNS Pipeline"
 description: "Expanding our automated midnight marketing routine beyond Threads and TikTok by launching a new X (Twitter) account and scheduling 2 daily video posts."
 date: 2026-12-07 00:30:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 pin: false
 image:
   path: /assets/img/20261207_x-automation-three-channel-sns/cover.jpg

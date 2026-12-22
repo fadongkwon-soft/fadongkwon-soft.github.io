@@ -2,7 +2,7 @@
 title: "Splitting 130 Static Web-Play Game Bundles Out of My Blog Repository"
 description: "Why I moved over 130 instant web-play bundles into a dedicated GitHub Pages repository, and how I fixed the missing Play buttons across 131 game and app cards right after the migration."
 date: 2026-12-22 00:07:00 +0900
-categories: [Devlog, Web]
+categories: [Devlog, Engineering]
 pin: false
 image:
   path: /assets/img/20261222_web-play-repo-split-130-apps/cover.jpg

@@ -2,7 +2,7 @@
 title: "흐름을 끊지 않고 지표 올리기: 보상형·알림 동의·리뷰 UX 개선 기록"
 description: "한판 바둑의 보상형 힌트 넛지, 10 만들기와 AI 관상·손금의 알림 동의 및 리뷰 타이밍 조정, 로또 4종 앱의 입력 피커 개선까지 최근 일주일간 진행한 실전 UX 튜닝을 정리했습니다."
 date: 2026-12-22 00:17:00 +0900
-categories: [Devlog, UX]
+categories: [Devlog, Platform]
 tags: [UX개선, 보상형광고, 푸시알림, 리뷰유도, 1인개발자]
 pin: false
 image:

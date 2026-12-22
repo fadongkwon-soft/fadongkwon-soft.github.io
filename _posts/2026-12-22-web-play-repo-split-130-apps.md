@@ -2,7 +2,7 @@
 title: "블로그 저장소에서 130개 웹 플레이 게임 분리한 이야기"
 description: "정적 웹 플레이 번들이 130개를 넘어가면서 무거워진 블로그 저장소를 가볍게 만들기 위해 전용 플레이 저장소로 분리하고, 분리 직후 사라진 목록 카드의 '바로 하기' 버튼 131개를 복구한 기록입니다."
 date: 2026-12-22 00:07:00 +0900
-categories: [Devlog, Web]
+categories: [Devlog, Engineering]
 tags: [웹플레이, GitHubPages, Jekyll, 1인개발자, 개발일지]
 pin: false
 image:

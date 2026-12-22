@@ -2,7 +2,7 @@
 title: "한/영 10개 SNS 채널 동시 운영과 6개국어 유튜브 자막 자동 업로드"
 description: "기존 한국어 3채널 자동화에서 YouTube 쇼츠와 Instagram 릴스를 추가하고, 영어 전용 브라우저 프로파일을 분리해 한/영 총 10개 SNS 채널과 유튜브 6개국어 자막까지 한 번에 게시하는 글로벌 배포 구조를 완성했습니다."
 date: 2026-12-09 10:00:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 tags: [자동화, 마케팅, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:

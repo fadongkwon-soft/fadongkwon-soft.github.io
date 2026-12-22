@@ -2,7 +2,7 @@
 title: "Running 10 Bilingual SNS Channels Simultaneously with 6-Language YouTube Subtitles"
 description: "Expanding our social automation to YouTube Shorts and Instagram Reels, separating Korean and English browser profiles for 10 total channels, and automating 6-language subtitle uploads on YouTube."
 date: 2026-12-09 10:00:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 pin: false
 image:
   path: /assets/img/20261209_global-ten-channel-sns-automation/cover.jpg

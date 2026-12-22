@@ -2,7 +2,7 @@
 title: "Building a Unified Online Leaderboard for 57 Games on Cloudflare Workers + D1"
 description: "How I moved beyond Android-only Play Games Services by building a shared serverless leaderboard on Cloudflare Workers and D1, connecting Google Play, Apps in Toss, and web play across 57 games and 10 hubs."
 date: 2026-12-22 00:02:00 +0900
-categories: [Devlog, Architecture]
+categories: [Devlog, Engineering]
 pin: false
 image:
   path: /assets/img/20261222_cloudflare-d1-unified-leaderboard/cover.jpg

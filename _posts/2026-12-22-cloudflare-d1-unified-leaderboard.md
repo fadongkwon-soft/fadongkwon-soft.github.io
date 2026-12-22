@@ -2,7 +2,7 @@
 title: "Cloudflare Workers + D1으로 57개 게임 통합 온라인 랭킹 구축하기"
 description: "Google Play Games의 안드로이드 전용 한계를 넘어, 웹 플레이·앱인토스·안드로이드 세 환경이 점수를 공유하는 통합 온라인 랭킹 플랫폼을 Cloudflare Workers와 D1으로 만들고 57개 게임·10개 허브에 일괄 연동한 기록입니다."
 date: 2026-12-22 00:02:00 +0900
-categories: [Devlog, Architecture]
+categories: [Devlog, Engineering]
 tags: [Cloudflare, 리더보드, 웹플레이, 1인개발자, 개발일지]
 pin: false
 image:

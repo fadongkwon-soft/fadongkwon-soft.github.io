@@ -2,7 +2,7 @@
 title: "Polishing Wobbly Baseball: 16:9 Widescreen, Hitstop Feel, and Desktop Controls"
 description: "An update to the physics-based baseball game Wobbly Baseball bringing a wide 16:9 ballpark view, crisp hitstop impact frames, keyboard controls, and automatic background audio pause."
 date: 2026-12-22 00:32:00 +0900
-categories: [Devlog, Games]
+categories: [Devlog, Game]
 pin: false
 image:
   path: /assets/img/20261222_wobbly-baseball-widescreen-hitstop/cover.jpg

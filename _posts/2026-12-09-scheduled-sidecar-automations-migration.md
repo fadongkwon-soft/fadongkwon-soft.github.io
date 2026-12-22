@@ -2,7 +2,7 @@
 title: "자정 운영 루틴을 예약 자동화(Sidecar)로 전환하고 코드로 관리하기"
 description: "매일 자정 돌아가는 토스 후기 수집, 구글 색인 요청, Threads·X·TikTok 홍보 자동화를 Antigravity 예약 자동화(Sidecar)로 통합 이관하고, 선언적 설치 도구로 버전 관리하는 워크플로우를 정리했습니다."
 date: 2026-12-09 19:00:00 +0900
-categories: [Automation, Engineering]
+categories: [Devlog, Automation]
 tags: [자동화, AI에이전트, 안티그래비티, 워크플로우, 1인개발자, 개발일지]
 pin: false
 image:

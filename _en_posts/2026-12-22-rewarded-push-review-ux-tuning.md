@@ -2,7 +2,7 @@
 title: "Lifting Metrics Without Breaking Flow: Rewarded Ads, Push Consent, and Review UX Tuning"
 description: "A roundup of recent UX refinements across Quick Go, Make Ten, AI Face & Palm Reading, and four lotto apps—focusing on well-timed rewarded hints, push opt-ins, review gates, and smoother mobile pickers."
 date: 2026-12-22 00:17:00 +0900
-categories: [Devlog, UX]
+categories: [Devlog, Platform]
 pin: false
 image:
   path: /assets/img/20261222_rewarded-push-review-ux-tuning/cover.jpg
