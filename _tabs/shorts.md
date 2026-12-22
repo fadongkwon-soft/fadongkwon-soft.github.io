@@ -17,12 +17,12 @@ Four little Black Moor telescope-eye goldfish I raise next to my desk kept press
 
 ![Four Black Moor goldfish characters: Inky, Flip, Mochi, and Bubbles](/assets/img/kurodeme/characters.jpg)
 
-| Character | Signature Look | Personality |
-| :--- | :--- | :--- |
-| **Inky** | Tiny round gold glasses | Serious analyst who always gives commentary |
-| **Flip** | Red sports headband | Impatient challenger who brags too early |
-| **Mochi** | Chubby belly & green leaf hat | Laid-back foodie who only cares about pellets |
-| **Bubbles** | Smallest fish & yellow star clip | Dreamy baby goldfish blowing tiny bubbles |
+| Character | MBTI | Signature Look | Personality |
+| :--- | :---: | :--- | :--- |
+| **Inky** | `INTJ` | Tiny round gold glasses | Serious analyst who always gives commentary |
+| **Flip** | `ESTP` | Red sports headband | Impatient challenger who brags too early |
+| **Mochi** | `ISFP` | Chubby belly & green leaf hat | Laid-back foodie who only cares about pellets |
+| **Bubbles** | `INFP` | Smallest fish & yellow star clip | Dreamy baby goldfish blowing tiny bubbles |
 
 ## Watch & Play
 
