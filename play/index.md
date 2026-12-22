@@ -542,16 +542,38 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Whack the moles right on the beat</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="face-challenge ai 얼굴 챌린지 ai face challenge on-device camera challenges look away no laughing posture nag arcade">
+  <div class="play-card" data-topic="party" data-q="ai-cham ai 참참참 ai look away turn your head on the beat to dodge the ai finger party">
     <div class="play-head">
-      <a class="play-thumb" href="/play/face-challenge/" target="_blank" rel="noopener"><img src="/app-icons/face-challenge.png" alt="AI Face Challenge"></a>
+      <a class="play-thumb" href="/play/ai-cham/" target="_blank" rel="noopener"><img src="/app-icons/ai-cham.png" alt="AI Look Away"></a>
       <div class="play-title-wrap">
-        <b>AI Face Challenge</b>
-        <span class="play-badge badge-topic">Arcade</span>
+        <b>AI Look Away</b>
+        <span class="play-badge badge-topic">Party</span>
       </div>
     </div>
-    <p class="play-desc">On-device camera challenges — Look Away · No Laughing · Posture Nag</p>
-    <a class="play-btn" href="/play/face-challenge/" target="_blank" rel="noopener">▶ Play now</a>
+    <p class="play-desc">Turn your head on the beat to dodge the AI finger</p>
+    <a class="play-btn" href="/play/ai-cham/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="party" data-q="no-laugh 웃음 참기 챌린지 try not to laugh survive dad jokes voice filters face warps party">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/no-laugh/" target="_blank" rel="noopener"><img src="/app-icons/no-laugh.png" alt="Try Not to Laugh"></a>
+      <div class="play-title-wrap">
+        <b>Try Not to Laugh</b>
+        <span class="play-badge badge-topic">Party</span>
+      </div>
+    </div>
+    <p class="play-desc">Survive 100+ dad jokes, voice filters &amp; live face warps</p>
+    <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="life" data-q="turtle-neck 거북목 잔소리 알리미 turtle neck alert on-device posture reminder screen blur voice nags health">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/turtle-neck/" target="_blank" rel="noopener"><img src="/app-icons/turtle-neck.png" alt="Turtle Neck Alert"></a>
+      <div class="play-title-wrap">
+        <b>Turtle Neck Alert</b>
+        <span class="play-badge badge-topic">Life</span>
+      </div>
+    </div>
+    <p class="play-desc">On-device posture reminder with screen blur &amp; voice nags</p>
+    <a class="play-btn" href="/play/turtle-neck/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth tap anywhere to jam in tune one-hand synth pad lofi music arcade">
     <div class="play-head">

@@ -540,16 +540,38 @@ alt_url: /play/
     <p class="play-desc">음악 박자에 맞춰 두더지를 두드리는 리듬 게임</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="face-challenge ai 얼굴 챌린지 ai face challenge 카메라 앞에서 버텨봐 참참참 웃음 참기 거북목 감시 아케이드">
+  <div class="play-card" data-topic="party" data-q="ai-cham ai 참참참 ai look away 참 참 참 박자에 맞춰 고개를 돌리는 온디바이스 대결 복불복·파티">
     <div class="play-head">
-      <a class="play-thumb" href="/play/face-challenge/" target="_blank" rel="noopener"><img src="/app-icons/face-challenge.png" alt="AI 얼굴 챌린지"></a>
+      <a class="play-thumb" href="/play/ai-cham/" target="_blank" rel="noopener"><img src="/app-icons/ai-cham.png" alt="AI 참참참"></a>
       <div class="play-title-wrap">
-        <b>AI 얼굴 챌린지</b>
-        <span class="play-badge badge-topic">아케이드</span>
+        <b>AI 참참참</b>
+        <span class="play-badge badge-topic">복불복·파티</span>
       </div>
     </div>
-    <p class="play-desc">카메라 앞에서 버텨봐! 참참참 · 웃음 참기 · 거북목 감시</p>
-    <a class="play-btn" href="/play/face-challenge/" target="_blank" rel="noopener">▶ 바로 하기</a>
+    <p class="play-desc">참! 참! 참!! 박자에 맞춰 고개를 돌리는 온디바이스 대결</p>
+    <a class="play-btn" href="/play/ai-cham/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="party" data-q="no-laugh 웃음 참기 챌린지 try not to laugh 아재개그 100종 변조 보이스 얼굴 왜곡 복불복·파티">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/no-laugh/" target="_blank" rel="noopener"><img src="/app-icons/no-laugh.png" alt="웃음 참기 챌린지"></a>
+      <div class="play-title-wrap">
+        <b>웃음 참기 챌린지</b>
+        <span class="play-badge badge-topic">복불복·파티</span>
+      </div>
+    </div>
+    <p class="play-desc">아재개그 100종 + 랜덤 변조 보이스 + 실시간 얼굴 왜곡 폭격!</p>
+    <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="life" data-q="turtle-neck 거북목 잔소리 알리미 turtle neck alert 고개가 앞으로 나올 때마다 화면 블러 음성 잔소리 알림 건강·생활">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/turtle-neck/" target="_blank" rel="noopener"><img src="/app-icons/turtle-neck.png" alt="거북목 잔소리 알리미"></a>
+      <div class="play-title-wrap">
+        <b>거북목 잔소리 알리미</b>
+        <span class="play-badge badge-topic">생활·건강</span>
+      </div>
+    </div>
+    <p class="play-desc">고개가 앞으로 나올 때마다 화면 블러·음성 잔소리 알림</p>
+    <a class="play-btn" href="/play/turtle-neck/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth 아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기 음악 로파이 아케이드">
     <div class="play-head">
