@@ -586,6 +586,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Tap anywhere to jam in tune — one-hand synth pad</p>
     <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 wake combo alarm runaway button typing rhythm arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/snapwake/" target="_blank" rel="noopener"><img src="/app-icons/snapwake.png" alt="SnapWake"></a>
+      <div class="play-title-wrap">
+        <b>SnapWake</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">Clear a brutal 3-stage wake-up combo — runaway button, typing &amp; rhythm</p>
+    <a class="play-btn" href="/play/snapwake/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card" data-topic="arcade" data-q="merge-defense 합체 수비대 merge gate guards merge your guards and hold back the waves arcade">
     <div class="play-head">
       <a class="play-thumb" href="/play/merge-defense/" target="_blank" rel="noopener"><img src="/app-icons/merge-defense.png" alt="Merge Gate Guards"></a>

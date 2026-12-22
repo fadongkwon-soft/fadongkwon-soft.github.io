@@ -584,6 +584,17 @@ alt_url: /play/
     <p class="play-desc">아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기</p>
     <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 기상 콤보 도망가는 버튼 따라 치기 리듬 말하기 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/snapwake/" target="_blank" rel="noopener"><img src="/app-icons/snapwake.png" alt="정신차려 알람"></a>
+      <div class="play-title-wrap">
+        <b>정신차려 알람</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">도망가는 버튼·문구 따라 치기·리듬 3단계 극악 기상 콤보 챌린지</p>
+    <a class="play-btn" href="/play/snapwake/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card" data-topic="arcade" data-q="merge-defense 합체 수비대 merge gate guards 같은 수비대를 합쳐 키우고 몰려오는 적을 막아요 아케이드">
     <div class="play-head">
       <a class="play-thumb" href="/play/merge-defense/" target="_blank" rel="noopener"><img src="/app-icons/merge-defense.png" alt="합체 수비대"></a>
