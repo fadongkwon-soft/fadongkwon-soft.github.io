@@ -540,6 +540,17 @@ alt_url: /play/
     <p class="play-desc">음악 박자에 맞춰 두더지를 두드리는 리듬 게임</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="face-challenge ai 얼굴 챌린지 ai face challenge 카메라 앞에서 버텨봐 참참참 웃음 참기 거북목 감시 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/face-challenge/" target="_blank" rel="noopener"><img src="/app-icons/face-challenge.png" alt="AI 얼굴 챌린지"></a>
+      <div class="play-title-wrap">
+        <b>AI 얼굴 챌린지</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">카메라 앞에서 버텨봐! 참참참 · 웃음 참기 · 거북목 감시</p>
+    <a class="play-btn" href="/play/face-challenge/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth 아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기 음악 로파이 아케이드">
     <div class="play-head">
       <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="포켓 신스"></a>

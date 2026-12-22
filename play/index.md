@@ -542,6 +542,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Whack the moles right on the beat</p>
     <a class="play-btn" href="/play/rhythm-mole/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="face-challenge ai 얼굴 챌린지 ai face challenge on-device camera challenges look away no laughing posture nag arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/face-challenge/" target="_blank" rel="noopener"><img src="/app-icons/face-challenge.png" alt="AI Face Challenge"></a>
+      <div class="play-title-wrap">
+        <b>AI Face Challenge</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">On-device camera challenges — Look Away · No Laughing · Posture Nag</p>
+    <a class="play-btn" href="/play/face-challenge/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth tap anywhere to jam in tune one-hand synth pad lofi music arcade">
     <div class="play-head">
       <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="Pocket Synth"></a>
