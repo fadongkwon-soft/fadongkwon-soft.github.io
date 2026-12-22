@@ -11,11 +11,10 @@ alt_url: /about/
 permalink: /ko/about/
 ---
 
-![Fadongkwon Soft](/assets/img/about/Logo_w_text_3.png){: width="350" .normal}
-
+{% assign shorts_cnt = site.categories['Kurodeme Shorts'] | where_exp: 'p', 'p.youtube_id' | size %}
 {::nomarkdown}
 <style>
-.about-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 1.25rem 0 1.75rem; }
+.about-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1.75rem; }
 @media (max-width: 640px) { .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .about-stat { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.9rem 1rem; border-radius: 12px; border: 1px solid var(--main-border-color, rgba(128,128,128,.25)); background: var(--card-bg, transparent); text-decoration: none !important; transition: transform .15s ease, border-color .15s ease; }
 .about-stat:hover { transform: translateY(-2px); border-color: var(--link-color, #2563eb); }
@@ -40,7 +39,7 @@ permalink: /ko/about/
     <span class="about-stat-sub">설치 없이 브라우저 실행</span>
   </a>
   <a class="about-stat" href="/ko/shorts/">
-    <span class="about-stat-num">4마리</span>
+    <span class="about-stat-num">{{ shorts_cnt }}편</span>
     <span class="about-stat-label">SHORTS</span>
     <span class="about-stat-sub">구로데미 3D 숏폼 시리즈</span>
   </a>
@@ -48,6 +47,8 @@ permalink: /ko/about/
 {:/nomarkdown}
 
 ## 운영자 소개
+
+![Fadongkwon Soft](/assets/img/about/Logo_w_text_3.png){: width="320" .normal}
 
 안녕하세요. **파동권소프트(Fadongkwon Soft)**를 운영하는 1인 개발자입니다.
 

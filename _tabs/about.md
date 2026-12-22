@@ -11,11 +11,11 @@ permalink: /about/
 alt_url: /ko/about/
 ---
 
-![Fadongkwon Soft](/assets/img/about/Logo_w_text_3.png){: width="350" .normal}
-
+{% assign live_en = site.en_posts | where_exp: 'p', 'p.date <= site.time' %}
+{% assign shorts_cnt = live_en | where_exp: 'p', 'p.categories contains "Kurodeme Shorts" and p.youtube_id' | size %}
 {::nomarkdown}
 <style>
-.about-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 1.25rem 0 1.75rem; }
+.about-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem; margin: 0.5rem 0 1.75rem; }
 @media (max-width: 640px) { .about-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .about-stat { display: flex; flex-direction: column; gap: 0.2rem; padding: 0.9rem 1rem; border-radius: 12px; border: 1px solid var(--main-border-color, rgba(128,128,128,.25)); background: var(--card-bg, transparent); text-decoration: none !important; transition: transform .15s ease, border-color .15s ease; }
 .about-stat:hover { transform: translateY(-2px); border-color: var(--link-color, #2563eb); }
@@ -40,7 +40,7 @@ alt_url: /ko/about/
     <span class="about-stat-sub">Instant play in browser</span>
   </a>
   <a class="about-stat" href="/shorts/">
-    <span class="about-stat-num">4 Fish</span>
+    <span class="about-stat-num">{{ shorts_cnt }} eps</span>
     <span class="about-stat-label">SHORTS</span>
     <span class="about-stat-sub">Kurodeme 3D Shorts</span>
   </a>
@@ -48,6 +48,8 @@ alt_url: /ko/about/
 {:/nomarkdown}
 
 ## Who runs this
+
+![Fadongkwon Soft](/assets/img/about/Logo_w_text_3.png){: width="320" .normal}
 
 Hello. I'm the solo developer behind **Fadongkwon Soft**.
 
