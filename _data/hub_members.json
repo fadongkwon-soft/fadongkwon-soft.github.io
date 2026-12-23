@@ -12,7 +12,8 @@
     "rhythm-mole",
     "merge-defense",
     "fortune-tycoon",
-    "pocket-synth"
+    "pocket-synth",
+    "snapwake"
   ],
   "hub-board": [
     "janggi",
@@ -79,7 +80,8 @@
     "exercise-count",
     "stretch-routine",
     "food-calorie",
-    "child-growth"
+    "child-growth",
+    "turtle-neck"
   ],
   "hub-monsters": [
     "hangul-monsters",
@@ -93,7 +95,9 @@
     "draw-lots",
     "penalty-roulette",
     "marble-race",
-    "funny-meter"
+    "funny-meter",
+    "ai-cham",
+    "no-laugh"
   ],
   "hub-puzzle": [
     "sudoku",
