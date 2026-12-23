@@ -11,10 +11,10 @@ image:
 alt_url: /posts/pocket-synth/
 ---
 ## Info
-> **포켓 신스(Pocket Synth)** — 음악 이론 없이도 한 손으로 톡톡 두드리면 완성곡처럼 들리는 즉흥 연주 패드예요. 설치 없이 웹에서 바로 체험할 수 있고, Google Play 단독 앱은 현재 검토를 진행 중이에요(앱인토스 [파동권 오락실](/ko/posts/hub-arcade/) 수록도 함께 준비 중).
+> **포켓 신스(Pocket Synth)** — 음악 이론 없이도 한 손으로 톡톡 두드리면 완성곡처럼 들리는 즉흥 연주 패드예요. 설치 없이 웹에서 바로 체험하거나 Google Play 단독 앱으로 설치할 수 있고, 앱인토스 [파동권 오락실](/ko/posts/hub-arcade/) 수록도 함께 준비하고 있어요.
 {: .prompt-info }
 
-> ▶ **설치 없이 브라우저에서 바로 연주해보기**: [웹에서 바로 플레이](/play/pocket-synth/){: target="_blank" rel="noopener" }
+> ▶ **바로 체험하기**: [웹에서 바로 플레이](/play/pocket-synth/){: target="_blank" rel="noopener" } · [Google Play에서 받기](https://play.google.com/store/apps/details?id=com.fadongkwon.pocket_synth){: target="_blank" rel="noopener" }
 {: .prompt-tip }
 
 ## 이런 앱입니다
