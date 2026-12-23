@@ -12,7 +12,7 @@ struct_exempt: [images]
 tags: [game, android, synthesizer, lofi, music app, instrument, solo developer]
 ---
 ## Info
-> **Pocket Synth** — A one-hand interactive synthesizer pad that locks every tap to a pentatonic scale and chord progression so anyone can jam in seconds. Play right in your browser now, with a standalone Google Play release and [FDK Arcade](/posts/hub-arcade/) integration on the way.
+> **Pocket Synth** — A one-hand interactive synthesizer pad that locks every tap to a pentatonic scale and chord progression so anyone can jam in seconds. Play right in your browser now — the standalone Google Play release is currently in review, with [FDK Arcade](/posts/hub-arcade/) integration also on the way.
 {: .prompt-info }
 
 > ▶ **Try it right in your browser**: [Play online now](/play/pocket-synth/){: target="_blank" rel="noopener" }
