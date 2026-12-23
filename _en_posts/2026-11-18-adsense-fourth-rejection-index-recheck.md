@@ -2,7 +2,7 @@
 title: AdSense Rejection Number Four, and an Index Recount — I Applied Before Meeting My Own Conditions
 description: On November 3 I decided to hold off on reapplying because my conditions were not met. Then I reapplied anyway, and on November 16 it came back rejected for the same reason, "low value content." This post pays off two promises from earlier posts at once, to report the next result and to fill in the same table again in two to three weeks. I remeasured index counts and search clicks for October 25, November 3 and today the same way, recounted the post mix, and wrote down what applying before meeting the conditions actually showed
 image:
-  path: /assets/img/20261118_adsense-fourth-rejection-index-recheck/cover-en.png
+  path: /assets/img/20261118_adsense-fourth-rejection-index-recheck/cover.jpg
   alt: "AdSense rejection number four and an index recount"
 date: 2026-11-18 23:29:00 +0900
 categories: [Devlog, Troubleshooting]

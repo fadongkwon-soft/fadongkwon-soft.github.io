@@ -2,7 +2,7 @@
 title: Google Rejected My Appeal — This Is Where AdSense, AdMob and I Part Ways
 description: The publisher account appeal I filed on the night of November 18 was rejected at 1:04 p.m. on November 19, fifteen hours after an acknowledgment email said processing could take a week or more. Not a single line of reasoning. The account will not be reinstated, there will be no further payments, and I may not create a new account. Here are the plain facts — a process that withheld the cause while asking me to analyze it, publisher responsibility for traffic the publisher cannot see, three payment notices that contradict each other — along with my own share of the blame, what changes now, and what I would pass on to other solo developers
 image:
-  path: /assets/img/20261119_google-ads-appeal-rejected/cover-en.png
+  path: /assets/img/20261119_google-ads-appeal-rejected/cover.jpg
   alt: "Google rejected my appeal: the end of AdSense and AdMob"
 date: 2026-11-19 23:22:00 +0900
 categories: [Devlog, Retrospective]

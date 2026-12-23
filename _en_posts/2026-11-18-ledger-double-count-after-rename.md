@@ -2,7 +2,7 @@
 title: I Turned Apps Into Hubs and My Ledger Counted the Same Day Twice — When the ID Stays, the Name Changes, and a Refetch Rewrites the Past
 description: The day after converting nine Apps in Toss apps into hubs with an app info change, I found that in my revenue ledger four non-game hubs had the same day's revenue counted twice, once under the old name and once under the hub name, while five game hubs showed up under the wrong name. The internal ID never changed, the ledger's name table mapped one ID to one name, and every collection run re-downloads the last 14 days. Here is how a hub table with switch dates and a date-aware name function fixed it, how 2,441 rows became 2,408, and why names need validity periods
 image:
-  path: /assets/img/20261118_ledger-double-count-after-rename/cover-en.png
+  path: /assets/img/20261118_ledger-double-count-after-rename/cover.jpg
   alt: "Renamed into hubs, counted twice"
 date: 2026-11-18 23:33:00 +0900
 categories: [Devlog, Troubleshooting]

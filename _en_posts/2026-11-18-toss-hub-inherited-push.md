@@ -2,7 +2,7 @@
 title: "My Hub App Inherited the Old App's Push Notifications — What Else to Change When You Repurpose an App"
 description: "On Apps in Toss I turned an existing app into a hub through an app info change. The name and screens changed, but the notification consent sheet and the daily 8 p.m. push still carried the old lottery app's wording. Here is how I stopped the old push, the half-created draft left in the console after a creation error, the template code that is forced to start with the old app's name, why old consenters do not carry over to a new consent, and a checklist of what to review alongside any app info change"
 image:
-  path: /assets/img/20261118_toss-hub-inherited-push/cover-en.png
+  path: /assets/img/20261118_toss-hub-inherited-push/cover.jpg
   alt: My hub app inherited the old app's push notifications
 date: 2026-11-18 23:33:00 +0900
 categories: [Devlog, Platform]

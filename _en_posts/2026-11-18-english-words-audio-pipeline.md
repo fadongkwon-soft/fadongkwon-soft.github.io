@@ -2,7 +2,7 @@
 title: 6,146 Audio Clips for a 3,000-Word English App — From an Official Word List to Tiny MP3s, and the File Count That Stalled My Deploy
 description: "The 3,000 words in English Monsters come straight from the basic vocabulary table attached to Korea's national English curriculum. Meanings and example sentences were written by AI agents in 30 batches and reviewed separately, which led to 75 fixes. This post covers turning words, sentences and verb forms into 6,146 Edge TTS clips: an edge-tts 403, a silence filter that cut words in half, and why listening was silent during development. It ends with the GitHub Pages deploy that hit a 10-minute timeout when I put those clips on my site, and a second timeout I could not explain"
 image:
-  path: /assets/img/20261118_english-words-audio-pipeline/cover-en.png
+  path: /assets/img/20261118_english-words-audio-pipeline/cover.jpg
   alt: "6,146 audio clips for a 3,000-word English app"
 date: 2026-11-18 23:35:00 +0900
 categories: [Devlog, Automation]

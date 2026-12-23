@@ -2,7 +2,7 @@
 title: 21 Launch Incidents, Zero Errors — Three Months of a Solo Developer's Postmortems and the Launch Gate They Produced
 description: From August to November, shipping apps to Google Play and Apps in Toss, I hit 21 launch incidents, grouped here into five kinds — review, revenue, visibility, data and build. A privacy policy URL that returned 404, apps that went live with zero ad placements, zero push consents for three weeks, every custom analytics value silently dropped. What they share is that nothing ever threw an error. For each incident I note how long it went unnoticed, why it was missed and what prevents it now, then describe the resulting 72 automated checks and the 98-item evidence-backed checklist
 image:
-  path: /assets/img/20261108_launch-incidents/cover-en.png
+  path: /assets/img/20261108_launch-incidents/cover.jpg
   alt: "21 launch incidents, zero errors"
 date: 2026-11-08 01:15:00 +0900
 categories: [Devlog, Retrospective]

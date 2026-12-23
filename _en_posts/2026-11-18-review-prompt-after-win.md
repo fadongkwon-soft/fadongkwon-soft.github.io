@@ -2,7 +2,7 @@
 title: "One-Star Reviews Suddenly Piled Up — So the Rating Prompt Now Waits for a Win"
 description: "Three text-less one-star reviews landed on my Toss Gomoku mini app within three days. Lining the review dates up against traffic showed they fell on the three heaviest days of a growth-program inflow, and the shared rating gate was asking for a rating 1.5 seconds after every result screen, win or lose. This is how I changed the contract so each game passes good or bad and losses never trigger the prompt, rolled it into 65 games, and why I still cannot show the effect in numbers"
 image:
-  path: /assets/img/20261118_review-prompt-after-win/cover-en.png
+  path: /assets/img/20261118_review-prompt-after-win/cover.jpg
   alt: One-star reviews suddenly piled up — the rating prompt now waits for a win
 date: 2026-11-18 23:31:00 +0900
 categories: [Devlog, Troubleshooting]

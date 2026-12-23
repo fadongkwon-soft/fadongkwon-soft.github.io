@@ -2,7 +2,7 @@
 title: "Growth Program Results — 43,000 People Came In; a Week Later, 1% Still Visit Gomoku and 0.1% Tap Bird"
 description: "Through the Apps in Toss partner growth program, Gomoku and Tap Bird each received more than 20,000 new users over about eleven days. As promised, I pulled the return numbers from the console dashboards a week after the promotion ended. Of the users who first arrived during the program, 215 (1.0%) came back to Gomoku in the week after it ended, and 30 (0.14%) to Tap Bird. The D+7 boundary shows that returns during the program were driven by the reward. This post compares the results to the baseline and covers the age mismatch, the landing screen that was fixed too late, and the metrics I could not recover"
 image:
-  path: /assets/img/20261119_toss-growth-program-d7-result/cover-en.png
+  path: /assets/img/20261119_toss-growth-program-d7-result/cover.jpg
   alt: Growth program results — a week later, 1% for Gomoku and 0.1% for Tap Bird
 date: 2026-11-19 00:04:00 +0900
 categories: [Devlog, Platform]

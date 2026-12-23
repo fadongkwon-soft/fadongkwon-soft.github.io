@@ -2,7 +2,7 @@
 title: My App's Lunar Calendar Was China's — Checking 36,890 Days of Lunar Conversion and Why Whole Months Shift by a Day
 description: Before switching the saju (Four Pillars) calculation in Saju Lotto and Zodiac Pet to a manseryeok library built on the Korea Astronomy and Space Science Institute (KASI) calendar, I compared the old converter day by day over 36,890 days from 1930 to 2030. 1,319 days (3.6%) differed, all in 44 stretches where an entire lunar month started one day early. Computing the new moon separately showed that in 42 of them the new moon fell between midnight and 1 AM Korea time, still the previous evening in Beijing. The old converter was effectively a Chinese lunar table; the remaining two stretches were leap-month placement differences in 2012 and 2017. Year and month pillars differed in only 35 of 442,680 cases, all within minutes of a solar term
 image:
-  path: /assets/img/20261108_lunar-calendar-kasi/cover-en.png
+  path: /assets/img/20261108_lunar-calendar-kasi/cover.jpg
   alt: "My lunar calendar was China's"
 date: 2026-11-08 01:29:00 +0900
 categories: [Devlog, Troubleshooting]

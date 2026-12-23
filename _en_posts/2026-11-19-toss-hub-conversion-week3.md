@@ -2,7 +2,7 @@
 title: Three Weeks After the Hub Switch — I Refilled the Same Table, Everyone Shrank Together, and Return Visits Are Still Too Small to Read
 description: On October 26 I turned nine existing Apps in Toss mini apps into hubs, and in the week-one post I promised to refill the same table at week three. Using the same definitions, daily users went from 179 in week one to 153 in week two and 111 in week three, but apps I never converted dropped by a similar amount. Next-day return moved 2.0%, 1.2%, 2.8%, with numerators of only 11 to 19 people, so it has no direction yet. Ad impressions per user rose again on the game hubs, mostly because of one hub, and only about one in six benefits-tab visitors still finishes the mission. A control group also showed that half of my week-one explanation for the three-day dip after the switch was wrong
 image:
-  path: /assets/img/20261119_toss-hub-conversion-week3/cover-en.png
+  path: /assets/img/20261119_toss-hub-conversion-week3/cover.jpg
   alt: Three weeks after converting nine Apps in Toss mini apps into hubs
 date: 2026-11-19 00:11:00 +0900
 categories: [Devlog, Platform]

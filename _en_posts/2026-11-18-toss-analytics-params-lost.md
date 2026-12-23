@@ -2,7 +2,7 @@
 title: My Event Logs Were Quietly Wrong — Why Every Custom Value in My Apps in Toss Analytics Went Missing for Six Weeks
 description: The entry event I added to measure growth program traffic logged 55 times in a day, while the SDK's own screen log recorded 1,070 on the same day. I almost wrote it off as "events always undercount," but on a second look my wrapper's logEvent was passing values in a shape that did not match the SDK contract. Every custom value such as mode, difficulty and result was dropped, and the same code sat in 25 wrappers. How I confirmed the contract from the SDK's type definitions and source, why I concluded revenue was not affected, the numbers after fixing two apps first, and how to verify an API that never throws by cross-checking it
 image:
-  path: /assets/img/20261118_toss-analytics-params-lost/cover-en.png
+  path: /assets/img/20261118_toss-analytics-params-lost/cover.jpg
   alt: "My event logs were quietly wrong"
 date: 2026-11-18 23:41:00 +0900
 categories: [Devlog, Troubleshooting]

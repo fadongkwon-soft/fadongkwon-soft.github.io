@@ -2,7 +2,7 @@
 title: Why I Shelved My Festival Calendar App — I Should Have Counted the Data's Future Before Building It
 description: "I finished building a festival calendar app on Korean public data for my Weekend Life hub, then found that only 36 of its 1,095 festivals were still ahead. This post covers a dataset that gains rows only after festivals end, the stop criterion I had written into the design doc, how I tested an AI agent's suggestion to fill the calendar with last year's dates against 74 pairs of the same festival and withdrew it, and the switch to a recreation forest map. The point is to count rows dated after today, not rows in total"
 image:
-  path: /assets/img/20261118_festival-calendar-dropped/cover-en.png
+  path: /assets/img/20261118_festival-calendar-dropped/cover.jpg
   alt: "Why I shelved my festival calendar app"
 date: 2026-11-18 23:38:00 +0900
 categories: [Devlog, Retrospective]

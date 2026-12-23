@@ -2,7 +2,7 @@
 title: A Guide to Google Play's Trader Status Declaration — the February 1, 2027 Deadline, Once per Account and Once per App, and How I Did 88 Apps in Two Days
 description: Google Play now requires every developer account worldwide to declare whether it is a trader or a non-trader. The deadline is February 1, 2027, and missing it can mean blocked app updates or removal from Google Play globally. If you declare as a trader, you must also declare again for every app and submit each for review. This post covers who counts as a trader, what becomes public on the store from March 2027, where to do it in Play Console, and the pre-review check error I hit while finishing 88 apps in two days, plus the workaround
 image:
-  path: /assets/img/20261108_play-trader-status/cover-en.png
+  path: /assets/img/20261108_play-trader-status/cover.jpg
   alt: "Google Play trader status declaration guide"
 date: 2026-11-08 01:42:00 +0900
 categories: [Devlog, Platform]

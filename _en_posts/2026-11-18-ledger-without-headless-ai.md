@@ -2,7 +2,7 @@
 title: Taking the Headless AI Out of My Revenue Collector — How Python Ended Up Talking to the Apps in Toss Console MCP Server Directly
 description: The two Toss steps of my daily revenue collection command died because an AI agent hit its weekly usage limit. I had assumed the console's MCP server could only be reached through an AI client, so my collector was launching a headless AI just to make tool calls on its behalf. The server's public auth metadata turned out to describe standard OAuth with PKCE for public clients, so I switched to a Python client built only on the standard library. Here is the switch, the fake-server tests, before and after timings measured on the same day under the same conditions, and why a zero right after midnight was not a collection error
 image:
-  path: /assets/img/20261118_ledger-without-headless-ai/cover-en.png
+  path: /assets/img/20261118_ledger-without-headless-ai/cover.jpg
   alt: "Taking the AI out of my revenue collector"
 date: 2026-11-18 23:31:00 +0900
 categories: [Devlog, Automation]

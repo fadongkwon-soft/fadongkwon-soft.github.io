@@ -2,7 +2,7 @@
 title: My Ad Account Was Disabled a Second Time — The Investigation and Appeal, Written Before Any Result
 description: On the morning of November 18 the publisher account behind my AdMob apps was disabled for "invalid traffic or policy violations." Unlike the first suspension in August, this time there was an appeal form, and I filed it that night. There is no result yet. How I found the anomaly in a ledger of daily impressions and clicks, the five hypotheses I raised and ruled out with evidence, the estimate I reached by checking Play install stats, what I wrote into a form capped at 1,000 characters per field, and where the four promised fixes stand now
 image:
-  path: /assets/img/20261118_admob-account-disabled-appeal/cover-en.png
+  path: /assets/img/20261118_admob-account-disabled-appeal/cover.jpg
   alt: "Ad account disabled a second time: investigation and appeal"
 date: 2026-11-18 23:26:00 +0900
 categories: [Devlog, Troubleshooting]

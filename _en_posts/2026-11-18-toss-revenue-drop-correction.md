@@ -2,7 +2,7 @@
 title: "Correcting My October Toss Revenue Analysis — It Was Not a Decline, an 18-Day Spike Had Ended"
 description: "On October 25 I described my falling Toss ad revenue as one app losing its All-tab new users while returning users held steady. Adding two more weeks of data on November 6 changed the picture: Reaction Challenge had mostly returned to its late-September level after an 18-day All-tab surge that began on October 1, and the claim that returning users held steady was wrong. Here are the rejected hypotheses and their evidence, the sentences I got wrong, and what I still do not know, all dated"
 image:
-  path: /assets/img/20261118_toss-revenue-drop-correction/cover-en.png
+  path: /assets/img/20261118_toss-revenue-drop-correction/cover.jpg
   alt: Correcting my October Toss revenue analysis — a spike ended, not a decline
 date: 2026-11-18 23:44:00 +0900
 categories: [Devlog, Platform]

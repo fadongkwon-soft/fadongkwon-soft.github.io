@@ -2,7 +2,7 @@
 title: "I Answered \"Yes, Violence\" on the Content Rating Questionnaire — The IARC Ratings of a Ragdoll Baseball Game"
 description: "I had answered almost every Google Play content rating (IARC) questionnaire with all No. With Wobbly Baseball, where you knock down a human-shaped ragdoll with baseballs, an AI agent paused the submission because No might not be true. Answering Yes to cartoon violence honestly still gave GRAC All Ages and PEGI 3. Here are the answers question by question, the result from each rating board, why only Taiwan came out higher, two other apps corrected on the same principle, and the steps I now follow to declare honestly. These are cases from my own apps, not legal or policy advice"
 image:
-  path: /assets/img/20261118_iarc-cartoon-violence-rating/cover-en.png
+  path: /assets/img/20261118_iarc-cartoon-violence-rating/cover.jpg
   alt: "Answering yes to violence on the IARC questionnaire"
 date: 2026-11-18 23:41:00 +0900
 categories: [Devlog, Platform]
