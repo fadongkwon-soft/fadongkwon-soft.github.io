@@ -1,6 +1,6 @@
 ---
-title: "Picking Up the PIN Mailer at Dongan Youth Office: One Final Goodbye to AdSense"
-description: "Days after my account termination notice, I walked over to Dongan Youth Office to pick up my Google AdSense PIN mailer. Entering the PIN, clearing Singapore tax info, and closing the chapter for good."
+title: "Picking Up the PIN Mailer at My Virtual Office: One Final Goodbye to AdSense"
+description: "Days after my account termination notice, I drove over to my virtual office to pick up my Google AdSense PIN mailer. Entering the PIN, clearing Singapore tax info, and closing the chapter for good."
 date: 2026-12-24 18:45:00 +0900
 categories: [Devlog, Retrospective]
 image:
@@ -11,12 +11,12 @@ alt_url: /ko/posts/adsense-pin-farewell/
 tags: [google-play, admob, adsense, pin-verification, solo-developer, devlog]
 ---
 
-On the afternoon of December 24, 2026—Christmas Eve—I made a quick trip to the Dongan Youth Office to pick up one last piece of mail.
+On the afternoon of December 24, 2026—Christmas Eve—I drove over to my virtual office to pick up one last piece of mail.
 
 It was the **Google AdSense PIN verification mailer**, routed all the way through Malaysia's international postal hub.
 
 ![Blurred photo of the Google AdSense PIN mailer envelope](/assets/img/20261224_adsense-pin-farewell/pin-mail.jpg){: .w-75 .normal }
-_The Google AdSense PIN mailer picked up at Dongan Youth Office. Name, address, and tracking reference have been blurred._
+_The Google AdSense PIN mailer picked up at my virtual office. Name, address, and tracking reference have been blurred._
 
 ---
 
@@ -24,7 +24,7 @@ _The Google AdSense PIN mailer picked up at Dongan Youth Office. Name, address, 
 
 Just a few days ago on December 21, after my second appeal came back with the exact same copy-paste rejection, I wrote about [saying goodbye to Google AdSense and AdMob for good](/posts/google-adsense-admob-goodbye/).
 
-Part of me wondered whether it was even worth walking over to collect this white envelope for an account that had already been permanently terminated. Still, if there was any finalized balance earned before the shutdown, I wanted to see the administrative side through to the end.
+Part of me wondered whether it was even worth driving over to collect this white envelope for an account that had already been permanently terminated. Still, if there was any finalized balance earned before the shutdown, I wanted to see the administrative side through to the end.
 
 I tore along the perforated edges under the blue postmark stamp and typed in the six-digit PIN.
 
