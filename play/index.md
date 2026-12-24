@@ -564,6 +564,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Survive 100+ dad jokes, voice filters &amp; live face warps</p>
     <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="life" data-q="body-rush 바디러시 bodyrush ar motion workout catch run box head kpop dance fitness health camera">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/body-rush/" target="_blank" rel="noopener"><img src="/app-icons/body-rush.png" alt="BodyRush"></a>
+      <div class="play-title-wrap">
+        <b>BodyRush</b>
+        <span class="play-badge badge-topic">Life</span>
+      </div>
+    </div>
+    <p class="play-desc">7 front-camera AR motion workout games — catch, run, box, head &amp; K-POP dance</p>
+    <a class="play-btn" href="/play/body-rush/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card" data-topic="life" data-q="turtle-neck 거북목 잔소리 알리미 turtle neck alert on-device posture reminder screen blur voice nags health">
     <div class="play-head">
       <a class="play-thumb" href="/play/turtle-neck/" target="_blank" rel="noopener"><img src="/app-icons/turtle-neck.png" alt="Turtle Neck Alert"></a>
