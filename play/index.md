@@ -564,6 +564,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Survive 100+ dad jokes, voice filters &amp; live face warps</p>
     <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="life" data-q="dotpocket 도트포켓 retro toy camera receipt film dot 2003 vga filter photo life">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/dotpocket/" target="_blank" rel="noopener"><img src="/app-icons/dotpocket.png" alt="DotPocket"></a>
+      <div class="play-title-wrap">
+        <b>DotPocket</b>
+        <span class="play-badge badge-topic">Life</span>
+      </div>
+    </div>
+    <p class="play-desc">1-tap retro toy camera: receipt · film · 4-shade dot &amp; 2003 VGA</p>
+    <a class="play-btn" href="/play/dotpocket/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card" data-topic="life" data-q="body-rush 바디러시 bodyrush ar motion workout catch run box head kpop dance fitness health camera">
     <div class="play-head">
       <a class="play-thumb" href="/play/body-rush/" target="_blank" rel="noopener"><img src="/app-icons/body-rush.png" alt="BodyRush"></a>

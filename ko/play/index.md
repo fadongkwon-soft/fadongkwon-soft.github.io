@@ -562,6 +562,17 @@ alt_url: /play/
     <p class="play-desc">아재개그 100종 + 랜덤 변조 보이스 + 실시간 얼굴 왜곡 폭격!</p>
     <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="life" data-q="dotpocket 도트포켓 영수증 일회용 필름 4색 도트 2003 피처폰 감성 레트로 카메라 사진 필터 생활·건강">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/dotpocket/" target="_blank" rel="noopener"><img src="/app-icons/dotpocket.png" alt="도트포켓"></a>
+      <div class="play-title-wrap">
+        <b>도트포켓</b>
+        <span class="play-badge badge-topic">생활·건강</span>
+      </div>
+    </div>
+    <p class="play-desc">영수증·일회용 필름·4색 도트·2003 피처폰 감성의 1-탭 레트로 카메라</p>
+    <a class="play-btn" href="/play/dotpocket/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card" data-topic="life" data-q="body-rush 바디러시 bodyrush 몸으로 부수고 피하고 춤춰라 전면 카메라 7종 AR 모션 홈트 운동 댄스 복싱 러닝 생활·건강">
     <div class="play-head">
       <a class="play-thumb" href="/play/body-rush/" target="_blank" rel="noopener"><img src="/app-icons/body-rush.png" alt="바디러시"></a>
