@@ -9,7 +9,7 @@ image:
   path: /assets/img/20261224_kurodeme-ep07-penalty-roulette/cover.jpg
   alt: 어항 속에서 룰렛 결과를 초조하게 바라보는 빨간 헤어밴드 파닥이와 친구들 3D 일러스트
 alt_url: /posts/kurodeme-ep07-penalty-roulette/
-youtube_id: wzOxJec82II
+youtube_id: LSLpYufJ_r8
 play_url: https://fadongkwon.com/play/penalty-roulette/
 ---
 
@@ -17,7 +17,7 @@ play_url: https://fadongkwon.com/play/penalty-roulette/
 
 ## 7화 영상 보기
 
-{% include embed/youtube.html id='wzOxJec82II' %}
+{% include embed/youtube.html id='LSLpYufJ_r8' %}
 
 제안한 본인이 걸려버리자 억울해하는 파닥이와 옆에서 웃음을 터뜨리는 몽글이·깜지·통통이의 반응이 이번 편의 포인트입니다.
 

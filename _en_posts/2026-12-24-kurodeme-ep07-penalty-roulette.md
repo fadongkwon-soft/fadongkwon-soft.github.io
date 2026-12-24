@@ -10,7 +10,7 @@ image:
 permalink: /posts/kurodeme-ep07-penalty-roulette/
 alt_url: /ko/posts/kurodeme-ep07-penalty-roulette/
 struct_exempt: [links, liquid]
-youtube_id: qIe-vQUaUwA
+youtube_id: M7Z86Wrg6tg
 play_url: https://fadongkwon.com/play/penalty-roulette/
 tags: [kurodeme, shorts, penalty-roulette, web-play, solo-developer]
 ---
@@ -19,7 +19,7 @@ Episode 7 of the Kurodeme goldfish series stars **Flip**, the one in the red spo
 
 ## Watch Episode 7
 
-{% include embed/youtube.html id='qIe-vQUaUwA' %}
+{% include embed/youtube.html id='M7Z86Wrg6tg' %}
 
 Inky calmly sets up the slices, baby Bubbles gleefully calls out the result, and Flip protests why the guy who suggested the wheel has to be the one cleaning the tank.
 
