@@ -12,7 +12,6 @@
     "rhythm-mole",
     "merge-defense",
     "fortune-tycoon",
-    "pocket-synth",
     "snapwake"
   ],
   "hub-board": [
@@ -136,6 +135,11 @@
     "archery",
     "hoop-shot",
     "wobbly-baseball"
+  ],
+  "hub-studio": [
+    "dotpocket",
+    "pocket-synth",
+    "tukmemo"
   ],
   "hub-weekend": [
     "travel-season",
