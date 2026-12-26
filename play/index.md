@@ -15,13 +15,13 @@ Mini games and learning games you can try right here, no install needed. They wo
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="Search games or tools..." aria-label="Search games or tools..."></div>
-    <span class="play-count">122 apps</span>
+    <span class="play-count">124 apps</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">All<span>122</span></button>
+  <button type="button" class="play-tab active" data-topic="all">All<span>124</span></button>
   <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>14</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
   <button type="button" class="play-tab" data-topic="brain">Brain<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">Knowledge<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">Fortune<span>9</span></button>
@@ -33,6 +33,7 @@ Mini games and learning games you can try right here, no install needed. They wo
   <button type="button" class="play-tab" data-topic="siege">Siege<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">Health<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">Weekend<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="studio">Studio<span>4</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -564,12 +565,23 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Survive 100+ dad jokes, voice filters &amp; live face warps</p>
     <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card" data-topic="life" data-q="dotpocket 도트포켓 retro toy camera receipt film dot 2003 vga filter photo life">
+  <div class="play-card is-hub" data-topic="studio" data-q="hub-studio 파동권 스튜디오 fdk studio retro camera pocket synth instant notes creative tools studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="FDK Studio"></a>
+      <div class="play-title-wrap">
+        <b>FDK Studio</b>
+        <span class="play-badge badge-hub">Studio Hub · 3</span>
+      </div>
+    </div>
+    <p class="play-desc">Retro camera · pocket synth &amp; instant notes in one app</p>
+    <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="dotpocket 도트포켓 retro toy camera receipt film dot 2003 vga filter photo studio">
     <div class="play-head">
       <a class="play-thumb" href="/play/dotpocket/" target="_blank" rel="noopener"><img src="/app-icons/dotpocket.png" alt="DotPocket"></a>
       <div class="play-title-wrap">
         <b>DotPocket</b>
-        <span class="play-badge badge-topic">Life</span>
+        <span class="play-badge badge-topic">Studio</span>
       </div>
     </div>
     <p class="play-desc">1-tap retro toy camera: receipt · film · 4-shade dot &amp; 2003 VGA</p>
@@ -597,16 +609,27 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">On-device posture reminder with screen blur &amp; voice nags</p>
     <a class="play-btn" href="/play/turtle-neck/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth tap anywhere to jam in tune one-hand synth pad lofi music arcade">
+  <div class="play-card" data-topic="studio" data-q="pocket-synth 포켓 신스 pocket synth tap anywhere to jam in tune one-hand synth pad lofi music studio">
     <div class="play-head">
       <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="Pocket Synth"></a>
       <div class="play-title-wrap">
         <b>Pocket Synth</b>
-        <span class="play-badge badge-topic">Arcade</span>
+        <span class="play-badge badge-topic">Studio</span>
       </div>
     </div>
     <p class="play-desc">Tap anywhere to jam in tune — one-hand synth pad</p>
     <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="tukmemo 툭메모 tukmemo ultra-fast minimalist notes daily checklist routine memo studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/tukmemo/" target="_blank" rel="noopener"><img src="/app-icons/tukmemo.png" alt="TukMemo"></a>
+      <div class="play-title-wrap">
+        <b>TukMemo</b>
+        <span class="play-badge badge-topic">Studio</span>
+      </div>
+    </div>
+    <p class="play-desc">Ultra-fast minimalist notes &amp; daily checklist</p>
+    <a class="play-btn" href="/play/tukmemo/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 wake combo alarm runaway button typing rhythm arcade">
     <div class="play-head">

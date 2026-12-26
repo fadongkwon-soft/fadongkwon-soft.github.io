@@ -13,13 +13,13 @@ alt_url: /play/
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
-    <span class="play-count">122개</span>
+    <span class="play-count">124개</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체<span>122</span></button>
+  <button type="button" class="play-tab active" data-topic="all">전체<span>124</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>14</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
   <button type="button" class="play-tab" data-topic="brain">두뇌<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">상식·학습<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">운세·로또<span>9</span></button>
@@ -31,6 +31,7 @@ alt_url: /play/
   <button type="button" class="play-tab" data-topic="siege">공성전<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">건강<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">주말·지도<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="studio">스튜디오<span>4</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -562,12 +563,23 @@ alt_url: /play/
     <p class="play-desc">아재개그 100종 + 랜덤 변조 보이스 + 실시간 얼굴 왜곡 폭격!</p>
     <a class="play-btn" href="/play/no-laugh/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card" data-topic="life" data-q="dotpocket 도트포켓 영수증 일회용 필름 4색 도트 2003 피처폰 감성 레트로 카메라 사진 필터 생활·건강">
+  <div class="play-card is-hub" data-topic="studio" data-q="hub-studio 파동권 스튜디오 fdk studio 레트로 카메라 즉흥 악기 초고속 메모 도구 모음 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="파동권 스튜디오"></a>
+      <div class="play-title-wrap">
+        <b>파동권 스튜디오</b>
+        <span class="play-badge badge-hub">스튜디오 허브 · 3종</span>
+      </div>
+    </div>
+    <p class="play-desc">레트로 카메라·즉흥 악기·초고속 메모 도구 3종을 한 앱에</p>
+    <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="dotpocket 도트포켓 영수증 일회용 필름 4색 도트 2003 피처폰 감성 레트로 카메라 사진 필터 스튜디오">
     <div class="play-head">
       <a class="play-thumb" href="/play/dotpocket/" target="_blank" rel="noopener"><img src="/app-icons/dotpocket.png" alt="도트포켓"></a>
       <div class="play-title-wrap">
         <b>도트포켓</b>
-        <span class="play-badge badge-topic">생활·건강</span>
+        <span class="play-badge badge-topic">스튜디오</span>
       </div>
     </div>
     <p class="play-desc">영수증·일회용 필름·4색 도트·2003 피처폰 감성의 1-탭 레트로 카메라</p>
@@ -595,16 +607,27 @@ alt_url: /play/
     <p class="play-desc">고개가 앞으로 나올 때마다 화면 블러·음성 잔소리 알림</p>
     <a class="play-btn" href="/play/turtle-neck/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="pocket-synth 포켓 신스 pocket synth 아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기 음악 로파이 아케이드">
+  <div class="play-card" data-topic="studio" data-q="pocket-synth 포켓 신스 pocket synth 아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기 음악 로파이 스튜디오">
     <div class="play-head">
       <a class="play-thumb" href="/play/pocket-synth/" target="_blank" rel="noopener"><img src="/app-icons/pocket-synth.png" alt="포켓 신스"></a>
       <div class="play-title-wrap">
         <b>포켓 신스</b>
-        <span class="play-badge badge-topic">아케이드</span>
+        <span class="play-badge badge-topic">스튜디오</span>
       </div>
     </div>
     <p class="play-desc">아무 데나 톡톡 누르면 완성되는 한 손 즉흥 악기</p>
     <a class="play-btn" href="/play/pocket-synth/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="tukmemo 툭메모 tukmemo 생각나면 바로 툭 적어두는 초고속 미니멀 메모 할일 루틴 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/tukmemo/" target="_blank" rel="noopener"><img src="/app-icons/tukmemo.png" alt="툭메모"></a>
+      <div class="play-title-wrap">
+        <b>툭메모</b>
+        <span class="play-badge badge-topic">스튜디오</span>
+      </div>
+    </div>
+    <p class="play-desc">생각나면 바로 툭 적어두는 초고속 미니멀 메모·할 일</p>
+    <a class="play-btn" href="/play/tukmemo/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 기상 콤보 도망가는 버튼 따라 치기 리듬 말하기 아케이드">
     <div class="play-head">
