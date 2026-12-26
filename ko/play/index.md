@@ -13,10 +13,10 @@ alt_url: /play/
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
-    <span class="play-count">124개</span>
+    <span class="play-count">128개</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체<span>124</span></button>
+  <button type="button" class="play-tab active" data-topic="all">전체<span>128</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
   <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
@@ -31,7 +31,7 @@ alt_url: /play/
   <button type="button" class="play-tab" data-topic="siege">공성전<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">건강<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">주말·지도<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="studio">스튜디오<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="studio">스튜디오<span>8</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -568,11 +568,55 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="파동권 스튜디오"></a>
       <div class="play-title-wrap">
         <b>파동권 스튜디오</b>
-        <span class="play-badge badge-hub">스튜디오 허브 · 3종</span>
+        <span class="play-badge badge-hub">스튜디오 허브 · 7종</span>
       </div>
     </div>
-    <p class="play-desc">레트로 카메라·즉흥 악기·초고속 메모 도구 3종을 한 앱에</p>
+    <p class="play-desc">레트로 카메라·네컷·그림판·악기·백색소음·뽀모도로·메모 7종을 한 앱에</p>
     <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="retro-photobooth 레트로 네컷 포토부스 4컷 카메라 프레임 필름 필터 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/retro-photobooth/" target="_blank" rel="noopener"><img src="/app-icons/retro-photobooth.png" alt="레트로 네컷"></a>
+      <div class="play-title-wrap">
+        <b>레트로 네컷</b>
+        <span class="play-badge badge-topic">스튜디오</span>
+      </div>
+    </div>
+    <p class="play-desc">3초 타이머 4컷 촬영·5종 프레임의 레트로 포토부스</p>
+    <a class="play-btn" href="/play/retro-photobooth/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="pixel-paint 픽셀 그림판 도트 아트 8x8 16x16 32x32 대칭 팔레트 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/pixel-paint/" target="_blank" rel="noopener"><img src="/app-icons/pixel-paint.png" alt="픽셀 그림판"></a>
+      <div class="play-title-wrap">
+        <b>픽셀 그림판</b>
+        <span class="play-badge badge-topic">스튜디오</span>
+      </div>
+    </div>
+    <p class="play-desc">8×8~32×32 캔버스에 손가락으로 톡톡 그리는 도트 그림판</p>
+    <a class="play-btn" href="/play/pixel-paint/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="lofi-mixer 로파이 백색소음 믹서 빗소리 모닥불 파도 카페 ASMR 집중 수면 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/lofi-mixer/" target="_blank" rel="noopener"><img src="/app-icons/lofi-mixer.png" alt="로파이 백색소음 믹서"></a>
+      <div class="play-title-wrap">
+        <b>로파이 백색소음 믹서</b>
+        <span class="play-badge badge-topic">스튜디오</span>
+      </div>
+    </div>
+    <p class="play-desc">빗소리·모닥불·파도·로파이 패드 7채널 실시간 사운드 믹서</p>
+    <a class="play-btn" href="/play/lofi-mixer/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="vibe-pomodoro 감성 뽀모도로 집중 타이머 공부 빗소리 테마 생산성 스튜디오">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/vibe-pomodoro/" target="_blank" rel="noopener"><img src="/app-icons/vibe-pomodoro.png" alt="감성 뽀모도로"></a>
+      <div class="play-title-wrap">
+        <b>감성 뽀모도로</b>
+        <span class="play-badge badge-topic">스튜디오</span>
+      </div>
+    </div>
+    <p class="play-desc">4종 감성 테마·빗소리와 함께하는 아날로그 집중 타이머</p>
+    <a class="play-btn" href="/play/vibe-pomodoro/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="studio" data-q="dotpocket 도트포켓 영수증 일회용 필름 4색 도트 2003 피처폰 감성 레트로 카메라 사진 필터 스튜디오">
     <div class="play-head">

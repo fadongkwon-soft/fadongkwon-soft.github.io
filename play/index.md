@@ -15,10 +15,10 @@ Mini games and learning games you can try right here, no install needed. They wo
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="Search games or tools..." aria-label="Search games or tools..."></div>
-    <span class="play-count">124 apps</span>
+    <span class="play-count">128 apps</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">All<span>124</span></button>
+  <button type="button" class="play-tab active" data-topic="all">All<span>128</span></button>
   <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
   <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
@@ -33,7 +33,7 @@ Mini games and learning games you can try right here, no install needed. They wo
   <button type="button" class="play-tab" data-topic="siege">Siege<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">Health<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">Weekend<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="studio">Studio<span>4</span></button>
+  <button type="button" class="play-tab" data-topic="studio">Studio<span>8</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -570,11 +570,55 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="FDK Studio"></a>
       <div class="play-title-wrap">
         <b>FDK Studio</b>
-        <span class="play-badge badge-hub">Studio Hub · 3</span>
+        <span class="play-badge badge-hub">Studio Hub · 7</span>
       </div>
     </div>
-    <p class="play-desc">Retro camera · pocket synth &amp; instant notes in one app</p>
+    <p class="play-desc">7 creative tools: retro cam · 4-cut · pixel art · synth · lo-fi · timer &amp; notes</p>
     <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="retro-photobooth 레트로 네컷 retro 4-cut photo booth strip camera film filter studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/retro-photobooth/" target="_blank" rel="noopener"><img src="/app-icons/retro-photobooth.png" alt="Retro 4-Cut"></a>
+      <div class="play-title-wrap">
+        <b>Retro 4-Cut</b>
+        <span class="play-badge badge-topic">Studio</span>
+      </div>
+    </div>
+    <p class="play-desc">1-tap 4-cut retro photo booth with 5 frames &amp; film filters</p>
+    <a class="play-btn" href="/play/retro-photobooth/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="pixel-paint 픽셀 그림판 pixel paint dot art editor 8x8 16x16 32x32 mirror palette studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/pixel-paint/" target="_blank" rel="noopener"><img src="/app-icons/pixel-paint.png" alt="Pixel Paint"></a>
+      <div class="play-title-wrap">
+        <b>Pixel Paint</b>
+        <span class="play-badge badge-topic">Studio</span>
+      </div>
+    </div>
+    <p class="play-desc">Draw retro pixel art with mirror mode &amp; curated palettes</p>
+    <a class="play-btn" href="/play/pixel-paint/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="lofi-mixer 로파이 백색소음 믹서 lofi noise mixer rain fire ocean ambient focus sleep studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/lofi-mixer/" target="_blank" rel="noopener"><img src="/app-icons/lofi-mixer.png" alt="Lo-Fi Noise Mixer"></a>
+      <div class="play-title-wrap">
+        <b>Lo-Fi Noise Mixer</b>
+        <span class="play-badge badge-topic">Studio</span>
+      </div>
+    </div>
+    <p class="play-desc">7-channel real-time rain · fireplace &amp; lo-fi ambient mixer</p>
+    <a class="play-btn" href="/play/lofi-mixer/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
+  <div class="play-card" data-topic="studio" data-q="vibe-pomodoro 감성 뽀모도로 vibe pomodoro focus timer study rain aesthetic studio">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/vibe-pomodoro/" target="_blank" rel="noopener"><img src="/app-icons/vibe-pomodoro.png" alt="Vibe Pomodoro"></a>
+      <div class="play-title-wrap">
+        <b>Vibe Pomodoro</b>
+        <span class="play-badge badge-topic">Studio</span>
+      </div>
+    </div>
+    <p class="play-desc">Cozy focus timer with 4 aesthetic themes &amp; soft rain sound</p>
+    <a class="play-btn" href="/play/vibe-pomodoro/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="studio" data-q="dotpocket 도트포켓 retro toy camera receipt film dot 2003 vga filter photo studio">
     <div class="play-head">
