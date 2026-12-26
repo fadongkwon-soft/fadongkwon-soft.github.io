@@ -19,7 +19,7 @@ alt_url: /play/
   <button type="button" class="play-tab active" data-topic="all">전체<span>128</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>12</span></button>
   <button type="button" class="play-tab" data-topic="brain">두뇌<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">상식·학습<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">운세·로또<span>9</span></button>
@@ -31,7 +31,7 @@ alt_url: /play/
   <button type="button" class="play-tab" data-topic="siege">공성전<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">건강<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">주말·지도<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="studio">스튜디오<span>8</span></button>
+  <button type="button" class="play-tab" data-topic="studio">스튜디오<span>9</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -425,7 +425,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="파동권 오락실"></a>
       <div class="play-title-wrap">
         <b>파동권 오락실</b>
-        <span class="play-badge badge-hub">아케이드 허브 · 13종</span>
+        <span class="play-badge badge-hub">아케이드 허브 · 12종</span>
       </div>
     </div>
     <p class="play-desc">벽돌깨기·뱀 게임 등 아케이드 7종을 한 앱에</p>
@@ -568,10 +568,10 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="파동권 스튜디오"></a>
       <div class="play-title-wrap">
         <b>파동권 스튜디오</b>
-        <span class="play-badge badge-hub">스튜디오 허브 · 7종</span>
+        <span class="play-badge badge-hub">스튜디오 허브 · 8종</span>
       </div>
     </div>
-    <p class="play-desc">레트로 카메라·네컷·그림판·악기·백색소음·뽀모도로·메모 7종을 한 앱에</p>
+    <p class="play-desc">레트로 카메라·네컷·그림판·악기·백색소음·뽀모도로·메모·알람 8종을 한 앱에</p>
     <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card" data-topic="studio" data-q="retro-photobooth 레트로 네컷 포토부스 4컷 카메라 프레임 필름 필터 스튜디오">
@@ -673,12 +673,12 @@ alt_url: /play/
     <p class="play-desc">생각나면 바로 툭 적어두는 초고속 미니멀 메모·할 일</p>
     <a class="play-btn" href="/play/tukmemo/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 기상 콤보 도망가는 버튼 따라 치기 리듬 말하기 아케이드">
+  <div class="play-card" data-topic="studio" data-q="snapwake 정신차려 알람 기상 콤보 도망가는 버튼 따라 치기 리듬 말하기 스튜디오">
     <div class="play-head">
       <a class="play-thumb" href="/play/snapwake/" target="_blank" rel="noopener"><img src="/app-icons/snapwake.png" alt="정신차려 알람"></a>
       <div class="play-title-wrap">
         <b>정신차려 알람</b>
-        <span class="play-badge badge-topic">아케이드</span>
+        <span class="play-badge badge-topic">스튜디오</span>
       </div>
     </div>
     <p class="play-desc">도망가는 버튼·문구 따라 치기·리듬 3단계 극악 기상 콤보 챌린지</p>

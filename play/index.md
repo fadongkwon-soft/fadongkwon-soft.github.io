@@ -21,7 +21,7 @@ Mini games and learning games you can try right here, no install needed. They wo
   <button type="button" class="play-tab active" data-topic="all">All<span>128</span></button>
   <button type="button" class="play-tab" data-topic="board">Board<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">Puzzle<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>13</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">Arcade<span>12</span></button>
   <button type="button" class="play-tab" data-topic="brain">Brain<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">Knowledge<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">Fortune<span>9</span></button>
@@ -33,7 +33,7 @@ Mini games and learning games you can try right here, no install needed. They wo
   <button type="button" class="play-tab" data-topic="siege">Siege<span>4</span></button>
   <button type="button" class="play-tab" data-topic="health">Health<span>5</span></button>
   <button type="button" class="play-tab" data-topic="weekend">Weekend<span>4</span></button>
-  <button type="button" class="play-tab" data-topic="studio">Studio<span>8</span></button>
+  <button type="button" class="play-tab" data-topic="studio">Studio<span>9</span></button>
 </div>
 </div>
 <div class="play-grid">
@@ -427,7 +427,7 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="FDK Arcade"></a>
       <div class="play-title-wrap">
         <b>FDK Arcade</b>
-        <span class="play-badge badge-hub">Arcade Hub · 13</span>
+        <span class="play-badge badge-hub">Arcade Hub · 12</span>
       </div>
     </div>
     <p class="play-desc">7 classic arcade games and a weekly league</p>
@@ -570,10 +570,10 @@ Mini games and learning games you can try right here, no install needed. They wo
       <a class="play-thumb" href="/play/hub-studio/" target="_blank" rel="noopener"><img src="/app-icons/hub-studio.png" alt="FDK Studio"></a>
       <div class="play-title-wrap">
         <b>FDK Studio</b>
-        <span class="play-badge badge-hub">Studio Hub · 7</span>
+        <span class="play-badge badge-hub">Studio Hub · 8</span>
       </div>
     </div>
-    <p class="play-desc">7 creative tools: retro cam · 4-cut · pixel art · synth · lo-fi · timer &amp; notes</p>
+    <p class="play-desc">8 creative &amp; daily tools: cam · 4-cut · pixel · synth · lo-fi · timer · notes &amp; alarm</p>
     <a class="play-btn" href="/play/hub-studio/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
   <div class="play-card" data-topic="studio" data-q="retro-photobooth 레트로 네컷 retro 4-cut photo booth strip camera film filter studio">
@@ -675,12 +675,12 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Ultra-fast minimalist notes &amp; daily checklist</p>
     <a class="play-btn" href="/play/tukmemo/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
-  <div class="play-card" data-topic="arcade" data-q="snapwake 정신차려 알람 wake combo alarm runaway button typing rhythm arcade">
+  <div class="play-card" data-topic="studio" data-q="snapwake 정신차려 알람 wake combo alarm runaway button typing rhythm studio">
     <div class="play-head">
       <a class="play-thumb" href="/play/snapwake/" target="_blank" rel="noopener"><img src="/app-icons/snapwake.png" alt="SnapWake"></a>
       <div class="play-title-wrap">
         <b>SnapWake</b>
-        <span class="play-badge badge-topic">Arcade</span>
+        <span class="play-badge badge-topic">Studio</span>
       </div>
     </div>
     <p class="play-desc">Clear a brutal 3-stage wake-up combo — runaway button, typing &amp; rhythm</p>
