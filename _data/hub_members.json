@@ -11,8 +11,7 @@
     "survivor-bird",
     "rhythm-mole",
     "merge-defense",
-    "fortune-tycoon",
-    "snapwake"
+    "fortune-tycoon"
   ],
   "hub-board": [
     "janggi",
@@ -143,7 +142,8 @@
     "pocket-synth",
     "lofi-mixer",
     "vibe-pomodoro",
-    "tukmemo"
+    "tukmemo",
+    "snapwake"
   ],
   "hub-weekend": [
     "travel-season",
