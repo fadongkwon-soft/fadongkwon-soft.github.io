@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T03:54:31.328Z",
+  "generatedAt": "2026-12-27T14:40:18.821Z",
   "card": {
     "round": 1255,
     "drawDate": "2026-12-19",
@@ -25,9 +25,9 @@
       "gameIndex": 5
     }
   },
-  "latestRound": 1255,
-  "latestDrawDate": "2026-12-19",
-  "matchCount": 2,
+  "latestRound": 1256,
+  "latestDrawDate": "2026-12-26",
+  "matchCount": 0,
   "searchedSeeds": 816686,
-  "carriedOver": false
+  "carriedOver": true
 }
