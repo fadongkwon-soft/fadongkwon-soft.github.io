@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """kr645_rounds.csv에 신규 회차를 append한다 (update-lotto-rounds 액션이 실행).
 
-데이터 출처는 동행복권 데이터의 GitHub Pages 미러(smok95.github.io/lotto).
-CSV 마지막 줄의 회차 다음부터 순서대로 조회해, 404가 나올 때까지 이어붙인다.
+1차 데이터 출처는 동행복권 데이터의 GitHub Pages 미러(smok95.github.io/lotto),
+미러 반영이 지연될 경우 동행복권 공식 JSON 엔드포인트(selectPstLt645Info.do)로 폴백한다.
+CSV 마지막 줄의 회차 다음부터 순서대로 조회해, 신규 회차가 없을 때까지 이어붙인다.
 표준 라이브러리만 사용 — 러너와 로컬 어디서든 python3 하나로 돈다.
 """
 import json
@@ -11,10 +12,11 @@ import urllib.error
 import urllib.request
 
 MIRROR = "https://smok95.github.io/lotto/results/{}.json"
+DHLOTTERY = "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd={}"
 CSV_PATH = sys.argv[1] if len(sys.argv) > 1 else "kr645_rounds.csv"
 
 
-def fetch_round(no: int):
+def _fetch_from_mirror(no: int):
     try:
         with urllib.request.urlopen(MIRROR.format(no), timeout=15) as res:
             data = json.load(res)
@@ -30,6 +32,37 @@ def fetch_round(no: int):
     if len(day) != 10:
         return None
     return f"{no},{','.join(str(n) for n in numbers)},{data['bonus_no']},{day}"
+
+
+def _fetch_from_dhlottery(no: int):
+    req = urllib.request.Request(
+        DHLOTTERY.format(no),
+        headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as res:
+            payload = json.load(res)
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+        return None
+    items = (payload.get("data") or {}).get("list") or []
+    if not items:
+        return None
+    item = items[0]
+    if item.get("ltEpsd") != no:
+        return None
+    numbers = [item.get(f"tm{i}WnNo") for i in range(1, 7)]
+    bonus = item.get("bnsWnNo")
+    ymd = str(item.get("ltRflYmd", ""))
+    if not all(isinstance(n, int) for n in numbers) or not isinstance(bonus, int):
+        return None
+    if len(ymd) != 8 or not ymd.isdigit():
+        return None
+    day = f"{ymd[:4]}-{ymd[4:6]}-{ymd[6:8]}"
+    return f"{no},{','.join(str(n) for n in numbers)},{bonus},{day}"
+
+
+def fetch_round(no: int):
+    return _fetch_from_mirror(no) or _fetch_from_dhlottery(no)
 
 
 def main() -> None:
