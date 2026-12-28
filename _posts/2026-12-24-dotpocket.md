@@ -40,6 +40,10 @@ alt_url: /posts/dotpocket/
 
 실시간 프리뷰 필터부터 최종 이미지 합성까지 모든 처리는 기기 안에서만 이뤄집니다. 찍은 사진이 외부 서버로 업로드되지 않아 가볍고 빠르게 동작하며 개인정보 걱정도 덜었습니다.
 
+## 플레이 영상
+
+{% include embed/youtube.html id='ot2WtC3fDJU' %}
+
 ## 다운로드
 
 현재 Google Play에서 무료로 받아 바로 써보실 수 있습니다.

@@ -41,6 +41,10 @@ Each skin changes more than a filter: it swaps the camera body UI, shutter sound
 
 Live preview rendering and final image composition happen entirely on your phone. No photos are uploaded to any server, keeping capture fast and private.
 
+## Demo Video
+
+{% include embed/youtube.html id='ot2WtC3fDJU' %}
+
 ## Download
 
 DotPocket is available now for free on Google Play:

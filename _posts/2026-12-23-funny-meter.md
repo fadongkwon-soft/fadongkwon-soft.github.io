@@ -33,6 +33,10 @@ alt_url: /posts/funny-meter/
 > ※ 본 앱은 오락·모임용 유머 도구이며, 생성되는 영수증은 법적·정산 효력이 없습니다.
 {: .prompt-info }
 
+## 플레이 영상
+
+{% include embed/youtube.html id='3V92h83tLFs' %}
+
 ## 함께 보면 좋은 앱
 - [파동권 복불복 허브 웹 플레이](/play/hub-party/){: target="_blank" rel="noopener" } — 킹받는 미터기를 포함해 모임에서 바로 꺼내 쓰는 9종 도구 모음
 - [포켓 신스](/ko/posts/pocket-synth/) — 아무 데나 톡톡 누르면 완성곡처럼 들리는 한 손 즉흥 악기

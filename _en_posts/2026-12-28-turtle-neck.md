@@ -34,6 +34,10 @@ Sit upright in your normal working position, tap once to save your baseline, and
 
 All camera analysis happens strictly on your device—no video or images are ever uploaded or stored. Turtle Neck Alert is a lighthearted everyday habit reminder, not a medical device.
 
+## Demo Video
+
+{% include embed/youtube.html id='l6s9lT1Ba1g' %}
+
 ## Download & Web Play
 
 Try Turtle Neck Alert for free on Google Play or directly in your browser:

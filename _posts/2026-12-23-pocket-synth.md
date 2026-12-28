@@ -34,6 +34,10 @@ alt_url: /posts/pocket-synth/
 ![경쾌한 팝 라이트 테마와 칼림바 연주 화면](/assets/img/20261223_pocket_synth/shot-ko-3.png){: w="360" }
 ![무드 및 템포(BPM) 선택 바텀시트](/assets/img/20261223_pocket_synth/shot-ko-4.png){: w="360" }
 
+## 플레이 영상
+
+{% include embed/youtube.html id='zXNp2R_Dwdw' %}
+
 ## 함께 보면 좋은 앱
 - [박자 두더지](/ko/posts/rhythm-mole/) — 오리지널 합성 음원 박자에 맞춰 두더지를 두드리는 리듬 게임
 - [파동권 오락실](/ko/posts/hub-arcade/) — 짧게 즐기는 아케이드 미니게임 모음 허브

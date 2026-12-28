@@ -35,6 +35,10 @@ All audio is synthesized 100% in real time with Web Audio API — no external sa
 ![Sunny Pop light theme with Kalimba instrument](/assets/img/20261223_pocket_synth/shot-en-3.png){: w="360" }
 ![Mood and BPM tempo selector bottom sheet](/assets/img/20261223_pocket_synth/shot-en-4.png){: w="360" }
 
+## Demo Video
+
+{% include embed/youtube.html id='zXNp2R_Dwdw' %}
+
 ## You Might Also Like
 - [Drum Beat Moles](/posts/rhythm-mole/) — A rhythm game with 5 original code-synthesized songs
 - [FDK Arcade](/posts/hub-arcade/) — Classic arcade mini-games in one hub

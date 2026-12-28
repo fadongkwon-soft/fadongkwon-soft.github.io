@@ -33,6 +33,10 @@ Tap PAY to trigger a thermal printer sound effect and generate a crisp receipt c
 > * Entertainment tool for fun only. Printed receipts have no legal or financial validity.
 {: .prompt-info }
 
+## Demo Video
+
+{% include embed/youtube.html id='3V92h83tLFs' %}
+
 ## You Might Also Like
 - [Play Party Tools Hub](/play/hub-party/){: target="_blank" rel="noopener" } — 9 quick party tools including Gag Taxi Meter
 - [Pocket Synth](/posts/pocket-synth/) — A one-hand jam pad that always sounds in tune
