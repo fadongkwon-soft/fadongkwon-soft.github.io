@@ -49,6 +49,15 @@ The location is used only on your device to calculate distances. It stays in mem
 
 If you do not grant the permission, or location is turned off on your device, you can still find museums and natural recreation forests by browsing by region. You can withdraw the permission at any time in your device's Settings > Apps > Permissions.
 
+## Camera and On-Device Face/Pose Processing (Camera-Based Apps)
+
+Certain Applications — including **"Try Not to Laugh"** (`com.fadongkwon.no_laugh`), **"AI Look Away"** (`com.fadongkwon.ai_cham`), **"AI Face Challenge"** (`com.fadongkwon.face_challenge`), **"Turtle Neck Alert"** (`com.fadongkwon.turtle_neck`), **"BodyRush"** (`com.fadongkwon.body_rush`), **"Health Life"**, and **"Party Games"** — request the camera permission (`android.permission.CAMERA`) to provide real-time interactive gameplay and posture/expression detection features.
+
+- **100% On-Device Processing**: Camera frames are analyzed strictly on your device in real time (using on-device MediaPipe vision models) to detect facial expressions (such as smiling), head orientation, or body posture/movement.
+- **No Collection, Storage, or Transmission**: Camera video, photos, facial landmarks, and face/body data are **never uploaded to the Service Provider's servers or shared with any third party**, and are **never stored or retained** on the device or in the cloud. Each camera frame is processed transiently in memory and immediately discarded.
+- **User-Initiated Saving/Sharing Only**: Where an Application offers a "Save Card" or "Share" button (for example, saving a challenge result card), any image export occurs strictly locally on your device only when you explicitly tap that button.
+- **Permission Control**: You may deny or revoke camera permission at any time via your device's `Settings > Apps > Permissions`.
+
 ## Online Leaderboard (Rankings)
 
 Selected games, hub applications, and our official web play pages (`fadongkwon.com/play/`) provide a cross-platform online leaderboard without requiring account login.
@@ -68,8 +77,8 @@ Only aggregated, anonymized data is periodically transmitted to external service
 
 Please note that the Application utilizes third-party services that have their own Privacy Policy about handling data. Below are the links to the Privacy Policy of the third-party service providers used by the Application:
 
-Google Play Services
-AdMob
+[Google Play Services (Google Privacy Policy)](https://policies.google.com/privacy)
+[AdMob (Google AdMob & Privacy)](https://support.google.com/admob/answer/6128543)
 [Unity Ads / Unity LevelPlay (Unity Privacy Policy)](https://unity.com/legal/privacy-policy)
 [Cloudflare (Cloudflare Privacy Policy)](https://www.cloudflare.com/privacypolicy/)
 
@@ -117,7 +126,7 @@ This Privacy Policy may be updated from time to time for any reason. The Service
 
  
 
-This privacy policy is effective as of 2024-12-25. The Location Information section was added on 2026-11-08, and "Korea Forest Map" and "Weekend Life" were added to it on 2026-11-14. On the same day, the general location-related statements were tidied up. On 2026-11-23, Unity Ads / Unity LevelPlay and the link to Unity's Privacy Policy were added. On 2026-12-10, the Online Leaderboard section and the link to Cloudflare's Privacy Policy were added. On 2026-12-15, installed apps information was explicitly listed among the data processed by third-party advertising SDKs.
+This privacy policy is effective as of 2024-12-25. The Location Information section was added on 2026-11-08, and "Korea Forest Map" and "Weekend Life" were added to it on 2026-11-14. On the same day, the general location-related statements were tidied up. On 2026-11-23, Unity Ads / Unity LevelPlay and the link to Unity's Privacy Policy were added. On 2026-12-10, the Online Leaderboard section and the link to Cloudflare's Privacy Policy were added. On 2026-12-15, installed apps information was explicitly listed among the data processed by third-party advertising SDKs. On 2026-12-29, the Camera and On-Device Face/Pose Processing section (covering Try Not to Laugh and other camera-based apps) and direct Google Play Services / AdMob privacy links were added.
 
 
 ## Your Consent
