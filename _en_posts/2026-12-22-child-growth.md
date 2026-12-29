@@ -35,10 +35,12 @@ With this addition, **[Health Life](https://fadongkwon.com/play/hub-health/)** b
 3. Food Calorie Calculator
 4. **Future Height** (New)
 
-## Try it right in your browser
+## Download or try right in your browser
 
-No installation required—open it directly on mobile or desktop:
+Install the Android app from Google Play or open it directly on mobile or desktop with no installation required:
 
-- **[Launch Future Height](https://fadongkwon.com/play/child-growth/)**
+- **[Get Future Height on Google Play](https://play.google.com/store/apps/details?id=com.fadongkwon.child_growth){: target="_blank" rel="noopener" }**
+- **[View Store Landing Page & QR Code](https://fadongkwon.com/play-store/child-growth/)**
+- **[Launch Future Height in Browser](https://fadongkwon.com/play/child-growth/)**
 - **[Launch Health Life Hub](https://fadongkwon.com/play/hub-health/)**
 - **[Browse All Utility Apps](/apps/)**

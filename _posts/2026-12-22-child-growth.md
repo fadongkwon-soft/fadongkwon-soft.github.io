@@ -36,8 +36,10 @@ alt_url: /posts/child-growth/
 
 ## 지금 바로 사용해 보기
 
-별도 설치 없이 모바일과 PC 브라우저에서 바로 실행할 수 있습니다.
+Google Play에서 안드로이드 앱으로 설치하거나, 별도 설치 없이 모바일과 PC 브라우저에서 바로 실행할 수 있습니다.
 
-- **[우리 애 커서 몇 cm? 바로 실행](https://fadongkwon.com/play/child-growth/)**
+- **[Google Play에서 우리 애 커서 몇 cm? 받기](https://play.google.com/store/apps/details?id=com.fadongkwon.child_growth){: target="_blank" rel="noopener" }**
+- **[스토어 안내 페이지 및 QR 코드 보기](https://fadongkwon.com/play-store/child-growth/)**
+- **[우리 애 커서 몇 cm? 웹에서 바로 실행](https://fadongkwon.com/play/child-growth/)**
 - **[파동권 건강생활 허브 바로 실행](https://fadongkwon.com/play/hub-health/)**
 - **[전체 생활·유틸리티 앱 목록 보기](/ko/apps/)**
