@@ -730,6 +730,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Bake golden winter fish-shaped pastries at full speed</p>
     <a class="play-btn" href="/play/bungeoppang-tycoon/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="claw-machine 오락실 인형 뽑기 arcade claw machine 2d physics crane game collect all 24 plushies arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/claw-machine/" target="_blank" rel="noopener"><img src="/app-icons/claw-machine.png" alt="Arcade Claw Machine"></a>
+      <div class="play-title-wrap">
+        <b>Arcade Claw Machine</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">2D physics crane game — collect all 24 plushies</p>
+    <a class="play-btn" href="/play/claw-machine/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check quick brain games for daily training brain">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="FDK Brain Check"></a>

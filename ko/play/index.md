@@ -728,6 +728,17 @@ alt_url: /play/
     <p class="play-desc">겨울 포장마차 황금 붕어빵 스피드 굽기</p>
     <a class="play-btn" href="/play/bungeoppang-tycoon/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="claw-machine 오락실 인형 뽑기 arcade claw machine 2d 물리 크레인으로 인형 24종 도감 수집 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/claw-machine/" target="_blank" rel="noopener"><img src="/app-icons/claw-machine.png" alt="오락실 인형 뽑기"></a>
+      <div class="play-title-wrap">
+        <b>오락실 인형 뽑기</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">2D 물리 크레인으로 인형 24종 도감 수집</p>
+    <a class="play-btn" href="/play/claw-machine/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check 매일 두뇌 게임 모음으로 머리 운동 두뇌">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="파동권 뇌나이"></a>
