@@ -13,13 +13,13 @@ alt_url: /play/
 <div class="play-controls">
   <div class="play-search-row">
     <div class="play-search-box"><span class="play-search-ico">🔍</span><input type="search" class="play-search" placeholder="앱 이름 또는 키워드 검색..." aria-label="앱 이름 또는 키워드 검색..."></div>
-    <span class="play-count">128개</span>
+    <span class="play-count">129개</span>
   </div>
   <div class="play-tabs">
-  <button type="button" class="play-tab active" data-topic="all">전체<span>128</span></button>
+  <button type="button" class="play-tab active" data-topic="all">전체<span>129</span></button>
   <button type="button" class="play-tab" data-topic="board">보드<span>19</span></button>
   <button type="button" class="play-tab" data-topic="puzzle">퍼즐<span>16</span></button>
-  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>12</span></button>
+  <button type="button" class="play-tab" data-topic="arcade">아케이드<span>13</span></button>
   <button type="button" class="play-tab" data-topic="brain">두뇌<span>11</span></button>
   <button type="button" class="play-tab" data-topic="edu">상식·학습<span>9</span></button>
   <button type="button" class="play-tab" data-topic="fortune">운세·로또<span>9</span></button>
@@ -425,7 +425,7 @@ alt_url: /play/
       <a class="play-thumb" href="/play/hub-arcade/" target="_blank" rel="noopener"><img src="/app-icons/hub-arcade.png" alt="파동권 오락실"></a>
       <div class="play-title-wrap">
         <b>파동권 오락실</b>
-        <span class="play-badge badge-hub">아케이드 허브 · 12종</span>
+        <span class="play-badge badge-hub">아케이드 허브 · 13종</span>
       </div>
     </div>
     <p class="play-desc">벽돌깨기·뱀 게임 등 아케이드 7종을 한 앱에</p>
@@ -705,6 +705,17 @@ alt_url: /play/
     </div>
     <p class="play-desc">열두 띠 동물과 공방을 키워 행운 조각을 모아요</p>
     <a class="play-btn" href="/play/fortune-tycoon/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
+  <div class="play-card" data-topic="arcade" data-q="sword-forge 대장간 +30 forge +30 망치질 한 번에 운명이 갈리는 +30 신검 제련 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/sword-forge/" target="_blank" rel="noopener"><img src="/app-icons/sword-forge.png" alt="대장간 +30"></a>
+      <div class="play-title-wrap">
+        <b>대장간 +30</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">망치질 한 번에 운명이 갈리는 +30 신검 제련</p>
+    <a class="play-btn" href="/play/sword-forge/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check 매일 두뇌 게임 모음으로 머리 운동 두뇌">
     <div class="play-head">
