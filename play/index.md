@@ -719,6 +719,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">Strike the anvil and forge your blade from +0 to +30</p>
     <a class="play-btn" href="/play/sword-forge/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="bungeoppang-tycoon 레트로 붕어빵 타이쿤 bungeoppang tycoon bake golden winter fish-shaped pastries at full speed arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/bungeoppang-tycoon/" target="_blank" rel="noopener"><img src="/app-icons/bungeoppang-tycoon.png" alt="Bungeoppang Tycoon"></a>
+      <div class="play-title-wrap">
+        <b>Bungeoppang Tycoon</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">Bake golden winter fish-shaped pastries at full speed</p>
+    <a class="play-btn" href="/play/bungeoppang-tycoon/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check quick brain games for daily training brain">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="FDK Brain Check"></a>
