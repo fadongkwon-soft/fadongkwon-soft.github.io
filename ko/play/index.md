@@ -739,6 +739,17 @@ alt_url: /play/
     <p class="play-desc">2D 물리 크레인으로 인형 24종 도감 수집</p>
     <a class="play-btn" href="/play/claw-machine/" target="_blank" rel="noopener">▶ 바로 하기</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="parking-master 주차의 달인 parking master 리얼 조향 감각으로 80단계 무사고 주차 도전 아케이드">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/parking-master/" target="_blank" rel="noopener"><img src="/app-icons/parking-master.png" alt="주차의 달인"></a>
+      <div class="play-title-wrap">
+        <b>주차의 달인</b>
+        <span class="play-badge badge-topic">아케이드</span>
+      </div>
+    </div>
+    <p class="play-desc">리얼 조향 감각으로 80단계 무사고 주차 도전</p>
+    <a class="play-btn" href="/play/parking-master/" target="_blank" rel="noopener">▶ 바로 하기</a>
+  </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check 매일 두뇌 게임 모음으로 머리 운동 두뇌">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="파동권 뇌나이"></a>

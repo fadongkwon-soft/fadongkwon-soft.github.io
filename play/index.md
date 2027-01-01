@@ -741,6 +741,17 @@ Mini games and learning games you can try right here, no install needed. They wo
     <p class="play-desc">2D physics crane game — collect all 24 plushies</p>
     <a class="play-btn" href="/play/claw-machine/" target="_blank" rel="noopener">▶ Play now</a>
   </div>
+  <div class="play-card" data-topic="arcade" data-q="parking-master 주차의 달인 parking master realistic steering 80 parking stages arcade">
+    <div class="play-head">
+      <a class="play-thumb" href="/play/parking-master/" target="_blank" rel="noopener"><img src="/app-icons/parking-master.png" alt="Parking Master"></a>
+      <div class="play-title-wrap">
+        <b>Parking Master</b>
+        <span class="play-badge badge-topic">Arcade</span>
+      </div>
+    </div>
+    <p class="play-desc">Realistic steering &amp; 80 parking stages</p>
+    <a class="play-btn" href="/play/parking-master/" target="_blank" rel="noopener">▶ Play now</a>
+  </div>
   <div class="play-card is-hub" data-topic="brain" data-q="hub-brain 파동권 뇌나이 fdk brain check quick brain games for daily training brain">
     <div class="play-head">
       <a class="play-thumb" href="/play/hub-brain/" target="_blank" rel="noopener"><img src="/app-icons/hub-brain.png" alt="FDK Brain Check"></a>
